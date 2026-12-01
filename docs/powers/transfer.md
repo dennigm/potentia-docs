@@ -1,0 +1,26 @@
+# Transfer
+
+Move one of your active special powers to another character.
+
+## Select power slots
+
+Pick the power and its destination slot first. Stand within **two blocks** of a living target, aim at it, hold **Transfer** and right-click. Your right lower arm must be biological. Transfer requires nonnegative stamina and does not spend it.
+
+## Abilities and unlocks
+
+| Ability | What it does | Stamina | Cost | Prerequisite |
+| --- | --- | --- | --- | --- |
+| Transfer | Move the chosen power out of your slot and into the target’s empty slot. It activates Potentia in a recipient who did not already have it active. | 0 | Automatic | — |
+| Source Slot | Choose which of your own slots 1–3 contains the power to give away. | 0 | Automatic | — |
+| Recipient Slot | Choose which of the recipient’s slots 1–3 receives the power. It must be empty. | 0 | Automatic | — |
+
+Transfer moves the power rather than duplicating it. To keep your original and use an eligible power temporarily, see [Copy](./copy).
+
+## Controls
+
+| Ability | Input | When available |
+| --- | --- | --- |
+| Transfer | Hold ability key | Biological right lower arm |
+| Source Slot | Press ability key | — |
+| Recipient Slot | Press ability key | — |
+| Transfer selected power | Right-click with Transfer active | — |

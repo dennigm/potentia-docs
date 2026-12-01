@@ -1,0 +1,12 @@
+{
+  "name": "potentia-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs --host 127.0.0.1 --port 5173",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs --host 127.0.0.1 --port 5173",
+    "check": "node scripts/check-links.mjs"
+  },
+  "devDependencies": { "vitepress": "1.6.4" }
+}

@@ -1,0 +1,24 @@
+# Power Absorption
+
+Take an eligible active power from another target into one of your slots.
+
+## Select power slots
+
+Choose **Your Slot** and **Target Slot** first. Aim at an empowered target within two blocks and hold **Power Absorption** for five seconds to charge. At full charge, press right-click while holding the ability. Charging spends 4 stamina every quarter second. Success costs 20 maximum stamina and requires at least as much maximum stamina as the target. Unlike [Copy](./copy), absorption takes the selected power. Extracted Power Absorption DNA is a research sample and cannot grant the ability through integration.
+
+## Abilities and unlocks
+
+| Ability | What it does | Stamina | Cost | Prerequisite |
+| --- | --- | --- | --- | --- |
+| Power Absorption | Charge against the chosen target and transfer its selected power to your own slot when fully charged. The target loses the power. | 4 every 5 ticks while charging; 20 maximum stamina on success | Automatic | — |
+| Your Slot | Choose the slot that receives the absorbed power. | 0 | Automatic | — |
+| Target Slot | Choose the target’s power slot to absorb. | 0 | Automatic | — |
+
+## Controls
+
+| Ability | Input | When available |
+| --- | --- | --- |
+| Power Absorption | Hold ability key | Biological right lower arm |
+| Your Slot | Press ability key | — |
+| Target Slot | Press ability key | — |
+| Power Absorbtion Effect | Right-click with Power Absorption active | — |
