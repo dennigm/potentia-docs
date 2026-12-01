@@ -10,8 +10,8 @@ Use Slots to pick the target's first, second or third power slot, then aim at th
 
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| Copy | Grant yourself temporary use of the eligible power in the target’s selected slot. The target keeps its power and purchases. | Unverified | Automatic | — |
-| Slots | Choose which of the target’s slots 1–3 to read. | Unverified | Automatic | — |
+| Copy | Grant yourself temporary use of the eligible power in the target’s selected slot. The target keeps its power and purchases. |  | Automatic | — |
+| Slots | Choose which of the target’s slots 1–3 to read. |  | Automatic | — |
 
 ## Controls
 

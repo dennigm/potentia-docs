@@ -8,15 +8,13 @@ Use Duplication to create a clone. Raise the limit with Clone Capacity and use C
 
 ## Abilities and unlocks
 
-Values marked **Trello** come from the older power description and have yet to be confirmed in the current build.
-
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| Duplication | Generate autonomous physical replicas of your own body. | Trello: 20 Stamina | 15 XP levels | — |
+| Duplication | Generate autonomous physical replicas of your own body. |  | 15 XP levels | — |
 | Clone Capacity | Increase the number of active clones you can sustain. | — | 15 skill points | — |
-| Coordinated Command | Direct replicas individually or as a coordinated group. | Unverified | 25 skill points | — |
-| Remove Clone | Dismiss one selected clone. | Unverified | 15 skill points | — |
-| Mass Removal | Dismiss all of your active clones. | Unverified | 25 skill points | Remove Clone |
+| Coordinated Command | Direct replicas individually or as a coordinated group. |  | 25 skill points | — |
+| Remove Clone | Dismiss one selected clone. |  | 15 skill points | — |
+| Mass Removal | Dismiss all of your active clones. |  | 25 skill points | Remove Clone |
 | Genetic Replication | Give newly created clones your inherited physical attributes. | — | 4 Genetic Points | — |
 
 ## Controls

@@ -20,7 +20,7 @@ Use Energy Transfer to interact with compatible energy sources and manage the re
 | Energy Capacity III | Raise electrical storage to 350 million RF. | — | 60 skill points | Energy Capacity II |
 | Advanced Lightning | Unlock stronger electrical attacks, chain lightning and faster electrical flight. | Uses the cost of the active electrical ability | 135 skill points | Energy Transfer; Lightning Bolt; Lightning Stream; Electrical Discharge; Electrical Flight; Energy Capacity I; Energy Capacity II; Energy Capacity III |
 | Pure Energy | Become living electricity, absorb electrical attacks and detect nearby electrical infrastructure. | No continuous stamina cost; actions can spend RF | 3 Genetic Points | Energy Transfer; Lightning Bolt; Lightning Stream; Electrical Discharge; Electrical Flight; Energy Capacity I; Energy Capacity II; Energy Capacity III; Advanced Lightning |
-| Electrical Traversal | Enter connected electrical infrastructure and travel between available electrical targets. Crouch to leave. | Unverified | 75 skill points | Pure Energy |
+| Electrical Traversal | Enter connected electrical infrastructure and travel between available electrical targets. Crouch to leave. |  | 75 skill points | Pure Energy |
 
 ## Controls
 

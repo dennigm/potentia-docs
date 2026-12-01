@@ -10,15 +10,15 @@ Select Storage Type and Storage Slot before using Store or Retrieve. The equipme
 
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| Storage type | Choose which equipment position the store or retrieve action works on. | Unverified | Automatic | — |
+| Storage type | Choose which equipment position the store or retrieve action works on. |  | Automatic | — |
 | Storage Slot | Choose the numbered storage slot to use. | — | Automatic | — |
-| Mainhand | Store or retrieve the item in your main hand. | Unverified | Automatic | Storage type |
-| Offhand | Store or retrieve the item in your offhand. | Unverified | 20 skill points | Storage type |
-| Head | Store or retrieve the head-slot equipment. | Unverified | 25 skill points | Storage type |
-| Chest | Store or retrieve the chest-slot equipment. | Unverified | 25 skill points | Storage type |
-| Legs | Store or retrieve the leg-slot equipment. | Unverified | 25 skill points | Storage type |
-| Feet | Store or retrieve the foot-slot equipment. | Unverified | 25 skill points | Storage type |
-| Armor | Store or retrieve your worn armor together. | Unverified | 50 skill points | Storage type |
+| Mainhand | Store or retrieve the item in your main hand. |  | Automatic | Storage type |
+| Offhand | Store or retrieve the item in your offhand. |  | 20 skill points | Storage type |
+| Head | Store or retrieve the head-slot equipment. |  | 25 skill points | Storage type |
+| Chest | Store or retrieve the chest-slot equipment. |  | 25 skill points | Storage type |
+| Legs | Store or retrieve the leg-slot equipment. |  | 25 skill points | Storage type |
+| Feet | Store or retrieve the foot-slot equipment. |  | 25 skill points | Storage type |
+| Armor | Store or retrieve your worn armor together. |  | 50 skill points | Storage type |
 | Slot 1 | Save items in this storage slot and retrieve them later. | — | 10 XP levels | Storage Slot |
 | Slot 2 | Save items in this storage slot and retrieve them later. | — | 15 skill points | Slot 1 |
 | Slot 3 | Save items in this storage slot and retrieve them later. | — | 25 skill points | Slot 2 |

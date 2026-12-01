@@ -10,9 +10,9 @@ Aquatic Adaptation and Water Breathing help underwater. Choose Tongue Attack to 
 
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| Aquatic Adaptation | Improve movement and physical performance underwater. | Unverified | 2 skill points | — |
-| Water Breathing | Breathe underwater while the power is active. | Unverified | 12 skill points | — |
-| Wall Climbing | Climb a wall while the ability is active. | Unverified | 36 skill points | — |
+| Aquatic Adaptation | Improve movement and physical performance underwater. |  | 2 skill points | — |
+| Water Breathing | Breathe underwater while the power is active. |  | 12 skill points | — |
+| Wall Climbing | Climb a wall while the ability is active. |  | 36 skill points | — |
 | Tongue Attack | Use your flexible tongue to strike a target. | 8 per use | 55 skill points | — |
 | Tongue Pull | Use your flexible tongue to pull and grapple. | 12 per use | 75 skill points | Tongue Attack |
 | Mucus | Throw slippery mucus from your body. | 14 per use | 95 skill points | — |

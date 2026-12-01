@@ -10,7 +10,7 @@ Aim at the target and activate Suppression. Endurance nodes increase how long yo
 
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| Suppression | Suppress a visible target’s Potentia powers while you maintain aim and the effect. | Unverified | 20 XP levels | — |
+| Suppression | Suppress a visible target’s Potentia powers while you maintain aim and the effect. |  | 20 XP levels | — |
 | Endurance Beginner | Increase how long you can maintain suppression on a target. | — | 10 skill points | Suppression |
 | Endurance Intermediate | Increase how long you can maintain suppression on a target. | — | 20 skill points | Endurance Beginner |
 | Endurance Advanced | Increase how long you can maintain suppression on a target. | — | 40 skill points | Endurance Intermediate |

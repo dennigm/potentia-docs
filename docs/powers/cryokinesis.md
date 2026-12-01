@@ -8,12 +8,10 @@ Start with Frost and its first attacks. Frost Beam and Blizzard apply cold over 
 
 ## Abilities and unlocks
 
-Values marked **Trello** come from the older power description and have yet to be confirmed in the current build.
-
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| Frost | Enable and control your frost abilities. | Unverified | 10 XP levels | — |
-| Frost Blast | Launch a blast of cold at the targeted area. | Trello: 15 Stamina | 15 XP levels | — |
+| Frost | Enable and control your frost abilities. |  | 10 XP levels | — |
+| Frost Blast | Launch a blast of cold at the targeted area. |  | 15 XP levels | — |
 | Icicle | Shoot sharp icicles. | 10 per use | 3 skill points | — |
 | Frost Beam | Channel a line of cold that damages or freezes targets. | 12 every 10 ticks while active | 17 skill points | — |
 | Glacial Wall | Raise a wall of ice. | 20 every 10 ticks while active | 30 skill points | — |
@@ -21,15 +19,15 @@ Values marked **Trello** come from the older power description and have yet to b
 | Piercing Ice Wall | Send forward a moving mass of ice that can trap and damage targets. | 20 every 10 ticks while active | 70 skill points | — |
 | Blizzard | Apply freezing effects across the area around you. | 200 per use | 80 skill points | — |
 | Ice Surf | Generate ice under or ahead of yourself to travel across the surface. | 6 every 10 ticks while active | 90 skill points | — |
-| Absolute Zero | Open further cryokinetic upgrades. | Unverified | 3 Genetic Points | Ice Surf; Blizzard; Frost Beam; Frost Blast; Ice Spikes; Icicle; Glacial Wall |
-| Iceman | Enter an ice form. | Unverified | 80 skill points | Absolute Zero |
-| Ice Age | Open the branch for shaping your ice into tools and a shield. | Unverified | 50 skill points | Iceman |
-| Sword | Shape ice into a sword for melee combat. | Unverified | 5 skill points | Ice Age |
-| Shovel | Shape ice into a shovel for digging. | Unverified | 5 skill points | Ice Age |
-| Pickaxe | Shape ice into a pickaxe for mining. | Unverified | 5 skill points | Ice Age |
-| Axe | Shape ice into an axe for chopping wood. | Unverified | 5 skill points | Ice Age |
-| Hoe | Shape ice into a hoe for tilling soil. | Unverified | 5 skill points | Ice Age |
-| Shield | Shape an ice shield to defend yourself. | Unverified | 5 skill points | Ice Age |
+| Absolute Zero | Open further cryokinetic upgrades. |  | 3 Genetic Points | Ice Surf; Blizzard; Frost Beam; Frost Blast; Ice Spikes; Icicle; Glacial Wall |
+| Iceman | Enter an ice form. |  | 80 skill points | Absolute Zero |
+| Ice Age | Open the branch for shaping your ice into tools and a shield. |  | 50 skill points | Iceman |
+| Sword | Shape ice into a sword for melee combat. |  | 5 skill points | Ice Age |
+| Shovel | Shape ice into a shovel for digging. |  | 5 skill points | Ice Age |
+| Pickaxe | Shape ice into a pickaxe for mining. |  | 5 skill points | Ice Age |
+| Axe | Shape ice into an axe for chopping wood. |  | 5 skill points | Ice Age |
+| Hoe | Shape ice into a hoe for tilling soil. |  | 5 skill points | Ice Age |
+| Shield | Shape an ice shield to defend yourself. |  | 5 skill points | Ice Age |
 
 ## Controls
 

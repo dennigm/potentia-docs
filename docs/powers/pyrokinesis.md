@@ -8,19 +8,17 @@ Use Thermogenic Conversion to access the fire branch. Fireball and Flamethrower 
 
 ## Abilities and unlocks
 
-Values marked **Trello** come from the older power description and have yet to be confirmed in the current build.
-
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
 | Thermogenic Conversion | Generate the heat used by your fire abilities. | 5 per use | 10 XP levels | — |
-| Fireball | Launch Balls of fire at a target. | Unverified | 1 skill point | — |
+| Fireball | Launch Balls of fire at a target. |  | 1 skill point | — |
 | Fire Immunity | Prevent damage from ordinary fire while the power is active. | — | 32 skill points | — |
-| Flaming Fists | Set targets ablaze with your flaming fists. | Unverified | 57 skill points | — |
-| Flamethrower | Spew fire from your hands. | Unverified | 89 skill points | — |
+| Flaming Fists | Set targets ablaze with your flaming fists. |  | 57 skill points | — |
+| Flamethrower | Spew fire from your hands. |  | 89 skill points | — |
 | Thermogenic Absorbtion | Absorb external fire to replenish your stored heat. | 3 every 10 ticks while active | 14 skill points | — |
-| Supernova | Release your stored thermal energy in one burst. | Trello: 100 Stamina | 129 skill points | — |
-| Enhanced Flame | Use a hotter form of flame for upgraded attacks. | Unverified | 3 Genetic Points | Supernova; Fireball; Flamethrower; Thermogenic Absorbtion; Fire Immunity; Flaming Fists |
-| Flame Coat | Surround yourself with flames. | Unverified | 178 skill points | Enhanced Flame |
+| Supernova | Release your stored thermal energy in one burst. |  | 129 skill points | — |
+| Enhanced Flame | Use a hotter form of flame for upgraded attacks. |  | 3 Genetic Points | Supernova; Fireball; Flamethrower; Thermogenic Absorbtion; Fire Immunity; Flaming Fists |
+| Flame Coat | Surround yourself with flames. |  | 178 skill points | Enhanced Flame |
 
 ## Controls
 

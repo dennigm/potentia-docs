@@ -8,8 +8,6 @@ Push and Pull move targets. Throw, Choke and Crush are later attack options. For
 
 ## Abilities and unlocks
 
-Values marked **Trello** come from the older power description and have yet to be confirmed in the current build.
-
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
 | Push 1 | Push a target. | 10 per use | 2 skill points | Telekinesis 1 |
@@ -18,28 +16,28 @@ Values marked **Trello** come from the older power description and have yet to b
 | Pull 1 | Pull in a target. | 10 per use | 2 skill points | Telekinesis 1 |
 | Pull 2 | Pull in multiple targets. | 25 per use | 30 skill points | Telekinesis 1; Pull 1 |
 | Pull 3 | Pull in surrounding targets. | 75 per use | 44 skill points | Telekinesis 1; Pull 2 |
-| Telekinesis 1 | Manipulate focused psychokinetic force fields. | Unverified | 10 XP levels | Telekinesis 1 |
-| Telekinesis 2 | Control a target. | Unverified | 38 skill points | Telekinesis 2 |
-| Telekinesis 3 | Control multiple targets. | Unverified | 50 skill points | Telekinesis 3 |
+| Telekinesis 1 | Manipulate focused psychokinetic force fields. |  | 10 XP levels | Telekinesis 1 |
+| Telekinesis 2 | Control a target. |  | 38 skill points | Telekinesis 2 |
+| Telekinesis 3 | Control multiple targets. |  | 50 skill points | Telekinesis 3 |
 | Throw | Throw a target. | 20 per use | 5 skill points | Telekinesis 2; Telekinesis 1 |
 | Choke | Crush the windpipe of a target. | 8/sec while active | 27 skill points | Telekinesis 2; Telekinesis 1 |
 | Crush | Apply concentrated telekinetic pressure to damage the targeted entity. | 55 per use | 28 skill points | Telekinesis 2; Choke; Telekinesis 1 |
 | Force Jump | Generate a telekinetic force that pushes you further when jumping. | 10 per use | 5 skill points | Telekinesis 1 |
-| Disarm | Remove held items from the target’s hands. | Trello: 20 Stamina/50 Stamina/100 Stamina | 23 skill points | Pull 1 |
-| Bullet Catch | Catch bullets and throw them back. | Trello: 13 Stamina | 35 skill points | Telekinesis 2 |
-| Force Barrier | Block projectiles with a force field. | Trello: 2 Stamina per Second | 17 skill points | Telekinesis 1 |
-| Force Field | Block projectiles and melee attacks with a force field. | Trello: 5 Stamina per Second | 29 skill points | Force Barrier |
-| Force Shield | Block all damage with a force shield. | Trello: 10 Stamina per Second | 51 skill points | Force Field |
+| Disarm | Remove held items from the target’s hands. |  | 23 skill points | Pull 1 |
+| Bullet Catch | Catch bullets and throw them back. |  | 35 skill points | Telekinesis 2 |
+| Force Barrier | Block projectiles with a force field. |  | 17 skill points | Telekinesis 1 |
+| Force Field | Block projectiles and melee attacks with a force field. |  | 29 skill points | Force Barrier |
+| Force Shield | Block all damage with a force shield. |  | 51 skill points | Force Field |
 | Stasis 1 | Stop the movement of a target. | 10/sec while active | 25 skill points | Telekinesis 1 |
 | Stasis 2 | Stop the movement of multiple targets. | 15/sec while active | 32 skill points | Stasis 1 |
 | Stasis 3 | Stop the movement of anyone around. | 20/sec while active | 44 skill points | Stasis 2 |
 | Necksnap | Use a close-range attack while moving at high speed. | 50 per use | 15 skill points | The Force |
 | Eye Burst | Burst the eyes of a target. | 80 per use | 10 skill points | The Force |
 | Finisher | Lift a target and apply a crushing telekinetic finisher. | 200 per use | 28 skill points | The Force |
-| The Force | Feel a closer connection to the forces of the universe, increasing your prowess in telekinesis. | Unverified | 4 Genetic Points | Pull 3; Push 3; Telekinesis 4; Choke; Throw; Stasis 3; Crush; Disarm; Force Jump; Force Shield; Bullet Catch |
+| The Force | Feel a closer connection to the forces of the universe, increasing your prowess in telekinesis. |  | 4 Genetic Points | Pull 3; Push 3; Telekinesis 4; Choke; Throw; Stasis 3; Crush; Disarm; Force Jump; Force Shield; Bullet Catch |
 | Projectile Stasis | Stop the movement of projectiles. | 9/sec while active | 12 skill points | The Force |
-| Vader | Choke targets from any distance. | Trello: 200 Stamina upon activation | 5 skill points | The Force |
-| Vecna | Gauge the eyes and crush the limbs of a target. | Trello: 1000 Stamina | 30 skill points | The Force |
+| Vader | Choke targets from any distance. |  | 5 skill points | The Force |
+| Vecna | Gauge the eyes and crush the limbs of a target. |  | 30 skill points | The Force |
 
 ## Controls
 

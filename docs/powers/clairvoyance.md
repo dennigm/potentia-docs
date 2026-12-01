@@ -8,16 +8,14 @@ Use `/clairvoyance entitySearch <entity> <searchRadius>` within your unlocked ti
 
 ## Abilities and unlocks
 
-Values marked **Trello** come from the older power description and have yet to be confirmed in the current build.
-
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| Glimpse | Search loaded entities of a selected type within 20 blocks. | Unverified | 10 XP levels | — |
-| Sight Beyond | Increase the entity search range to 50 blocks. | Unverified | 13 skill points | Glimpse |
-| Prophet Eye | Increase the entity search range to 200 blocks. | Unverified | 32 skill points | Sight Beyond |
-| Omnisight | Search loaded entities of a selected type up to 10,000 blocks away. | Unverified | 65 skill points | Prophet Eye |
-| Geo Compass | Search for a structure by its registered name. | Trello: 190 Stamina | 110 skill points | Omnisight |
-| Headhunter | Search for an online player by name. | Unverified | 180 skill points | Geo Compass |
+| Glimpse | Search loaded entities of a selected type within 20 blocks. |  | 10 XP levels | — |
+| Sight Beyond | Increase the entity search range to 50 blocks. |  | 13 skill points | Glimpse |
+| Prophet Eye | Increase the entity search range to 200 blocks. |  | 32 skill points | Sight Beyond |
+| Omnisight | Search loaded entities of a selected type up to 10,000 blocks away. |  | 65 skill points | Prophet Eye |
+| Geo Compass | Search for a structure by its registered name. |  | 110 skill points | Omnisight |
+| Headhunter | Search for an online player by name. |  | 180 skill points | Geo Compass |
 
 ## Controls
 

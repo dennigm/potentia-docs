@@ -8,16 +8,14 @@ Configure the output before using the hand, speed or Shoot Style abilities. One 
 
 ## Abilities and unlocks
 
-Values marked **Trello** come from the older power description and have yet to be confirmed in the current build.
-
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| Finger Snap | Snap your fingers, creating a shockwave blast. | Trello: 15 Stamina | Automatic | — |
+| Finger Snap | Snap your fingers, creating a shockwave blast. |  | Automatic | — |
 | Smash | Smash a target with a punch. | 60 per use | Automatic | — |
-| Speed | Use stored energy to move at high speed. | Trello: 15 Stamina | Automatic | — |
+| Speed | Use stored energy to move at high speed. |  | Automatic | — |
 | Blitz | Blitz through targets. | 10 every 10 ticks while active | Automatic | — |
 | Shoot Style | Perform powerful kicks that are faster, but less destructive. | 70 per use | Automatic | — |
-| One For All | Pass the active Stockpile to a successor. The previous holder retains only the remaining Embers. | Unverified | Automatic | Stockpile tolerance of at least 100; Active Stockpile holder |
+| One For All | Pass the active Stockpile to a successor. The previous holder retains only the remaining Embers. |  | Automatic | Stockpile tolerance of at least 100; Active Stockpile holder |
 
 ## Controls
 

@@ -26,7 +26,7 @@ Cybernetic Station and Mechanical Intuitiveness also use their corresponding exp
 
 [Special Powers](../powers/) lists individual articles in Trello order. The ability tables explain what each unlock does and list its cost and prerequisite. Effects draw on Trello and the current power definitions. Controls and prices follow the current development source.
 
-In a **Stamina** column, **0** means the action is free, and **—** means there is no separate stamina charge for that unlock or modifier. **Trello** identifies an older value awaiting confirmation. **Unverified** means the current amount is still open.
+In a **Stamina** column, **0** means the action is free, **—** indicates no separate charge for that unlock or modifier, and a blank cell indicates that the guide does not list a value.
 
 [Operating Systems](../cybernetics/operating-systems) includes Yaka Centauri as implemented in the current development source. The earlier design specified different stability costs and targeting limits.
 

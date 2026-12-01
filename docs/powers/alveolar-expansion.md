@@ -8,14 +8,12 @@ Super Breath sends out air pressure. Sonic Scream uses sound and Freeze Breath u
 
 ## Abilities and unlocks
 
-Values marked **Trello** come from the older power description and have yet to be confirmed in the current build.
-
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| Super Breath | Send a stream of air that pushes targets away. | Trello: 6 Stamina Per Second | 10 XP levels | — |
-| Sonic Scream | Attack with a directed sound wave. | Trello: 35 Stamina | 15 skill points | — |
-| Freeze Breath | Use a cold breath attack to freeze targets. | Trello: 20 Stamina Per Second | 85 skill points | — |
-| Fluid Stream | Take in a fluid, then discharge the stored fluid through the same branch. | Trello: 40 Stamina | 200 skill points | — |
+| Super Breath | Send a stream of air that pushes targets away. |  | 10 XP levels | — |
+| Sonic Scream | Attack with a directed sound wave. |  | 15 skill points | — |
+| Freeze Breath | Use a cold breath attack to freeze targets. |  | 85 skill points | — |
+| Fluid Stream | Take in a fluid, then discharge the stored fluid through the same branch. |  | 200 skill points | — |
 
 ## Controls
 

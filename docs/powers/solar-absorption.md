@@ -10,9 +10,9 @@ Solar Battery raises storage capacity. Solar Mode spends stored energy to enhanc
 
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| Solar Mode | Enhance yourself to the maximum by draining solar energy. | Unverified | 100 skill points | — |
-| Solar Flare | Release your solar energy. | Unverified | 150 skill points | — |
-| Solar Battery | Increase the amount of solar energy you can store. | Unverified | 30 skill points | — |
+| Solar Mode | Enhance yourself to the maximum by draining solar energy. |  | 100 skill points | — |
+| Solar Flare | Release your solar energy. |  | 150 skill points | — |
+| Solar Battery | Increase the amount of solar energy you can store. |  | 30 skill points | — |
 
 ## Availability
 

@@ -8,15 +8,13 @@ Use Target Slot for the other character and Store Slot for your own storage. Tak
 
 ## Abilities and unlocks
 
-Values marked **Trello** come from the older power description and have yet to be confirmed in the current build.
-
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| Target Slot | Choose which of the target’s slots the next operation affects. | Unverified | Automatic | — |
-| Store Slot | Choose one of your slots as the destination for a taken power or the source of a transfer. | Unverified | Automatic | — |
-| Take Power | Move a power from the target’s selected slot into your selected storage slot. | Unverified | Automatic | — |
-| Transfer Power | Give the power from your selected storage slot to the target’s selected slot. | Trello: 16 Stamina per second | Automatic | — |
-| Display | Show the powers stored in your slots. | Unverified | Automatic | — |
+| Target Slot | Choose which of the target’s slots the next operation affects. |  | Automatic | — |
+| Store Slot | Choose one of your slots as the destination for a taken power or the source of a transfer. |  | Automatic | — |
+| Take Power | Move a power from the target’s selected slot into your selected storage slot. |  | Automatic | — |
+| Transfer Power | Give the power from your selected storage slot to the target’s selected slot. |  | Automatic | — |
+| Display | Show the powers stored in your slots. |  | Automatic | — |
 | Storage Slot 2 | Make this special-power slot available to Take, Transfer and Display. | — | Automatic | — |
 | Storage Slot 3 | Make this special-power slot available to Take, Transfer and Display. | — | Automatic | Storage Slot 2 |
 | Storage Slot 4 | Make this special-power slot available to Take, Transfer and Display. | — | 1 Genetic Points | Storage Slot 3 |

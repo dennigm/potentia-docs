@@ -8,12 +8,10 @@ Unlock Translucency Control to manage invisibility with the Translucency ability
 
 ## Abilities and unlocks
 
-Values marked **Trello** come from the older power description and have yet to be confirmed in the current build.
-
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| Translucency Control | Control when your body becomes invisible. | Unverified | 50 XP levels | — |
-| Advanced Translucency | Extend your invisibility to held items and worn armor. | Trello: 4 Stamina Per Second | 300 skill points | Translucency Control |
+| Translucency Control | Control when your body becomes invisible. |  | 50 XP levels | — |
+| Advanced Translucency | Extend your invisibility to held items and worn armor. |  | 300 skill points | Translucency Control |
 
 ## Controls
 

@@ -8,31 +8,29 @@ Use Absorb to collect suitable metal. Choose Metal Ability to select your curren
 
 ## Abilities and unlocks
 
-Values marked **Trello** come from the older power description and have yet to be confirmed in the current build.
-
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| Metal Absorbtion 1 | Take metal from suitable items and targets to build up the reserve. | Unverified | 10 XP levels | — |
-| Metal Absorbtion 2 | Take metal from suitable items and targets to build up the reserve. | Unverified | 9 skill points | Metal Absorbtion 1 |
-| Metal Absorbtion 3 | Take metal from suitable items and targets to build up the reserve. | Unverified | 13 skill points | Metal Absorbtion 2 |
-| Levitation | Levitate while holding or wearing metal. | Unverified | 35 skill points | — |
+| Metal Absorbtion 1 | Take metal from suitable items and targets to build up the reserve. |  | 10 XP levels | — |
+| Metal Absorbtion 2 | Take metal from suitable items and targets to build up the reserve. |  | 9 skill points | Metal Absorbtion 1 |
+| Metal Absorbtion 3 | Take metal from suitable items and targets to build up the reserve. |  | 13 skill points | Metal Absorbtion 2 |
+| Levitation | Levitate while holding or wearing metal. |  | 35 skill points | — |
 | Metal Telekinesis | Telekinetically control targets wearing or holding metal. | 3 every 10 ticks while active | 31 skill points | Item Generation 1 |
-| Metal Crush | Use held or worn metal to crush the target. | Trello: 8 Stamina Per Second | 25 skill points | Metal Telekinesis |
-| Metal Push | Push targets that are holding or wearing metal. | Trello: 15 Stamina | 32 skill points | Metal Telekinesis |
-| Item Generation 1 | Generate basic metal items. | Unverified | 21 skill points | — |
-| Item Generation 2 | Generate more advanced metal items. | Unverified | 40 skill points | Item Generation 1 |
+| Metal Crush | Use held or worn metal to crush the target. |  | 25 skill points | Metal Telekinesis |
+| Metal Push | Push targets that are holding or wearing metal. |  | 32 skill points | Metal Telekinesis |
+| Item Generation 1 | Generate basic metal items. |  | 21 skill points | — |
+| Item Generation 2 | Generate more advanced metal items. |  | 40 skill points | Item Generation 1 |
 | Electromagnetic Field | Create a protective barrier of electromagnetic waves. | 6 every 10 ticks while active | 60 skill points | Electromagnetic Beam |
 | Electromagnetic Beam | Create a beam of electromagnetic waves. | 4 every 6 ticks while active | 50 skill points | — |
 | Electromagnetic Pulse | Create a pulse of electromagnetic waves. | 70 per use | 40 skill points | — |
-| Metal Grab | Grab handheld metal items from targets. | Trello: 8 Stamina | 17 skill points | — |
-| Stasis Field | Stop the movement of anyone nearby wearing or holding metal. | Trello: 14 Stamina Per Second | 20 skill points | — |
-| Stasis Field Rise | Pull those in your stasis field into the air. | Trello: 2 Stamina Per Second | 25 skill points | Stasis Field |
-| Stasis Field Fall | Pull those in your stasis field down. | Unverified | 15 skill points | Stasis Field |
-| Release Metal | Give up the metal stored by the power. | Unverified | Automatic | Metal Absorbtion 1 |
-| Metal Bullets | Generate and send forward bullets. | Unverified | 17 skill points | — |
-| Metal Debris | Throw a chunk of metal. | Trello: 10 Stamina | 13 skill points | — |
-| Metal Meteor | Generate a large ball of metal and send it towards a target. | Trello: 50 Stamina | 70 skill points | — |
-| Shrapnel Storm | Create a storm of metal shrapnels around you. | Trello: 18 Stamina Per Second | 35 skill points | — |
+| Metal Grab | Grab handheld metal items from targets. |  | 17 skill points | — |
+| Stasis Field | Stop the movement of anyone nearby wearing or holding metal. |  | 20 skill points | — |
+| Stasis Field Rise | Pull those in your stasis field into the air. |  | 25 skill points | Stasis Field |
+| Stasis Field Fall | Pull those in your stasis field down. |  | 15 skill points | Stasis Field |
+| Release Metal | Give up the metal stored by the power. |  | Automatic | Metal Absorbtion 1 |
+| Metal Bullets | Generate and send forward bullets. |  | 17 skill points | — |
+| Metal Debris | Throw a chunk of metal. |  | 13 skill points | — |
+| Metal Meteor | Generate a large ball of metal and send it towards a target. |  | 70 skill points | — |
+| Shrapnel Storm | Create a storm of metal shrapnels around you. |  | 35 skill points | — |
 
 ## Controls
 

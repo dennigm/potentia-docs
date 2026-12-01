@@ -8,15 +8,13 @@ Power Throw turns impacts into damage. Piercing Throw can hit multiple targets o
 
 ## Abilities and unlocks
 
-Values marked **Trello** come from the older power description and have yet to be confirmed in the current build.
-
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| Power Throw | Project a held item with amplified force, converting impact energy into damage and block destruction. | Trello: 5 Stamina | 15 XP levels | — |
-| Piercing Throw | Maintain a penetrating trajectory through successive living targets, striking each once before stopping against a block. | Trello: 5 Stamina | 40 skill points | — |
-| Rebound Throw | Calculate a recoverable return after impact. | Trello: 7 Stamina | 70 skill points | — |
-| Ricochet Throw | Predict successive surface reflections. | Unverified | 120 skill points | — |
-| Intercept | Automatically throw a held item at an approaching projectile. | Unverified | 170 skill points | — |
+| Power Throw | Project a held item with amplified force, converting impact energy into damage and block destruction. |  | 15 XP levels | — |
+| Piercing Throw | Maintain a penetrating trajectory through successive living targets, striking each once before stopping against a block. |  | 40 skill points | — |
+| Rebound Throw | Calculate a recoverable return after impact. |  | 70 skill points | — |
+| Ricochet Throw | Predict successive surface reflections. |  | 120 skill points | — |
+| Intercept | Automatically throw a held item at an approaching projectile. |  | 170 skill points | — |
 
 ## Controls
 

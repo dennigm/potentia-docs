@@ -20,5 +20,3 @@ Use a [Cybernetic Station](./station) to select the appropriate body slot and in
 - [AI assistants](../ai/) provide specialized information and functions through a dedicated implant slot.
 - [Operating Systems](./operating-systems) use the spine slot and include Yaka Centauri, Sandevistan and other active systems.
 - [Exosuits](../exosuits/) are physical powered suits with their own module and maintenance systems.
-
-For the complete original description, see the [Trello reference](../reference/cybernetics).

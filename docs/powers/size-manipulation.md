@@ -10,17 +10,17 @@ Use Select Size to choose an unlocked scale and Size Change to apply it. Use Bas
 
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| 0.6x Size | Set your scale to 0.6× normal size. | Unverified | 10 XP levels | 1x Size |
-| 0.4x Size | Set your scale to 0.4× normal size. | Unverified | 8 skill points | 0.6x Size |
-| 0.2x Size | Set your scale to 0.2× normal size. | Unverified | 25 skill points | 0.4x Size |
-| 0.1x Size | Set your scale to 0.1× normal size. | Unverified | 57 skill points | 0.2x Size |
-| 0.05x Size | Set your scale to 0.05× normal size. | Unverified | 100 skill points | 0.1x Size |
-| 2x Size | Set your scale to 2× normal size. | Unverified | 5 skill points | 1x Size |
-| 3x Size | Set your scale to 3× normal size. | Unverified | 8 skill points | 2x Size |
-| 4x Size | Set your scale to 4× normal size. | Unverified | 25 skill points | 3x Size |
-| 6x Size | Set your scale to 6× normal size. | Unverified | 57 skill points | 4x Size |
-| 8x Size | Set your scale to 8× normal size. | Unverified | 100 skill points | 6x Size |
-| 1x Size | Set your scale to 1× normal size. | Unverified | Automatic | — |
+| 0.6x Size | Set your scale to 0.6× normal size. |  | 10 XP levels | 1x Size |
+| 0.4x Size | Set your scale to 0.4× normal size. |  | 8 skill points | 0.6x Size |
+| 0.2x Size | Set your scale to 0.2× normal size. |  | 25 skill points | 0.4x Size |
+| 0.1x Size | Set your scale to 0.1× normal size. |  | 57 skill points | 0.2x Size |
+| 0.05x Size | Set your scale to 0.05× normal size. |  | 100 skill points | 0.1x Size |
+| 2x Size | Set your scale to 2× normal size. |  | 5 skill points | 1x Size |
+| 3x Size | Set your scale to 3× normal size. |  | 8 skill points | 2x Size |
+| 4x Size | Set your scale to 4× normal size. |  | 25 skill points | 3x Size |
+| 6x Size | Set your scale to 6× normal size. |  | 57 skill points | 4x Size |
+| 8x Size | Set your scale to 8× normal size. |  | 100 skill points | 6x Size |
+| 1x Size | Set your scale to 1× normal size. |  | Automatic | — |
 
 ## Controls
 

@@ -8,18 +8,16 @@ Choose Fire Mode for heat attacks or Frost Mode for cold attacks. Temperature Co
 
 ## Abilities and unlocks
 
-Values marked **Trello** come from the older power description and have yet to be confirmed in the current build.
-
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
 | Fire Blast | Launch a burst of flame forward. | 15 per use | 15 XP levels | — |
-| Frost Blast | Launch a blast of cold at the targeted area. | Unverified | 15 XP levels | — |
+| Frost Blast | Launch a blast of cold at the targeted area. |  | 15 XP levels | — |
 | Defrost | Defrost packed ice with hot air. | 1 every 10 ticks while active | 3 skill points | — |
 | Extinguish | Extinguish fire with cold air. | 1 every 10 ticks while active | 3 skill points | — |
 | Flamethrower | Shoot a stream of fire. | 10 every 10 ticks while active | 7 skill points | — |
 | Frost Beam | Channel a line of cold that damages or freezes targets. | 12 every 10 ticks while active | 7 skill points | — |
-| Fire Mode | Switch to the mode that enables the fire branch. | Trello: 30 Stamina | 15 skill points | — |
-| Frost Mode | Switch to the mode that enables the frost branch. | Trello: 30 Stamina | 15 skill points | — |
+| Fire Mode | Switch to the mode that enables the fire branch. |  | 15 skill points | — |
+| Frost Mode | Switch to the mode that enables the frost branch. |  | 15 skill points | — |
 | Jet Kindling | Use fire to strengthen a melee hit. | 20 per use | 24 skill points | — |
 | Hell Spider | Create strings of fire plasma. | 15 per use | 35 skill points | — |
 | Flashfire Fist | Concentrate fire plasma in the palm of your hand, releasing a massive explosion on impact. | 250 per use | 50 skill points | — |
@@ -27,9 +25,9 @@ Values marked **Trello** come from the older power description and have yet to b
 | Piercing Ice Wall | Send forward a moving mass of ice that can trap and damage targets. | 20 every 10 ticks while active | 35 skill points | — |
 | Permafrost | Freeze target from the ground below. | 12 every 10 ticks while active | 50 skill points | — |
 | Flashfreeze Heatwave | Chill the air around you and throw a flaming punch, creating a powerful shockwave. | 90 per use | 50 skill points | — |
-| Jetboost | Use fire to propel yourself. | Trello: 3 Stamina Per Second | 41 skill points | — |
+| Jetboost | Use fire to propel yourself. |  | 41 skill points | — |
 | Ice Surf | Generate ice under or ahead of yourself to travel across the surface. | 6 every 10 ticks while active | 41 skill points | — |
-| Phosphor | Use the combined fire and frost mode and unlock its mixed attacks. | Unverified | 4 Genetic Points | Frost Blast; Fire Blast; Extinguish; Defrost; Frost Beam; Flamethrower; Frost Mode; Fire Mode; Glacial Wall; Jet Kindling; Piercing Ice Wall; Hell Spider; Ice Surf; Jetboost; Permafrost; Flashfire Fist; Flashfreeze Heatwave |
+| Phosphor | Use the combined fire and frost mode and unlock its mixed attacks. |  | 4 Genetic Points | Frost Blast; Fire Blast; Extinguish; Defrost; Frost Beam; Flamethrower; Frost Mode; Fire Mode; Glacial Wall; Jet Kindling; Piercing Ice Wall; Hell Spider; Ice Surf; Jetboost; Permafrost; Flashfire Fist; Flashfreeze Heatwave |
 | Flashfreeze Fist | Freeze your flashfire fist, making the impact consist of both ice and fire. | 250 per use | 50 skill points | Phosphor |
 | Coldflames | Both burn and freeze targets with coldflames. | 16 every 10 ticks while active | 50 skill points | Phosphor |
 

@@ -48,6 +48,4 @@ The recipe uses 2 Advanced Neural Processors, 2 High-Tech Electronics, 2 Titaniu
 
 Use dye above or beside the implant in the crafting grid to recolor the fin. Dye below it recolors the arrow surface. Its lights and trail use your cybernetic accent color.
 
-The controls and values on this page describe the current development build.
-
 See [Implants and Body Slots](./implants) for installation and slot rules.

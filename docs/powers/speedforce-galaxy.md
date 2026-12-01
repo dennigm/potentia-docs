@@ -12,8 +12,6 @@ The Galaxy node adds stamina recovery. The shared [Speedforce controls](./speedf
 
 ## Abilities and unlocks
 
-Values marked **Trello** come from the older power description and have yet to be confirmed in the current build.
-
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
 | Toggle Sound Effect | Turn the speed sound effects on or off. | 0 | Free | — |
@@ -30,11 +28,11 @@ Values marked **Trello** come from the older power description and have yet to b
 | Lightning Throw | Throw a bolt of lightning at the target. | 60 per use | Automatic | Speed Increase 2; Incompatible with Lightning Tornado |
 | Lightning Tornado | Generate a charged vortex that affects nearby targets. | 12 every 10 ticks while active | Automatic | Speed Increase 2; (Before choosing Lightning Throw or Lightning Tornado or Select Lightning Tornado) |
 | Lightning Gauntlet | Channel lightning from your hand while the ability is active. | 11 every 10 ticks while active | Automatic | Speed Increase 2; (Before choosing Lightning Gauntlet or Infinite Mass Punch or Select Lightning Gauntlet); Not (Before choosing Lightning Throw or Lightning Tornado) |
-| Infinite Mass Punch | Use a high-speed punch that also hits nearby targets. | Trello: 75 Stamina | Automatic | Speed Increase 2; (Before choosing Lightning Gauntlet or Infinite Mass Punch or Select Infinite Mass Punch); Not (Before choosing Lightning Throw or Lightning Tornado) |
+| Infinite Mass Punch | Use a high-speed punch that also hits nearby targets. |  | Automatic | Speed Increase 2; (Before choosing Lightning Gauntlet or Infinite Mass Punch or Select Infinite Mass Punch); Not (Before choosing Lightning Throw or Lightning Tornado) |
 | Time Remnant | Summon a temporary duplicate that fights alongside you. | 200 per use | Automatic | Speed Increase 2; (Before choosing Time Remnant or Dimension Rift or Select Time Remnant); Not (Before choosing Lightning Throw or Lightning Tornado or Before choosing Lightning Gauntlet or Infinite Mass Punch) |
 | Dimension Rift | Save a destination and open a rift that carries nearby entities there. | 120 per use | Automatic | Speed Increase 2; (Before choosing Time Remnant or Dimension Rift or Select Dimension Rift); Not (Before choosing Lightning Throw or Lightning Tornado or Before choosing Lightning Gauntlet or Infinite Mass Punch) |
-| Rapid Adaptations | Gain the variant’s adaptive bonuses under the conditions shown in its tree. | Unverified | Automatic | Speed Increase 2; Not (Before choosing Lightning Throw or Lightning Tornado or Before choosing Lightning Gauntlet or Infinite Mass Punch or Before choosing Time Remnant or Dimension Rift) |
-| Galaxy | Recover stamina through the variant’s cosmic energy effect. | Unverified | 90 skill points | Rapid Adaptations |
+| Rapid Adaptations | Gain the variant’s adaptive bonuses under the conditions shown in its tree. |  | Automatic | Speed Increase 2; Not (Before choosing Lightning Throw or Lightning Tornado or Before choosing Lightning Gauntlet or Infinite Mass Punch or Before choosing Time Remnant or Dimension Rift) |
+| Galaxy | Recover stamina through the variant’s cosmic energy effect. |  | 90 skill points | Rapid Adaptations |
 | Toggle Eye Glow | Turn the Speedforce eye glow on or off. | 0 | Free | — |
 
 ## Controls

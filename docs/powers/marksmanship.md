@@ -12,7 +12,7 @@ Trajectory unlocks at 10 mastery points. Ricochet Bullets unlocks at 150 and sup
 | --- | --- | --- | --- | --- |
 | Trajectory | Show the projected bullet path while aiming. Unlocks at 10 mastery points. | — | Automatic | — |
 | Aimbot | Track visible hitboxes while aiming. Unlocks at 200 mastery points and pauses while crouching. | — | Automatic | — |
-| Ricochet Bullets | Enable up to four block bounces per bullet. Unlocks at 150 mastery points. | Unverified | Automatic | — |
+| Ricochet Bullets | Enable up to four block bounces per bullet. Unlocks at 150 mastery points. |  | Automatic | — |
 | Intercept Bullets | Spend one shot and 5 stamina to intercept an incoming projectile within 10 blocks. Unlocks at 300 mastery points. | 5 per shot, plus ammunition | Automatic | — |
 
 ## Controls

@@ -24,10 +24,10 @@ Hold **Absorption/Infusement**, then hold left-click for Bio-Absorbtion or right
 | Fang Vortex | Open all your fangs and produce a vacuum stron enough to attract targets. | 25 every 11 ticks while active | 40 skill points | Fangs |
 | Eyes | Enable the eye modification used by Blood Vision. | — | 20 skill points | Modification |
 | Blood Vision | Track targets carrying your infused blood. | 30 per use | 30 skill points | Eyes |
-| Perfect Cellular Control | Open the advanced Cell Manipulation branch. | Unverified | 4 Genetic Points | Shapeshift |
+| Perfect Cellular Control | Open the advanced Cell Manipulation branch. |  | 4 Genetic Points | Shapeshift |
 | Cell Manipulation | Select a manipulation mode and apply its effect to an eligible target. | 3 every 10 ticks while active | 100 skill points | Perfect Cellular Control |
 | Modification | Choose and activate body forms such as claws, tendrils, fangs and eyes. | — | 5 XP levels | — |
-| Shapeshift | Change into an available appearance through the Biokinesis form controls. | Unverified | 50 skill points | Black Blood-Brambles |
+| Shapeshift | Change into an available appearance through the Biokinesis form controls. |  | 50 skill points | Black Blood-Brambles |
 
 ## Controls
 

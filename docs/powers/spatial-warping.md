@@ -8,15 +8,13 @@ Set a Portal Destination before opening a Portal. Portal Shield is a separate de
 
 ## Abilities and unlocks
 
-Values marked **Trello** come from the older power description and have yet to be confirmed in the current build.
-
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| Teleportation | Teleport to a location in your line of sight. | Unverified | 15 XP levels | — |
-| Portal | Connect your position to the selected portal destination. | Trello: 40 Stamina when opening a portal, 3 stamina per second to maintain it | 10 skill points | — |
+| Teleportation | Teleport to a location in your line of sight. |  | 15 XP levels | — |
+| Portal | Connect your position to the selected portal destination. |  | 10 skill points | — |
 | Breach Blast | Distort space in your palms, and shoot vibrating air at targets. | 20 per use | 26 skill points | — |
 | Vector Beam | Spatially warp an energy beam that distorts local vector fields, locking targets in place by bending the space around their movement paths. | 8 every 10 ticks while active | 51 skill points | — |
-| Vector Rupture | A damaging variation of Vector Beam that inflicts harm by channeling intense spatial vibrations through targets. | Unverified | 191 skill points | Vector Beam |
+| Vector Rupture | A damaging variation of Vector Beam that inflicts harm by channeling intense spatial vibrations through targets. |  | 191 skill points | Vector Beam |
 | Portal Shield | Open a portal in front of you that will send anything near it some distances away from you. | 3 every 10 ticks while active | 88 skill points | — |
 | Elemental Rift | A rupture in space that releases uncontrollable elemental forces, flooding the battlefield with searing heat or surging torrents. | 60 per use | 134 skill points | — |
 

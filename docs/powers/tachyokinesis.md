@@ -18,14 +18,14 @@ Use Speed and raise your cap with Speed Increase. Enhanced Reflexes and Barrage 
 | Barrage | Strike a target repeatedly with rapid punches. | 7 every 10 ticks while active | 20 skill points | — |
 | Speed Smash | Hit targets by running into them at high speed. | 10 every 10 ticks while active | 30 skill points | — |
 | Tornado | Rapidly rotate at such extreme velocities that you generate a localized vortex of spiraling wind currents, forming a self-sustaining tornado. | 100 per use | 65 skill points | — |
-| Speedforce 1 | Select the Speedforce connection path in the skill tree. | Unverified | 6 Genetic Points | Tornado; Speed Increase 1; Speed Increase 2; Speed Increase 3; Speed Smash; Enhanced Reflexes; Barrage |
-| Negative Speedforce | Select the Negative Speedforce connection path in the skill tree. | Unverified | 30 XP levels | Speedforce 1; No other Speedforce path selected |
-| Negative Speedforce Connection | Take lightning damage while holding a Potion of Slowness to evolve. | Unverified | Automatic | Negative Speedforce; Select Negative Speedforce |
-| Enhanced Speedforce | Select the Enhanced Speedforce connection path in the skill tree. | Unverified | 30 XP levels | Speedforce 1; (Before choosing a Speedforce path or Select Enhanced Speedforce) |
-| Enhanced Speedforce Connection | Take lightning damage while Speed is active to evolve. | Unverified | Automatic | Enhanced Speedforce; Select Enhanced Speedforce |
-| Hybrid Speedforce | Select the Hybrid Speedforce connection path in the skill tree. | Unverified | 30 XP levels | Speedforce 1; (Before choosing a Speedforce path or Select Hybrid Speedforce) |
-| Hybrid Speedforce Connection | Take lightning damage with Speed and Slowness at 8 HP or less to evolve. | Unverified | Automatic | Hybrid Speedforce; Select Hybrid Speedforce |
-| Speedforce 2 | Select the Speedforce connection path in the skill tree. | Unverified | 30 XP levels | Speedforce 1; (Before choosing a Speedforce path or Select Speedforce) |
+| Speedforce 1 | Select the Speedforce connection path in the skill tree. |  | 6 Genetic Points | Tornado; Speed Increase 1; Speed Increase 2; Speed Increase 3; Speed Smash; Enhanced Reflexes; Barrage |
+| Negative Speedforce | Select the Negative Speedforce connection path in the skill tree. |  | 30 XP levels | Speedforce 1; No other Speedforce path selected |
+| Negative Speedforce Connection | Take lightning damage while holding a Potion of Slowness to evolve. |  | Automatic | Negative Speedforce; Select Negative Speedforce |
+| Enhanced Speedforce | Select the Enhanced Speedforce connection path in the skill tree. |  | 30 XP levels | Speedforce 1; (Before choosing a Speedforce path or Select Enhanced Speedforce) |
+| Enhanced Speedforce Connection | Take lightning damage while Speed is active to evolve. |  | Automatic | Enhanced Speedforce; Select Enhanced Speedforce |
+| Hybrid Speedforce | Select the Hybrid Speedforce connection path in the skill tree. |  | 30 XP levels | Speedforce 1; (Before choosing a Speedforce path or Select Hybrid Speedforce) |
+| Hybrid Speedforce Connection | Take lightning damage with Speed and Slowness at 8 HP or less to evolve. |  | Automatic | Hybrid Speedforce; Select Hybrid Speedforce |
+| Speedforce 2 | Select the Speedforce connection path in the skill tree. |  | 30 XP levels | Speedforce 1; (Before choosing a Speedforce path or Select Speedforce) |
 | Speedforce Connection | Take lightning damage while holding a Potion of Swiftness to evolve. | — | Automatic | Speedforce 2; Select Speedforce |
 
 ## Controls

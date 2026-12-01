@@ -28,8 +28,8 @@ The [Exosuit overview](./) explains suit construction and modular equipment. Sta
 
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
-| Dismantle | Break a crafted item down into ingredients from a valid recipe. | Unverified | Automatic | — |
-| Modular Exosuit | Unlock advanced exosuit construction. The purchase spends your remaining Genetic Points and resets genetic attributes. | Unverified | All Genetic Points (minimum 4) | — |
+| Dismantle | Break a crafted item down into ingredients from a valid recipe. |  | Automatic | — |
+| Modular Exosuit | Unlock advanced exosuit construction. The purchase spends your remaining Genetic Points and resets genetic attributes. |  | All Genetic Points (minimum 4) | — |
 
 ## Controls
 

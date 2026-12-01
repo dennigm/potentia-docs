@@ -12,8 +12,6 @@ Unlock Death in the Enhanced Speedforce tree to evolve into [Nullspeed](./speedf
 
 ## Abilities and unlocks
 
-Values marked **Trello** come from the older power description and have yet to be confirmed in the current build.
-
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
 | Toggle Sound Effect | Turn the speed sound effects on or off. | 0 | Free | — |
@@ -31,10 +29,10 @@ Values marked **Trello** come from the older power description and have yet to b
 | Lightning Throw | Throw a bolt of lightning at the target. | 60 per use | 50 skill points | Speed Increase 2; Incompatible with Lightning Tornado |
 | Lightning Tornado | Generate a charged vortex that affects nearby targets. | 12 every 10 ticks while active | 50 skill points | Speed Increase 2; (Before choosing Lightning Throw or Lightning Tornado or Select Lightning Tornado) |
 | Lightning Gauntlet | Channel lightning from your hand while the ability is active. | 11 every 10 ticks while active | 60 skill points | Speed Increase 2; (Before choosing Lightning Gauntlet or Infinite Mass Punch or Select Lightning Gauntlet); Not (Before choosing Lightning Throw or Lightning Tornado) |
-| Infinite Mass Punch | Use a high-speed punch that also hits nearby targets. | Trello: 75 Stamina | 60 skill points | Speed Increase 2; (Before choosing Lightning Gauntlet or Infinite Mass Punch or Select Infinite Mass Punch); Not (Before choosing Lightning Throw or Lightning Tornado) |
+| Infinite Mass Punch | Use a high-speed punch that also hits nearby targets. |  | 60 skill points | Speed Increase 2; (Before choosing Lightning Gauntlet or Infinite Mass Punch or Select Infinite Mass Punch); Not (Before choosing Lightning Throw or Lightning Tornado) |
 | Time Remnant | Summon a temporary duplicate that fights alongside you. | 200 per use | 70 skill points | Speed Increase 2; (Before choosing Time Remnant or Dimension Rift or Select Time Remnant); Not (Before choosing Lightning Throw or Lightning Tornado or Before choosing Lightning Gauntlet or Infinite Mass Punch) |
 | Dimension Rift | Save a destination and open a rift that carries nearby entities there. | 120 per use | 70 skill points | Speed Increase 2; (Before choosing Time Remnant or Dimension Rift or Select Dimension Rift); Not (Before choosing Lightning Throw or Lightning Tornado or Before choosing Lightning Gauntlet or Infinite Mass Punch) |
-| Death | Evolve Enhanced Speedforce into Nullspeed. | Unverified | 4 Genetic Points | Speed Increase 3 |
+| Death | Evolve Enhanced Speedforce into Nullspeed. |  | 4 Genetic Points | Speed Increase 3 |
 | Toggle Eye Glow | Turn the Speedforce eye glow on or off. | 0 | Free | — |
 
 ## Controls

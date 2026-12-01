@@ -6,7 +6,7 @@
 - Omit the shared `Toggle Power` control from player-facing power guides.
 - Keep routes stable. Maintain sidebar navigation and relative cross-links when adding pages.
 - Preserve explicit user mechanics. Do not infer balance values or treat planning as implemented behavior.
-- Mark planned/unverified content clearly. Source notes distinguish exported descriptions from the newer Yaka plan.
+- Keep source checks, editorial notes and unconfirmed values in migration or source records. Player guides describe verified gameplay. Leave unconfirmed stats blank.
 - Source reference pages preserve exported wording. Update guides independently; do not silently rewrite the reference copies.
 - Do not regenerate the preview with create-preview.mjs after editorial changes.
 - Run npm run check and npm run build after changes. Test a non-root DOCS_BASE when changing routing/theme configuration.

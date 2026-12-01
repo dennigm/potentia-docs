@@ -1,36 +1,28 @@
 # AI Terminal
 
-::: info Exported specification
-The maximum workspace size and container limit below are proposals in the Trello card, not confirmed implementation limits.
-:::
+An AI Terminal gives an assistant access to storage and workstations in your base. You can use a nearby terminal without an implant.
 
-## AI Terminal
+## Set up a terminal
 
-A placeable terminal displays the AI as an abstract hologram, player head or full player figure.
+1. Place the terminal and insert a bound [AI Chip](./identity).
+2. Set the width, height and depth, then select **Apply area**. The preview outlines the workspace around the terminal.
+3. Keep the storage and supported workstations you want to use within that area. Address the assistant by name in chat.
 
-Players can configure a centered storage/work area:
+| Setting | Limit |
+| --- | --- |
+| Default workspace | 33 × 17 × 33 blocks |
+| Maximum workspace | 129 × 65 × 129 blocks |
+| Mapped positions | Up to 256 storage or workstation positions in loaded chunks |
+| Local contact | Within 16 blocks in the same dimension |
 
-- Default: 33 × 17 × 33 blocks.
-- Maximum proposal: 129 × 65 × 129 blocks.
-- Initial limit proposal: 256 connected containers/workstations.
-- Interaction radius: 16 blocks.
+Workspace dimensions must be odd. If the map is incomplete, inventory counts only include storage the terminal has mapped.
 
-Terminal functions do not require an implant. An implant can access them while within interaction range. You can also connect a chip to a terminal with the same identity to have remote access to your terminal from afar.
+## Access and remote use
 
+The chip owner can use **Access** to grant or revoke access for other players. Players with access can use the terminal. The chip owner controls workspace settings, chip removal and access grants.
 
+Use **Link implant** to connect a compatible [AI implant](./implant) with the same bound identity for remote access. A shared AI identity alone does not grant access to someone else's storage.
 
-## Access and Multiple Chips
+## Production
 
-Chip owners can grant other players access. Shared identity does not automatically share private storage or permissions.
-
-Requests are routed to an accessible implant or terminal that supports the task. Same-identity access points should avoid duplicate responses. Ambiguous choices prompt a short clarification.
-
-
-
-## EMP
-
-EMP makes affected implants and terminals unavailable. HUDs and holograms glitch in the AI’s color. Terminal tasks pause and resume safely afterward.
-
-Removing a terminal chip cancels its tasks without deleting materials already in containers or workstations.
-
-See [AI identities](./identity) and [Technician support](./specializations#technician).
+[Technician and Generalist assistants](./specializations#technician) can use supported workstations in the mapped area. EMP can interrupt access and pause jobs. Removing the terminal chip cancels its jobs. Materials already in storage and workstations remain there.

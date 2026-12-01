@@ -8,15 +8,13 @@ Start with Sonic Blast for a directed attack. Sonic Shockwave and Resonant Tide 
 
 ## Abilities and unlocks
 
-Values marked **Trello** come from the older power description and have yet to be confirmed in the current build.
-
 | Ability | What it does | Stamina | Cost | Prerequisite |
 | --- | --- | --- | --- | --- |
 | Sonic Scream 1 | Open the sound-attack branch and its active controls. | 10 every 10 ticks while active | 20 XP levels | Sonic Scream 1 |
 | Sonic Blast | Create a powerful sonic blast from your scream, capable of destruction. | 80 per use | 80 skill points | Sonic Scream 1 |
 | Sonic Shockwave | With greater control over your sonic scream, you're able to produce sonic waves that are less lethal, but more effective for pushing targets back. | 8 every 10 ticks while active | 100 skill points | Sonic Scream 1 |
 | Resonant Tide | Produce an omnidirectional scream. | 20 every 10 ticks while active | 130 skill points | Sonic Scream 1 |
-| Thunderstrike Shriek | Left-Click while using sonic shockwave to produce sonic waves capable of leveling buildings. | Trello: 50 Stamina Per Second | 190 skill points | Sonic Shockwave; Sonic Scream 1 |
+| Thunderstrike Shriek | Left-Click while using sonic shockwave to produce sonic waves capable of leveling buildings. |  | 190 skill points | Sonic Shockwave; Sonic Scream 1 |
 
 ## Controls
 

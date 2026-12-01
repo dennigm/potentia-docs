@@ -18,5 +18,3 @@ A customizable, offline assistant for resource information, production and speci
 | [Exosuit AI chip](../exosuits/modules#ai-chip) | Add suit information and supported targeting features. |
 
 An AI identity can produce multiple chips. Sharing an identity does not automatically grant access to another player's storage.
-
-See the [original AI card](../reference/ai) for the full exported description. Some terminal limits there are explicitly proposals.
