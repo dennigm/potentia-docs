@@ -38,68 +38,68 @@ For example, this sets the **stored** third slot to Sonic Scream:
 | ID | Power |
 | ---: | --- |
 | 0 | Empty slot |
-| 1 | Ocular Laser Emission |
-| 2 | Cellular Regeneration |
-| 3 | Claw Protrusion |
-| 4 | Tachyokinesis |
-| 5 | Aquatic Physiology |
-| 6 | Translucency |
-| 7 | Crystalized Carbon Skin |
-| 8 | Sonic Scream |
-| 9 | Enhanced Senses |
-| 10 | Biokinesis |
-| 11 | Viltrumite |
-| 12 | Teleportation |
-| 13 | Intangibility |
-| 14 | Power Disruption |
-| 15 | Clairvoyance |
-| 16 | Power Absorption |
-| 17 | Spatial Warping |
-| 18 | Cellular Reinvigoration |
-| 19 | Magnetokinesis |
-| 20 | Umbrakinesis |
-| 21 | Marksmanship |
-| 22 | Pyrokinesis |
-| 23 | Telepathy |
-| 24 | Size Manipulation |
-| 25 | Stockpile · use the dedicated assignment command |
-| 26 | Creation |
-| 27 | Shapeshift |
-| 28 | Copy |
-| 29 | Power Manipulation · use the dedicated assignment command |
-| 30 | Cryokinesis |
-| 31 | Transfer |
-| 32 | Ocular Suppression |
-| 33 | Alveolar Expansion |
-| 34 | Potential |
-| 35 | Shock Absorption |
-| 36 | Genetic Imprint |
-| 37 | Explosion |
-| 38 | Anura Physiology |
-| 39 | Dimensional Storage |
-| 40 | Thermokinesis |
-| 41 | Biological Aptitude |
-| 42 | Telekinesis |
-| 43 | Danger Sense |
-| 44 | Solar Absorption |
-| 45 | Ballistic Precision |
-| 46 | Archery Aptitude |
-| 47 | Adaptation |
-| 48 | Space-Time Manipulation |
-| 49 | Duplication |
-| 50 | Tetrabrachial Physiology |
-| 51 | Mechanical Intuitiveness |
-| 52 | Electrokinesis |
-| 53 | Matter Absorption |
+| 1 | [Ocular Laser Emission](../powers/laser-vision) |
+| 2 | [Cellular Regeneration](../powers/cellular-regeneration) |
+| 3 | [Claw Protrusion](../powers/claw-protrusion) |
+| 4 | [Tachyokinesis](../powers/tachyokinesis) |
+| 5 | [Aquatic Physiology](../powers/aquatic-physiology) |
+| 6 | [Translucency](../powers/translucency) |
+| 7 | [Crystalized Carbon Skin](../powers/crystalized-carbon-skin) |
+| 8 | [Sonic Scream](../powers/sonic-scream) |
+| 9 | [Enhanced Senses](../powers/enhanced-senses) |
+| 10 | [Biokinesis](../powers/biokinesis) |
+| 11 | [Viltrumite](../powers/viltrumite) |
+| 12 | [Teleportation](../powers/teleportation) |
+| 13 | [Intangibility](../powers/intangibility) |
+| 14 | [Power Disruption](../powers/power-disruption) |
+| 15 | [Clairvoyance](../powers/clairvoyance) |
+| 16 | [Power Absorption](../powers/power-absorption) |
+| 17 | [Spatial Warping](../powers/spatial-warping) |
+| 18 | [Cellular Reinvigoration](../powers/cellular-reinvigoration) |
+| 19 | [Magnetokinesis](../powers/magnetokinesis) |
+| 20 | [Umbrakinesis](../powers/umbrakinesis) |
+| 21 | [Marksmanship](../powers/marksmanship) |
+| 22 | [Pyrokinesis](../powers/pyrokinesis) |
+| 23 | [Telepathy](../powers/telepathy) |
+| 24 | [Size Manipulation](../powers/size-manipulation) |
+| 25 | [Stockpile](../powers/stockpile) · use the dedicated assignment command |
+| 26 | [Creation](../powers/creation) |
+| 27 | [Shapeshift](../powers/shapeshifting) |
+| 28 | [Copy](../powers/copy) |
+| 29 | [Power Manipulation](../powers/power-manipulation) · use the dedicated assignment command |
+| 30 | [Cryokinesis](../powers/cryokinesis) |
+| 31 | [Transfer](../powers/transfer) |
+| 32 | [Ocular Suppression](../powers/ocular-suppression) |
+| 33 | [Alveolar Expansion](../powers/alveolar-expansion) |
+| 34 | [Potential](../powers/potential) |
+| 35 | [Shock Absorption](../powers/shock-absorption) |
+| 36 | [Genetic Imprint](../powers/genetic-imprint) |
+| 37 | [Explosion](../powers/explosion) |
+| 38 | [Anura Physiology](../powers/anura-physiology) |
+| 39 | [Dimensional Storage](../powers/dimensional-storage) |
+| 40 | [Thermokinesis](../powers/thermokinesis) |
+| 41 | [Biological Aptitude](../powers/biological-aptitude) |
+| 42 | [Telekinesis](../powers/telekinesis) |
+| 43 | [Danger Sense](../powers/danger-sense) |
+| 44 | [Solar Absorption](../powers/solar-absorption) |
+| 45 | [Ballistic Precision](../powers/ballistic-precision) |
+| 46 | [Archery Aptitude](../powers/archery-aptitude) |
+| 47 | [Adaptation](../powers/adaptation) |
+| 48 | [Space-Time Manipulation](../powers/space-time-manipulation) |
+| 49 | [Duplication](../powers/duplication) |
+| 50 | [Tetrabrachial Physiology](../powers/tetrabrachial-physiology) |
+| 51 | [Mechanical Intuitiveness](../exosuits/engineering) |
+| 52 | [Electrokinesis](../powers/electrokinesis) |
+| 53 | [Matter Absorption](../powers/matter-absorption) |
 | 54 | [Avian Physiology](../powers/avian-physiology) |
-| 1001 | Negative Speedforce |
-| 1002 | Enhanced Speedforce |
-| 1003 | Hybrid Speedforce |
-| 1004 | Speedforce |
-| 1005 | Divine Speedforce |
-| 1006 | Pure Speedforce |
-| 1007 | Nullspeed |
-| 1008 | Galaxy Speedforce |
-| 1009 | Stockpile Embers · managed by Stockpile |
+| 1001 | [Negative Speedforce](../powers/speedforce-negative) |
+| 1002 | [Enhanced Speedforce](../powers/speedforce-enhanced) |
+| 1003 | [Hybrid Speedforce](../powers/speedforce-hybrid) |
+| 1004 | [Speedforce](../powers/speedforce) |
+| 1005 | [Divine Speedforce](../powers/speedforce-divine) |
+| 1006 | [Pure Speedforce](../powers/speedforce-pure) |
+| 1007 | [Nullspeed](../powers/speedforce-null) |
+| 1008 | [Galaxy Speedforce](../powers/speedforce-galaxy) |
+| 1009 | [Stockpile Embers](../powers/stockpile) · managed by Stockpile |
 
 For changing powers through gameplay, see [DNA Segments](../research/dna-segments).

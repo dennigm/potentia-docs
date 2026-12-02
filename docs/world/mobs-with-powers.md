@@ -6,6 +6,8 @@ Eligible mobs have a **0.2%** chance to spawn with active Potentia by default, r
 
 Offspring can also receive powers [through inheritance](./breeding#what-offspring-inherit). To identify a mob's traits and power slots, scan it with a [Genetic Analyzer](../research/genetics-research).
 
+A [Potentia Detector](../research/potentia-detector) can signal when a powered mob passes directly in front of it.
+
 ## How mobs use powers
 
 A mob uses active techniques supported by that power's combat behavior. It needs an attack target and generally needs line of sight and the right distance. Babies and Humans under 13 cannot use these combat techniques. Allied Humans ordered to stay do not use the shared active combat controller.

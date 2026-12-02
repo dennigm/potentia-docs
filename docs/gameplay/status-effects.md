@@ -21,7 +21,7 @@ Suppression ends when the effect expires. [Genetic Imprint](../powers/genetic-im
 | I | Disables non-resistant cybernetics, injected destabilizers and worn electronic restraints. |
 | II and higher | Also disables handheld electronic tools and controls. These include P.O.Y.H.U.G, the Genetic Analyzer, Gene Extractor, Genetic Isolator, Implanter, Electronic Key and held cuff or collar controls. |
 
-Standard and advanced EMP field blocks repeatedly apply level II within 16 and 32 blocks, respectively. [Magnetokinesis](../powers/magnetokinesis) can apply level IV, which currently has the same device restrictions as level II. [EMP Arrows](../weapons/special-arrows) can also temporarily suppress nearby redstone.
+[Electromagnetic Field Generators](../research/electromagnetic-field-generators) repeatedly apply level II within 16 blocks, or 32 blocks for the advanced generator. [Magnetokinesis](../powers/magnetokinesis) can apply level IV, which has the same device restrictions as level II. [EMP Arrows](../weapons/special-arrows) can also temporarily suppress nearby redstone.
 
 ## Movement and combat
 

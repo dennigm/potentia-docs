@@ -121,6 +121,12 @@ export default defineConfig({
         { text: 'Serum Research and Processing', link: '/research/serum-research' },
         { text: 'Genetics Research', link: '/research/genetics-research' },
         { text: 'Research Equipment', link: '/research/equipment' },
+        { text: 'Detection and Suppression Blocks', link: '/research/detection-and-suppression', collapsed: true, items: [
+          { text: 'Potentia Detector', link: '/research/potentia-detector' },
+          { text: 'Depowerment Emitters', link: '/research/depowerment-emitters' },
+          { text: 'Genetic Destabilizer Block', link: '/research/genetic-destabilizer-block' },
+          { text: 'Electromagnetic Field Generators', link: '/research/electromagnetic-field-generators' }
+        ] },
         { text: 'Nucleotides', link: '/research/nucleotides' },
         { text: 'DNA Segments', link: '/research/dna-segments' },
         { text: 'Genetic Destabilizers', link: '/research/genetic-destabilizers' }

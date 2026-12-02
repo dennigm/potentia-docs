@@ -18,6 +18,10 @@ Use **Craft** to combine marked pieces for a first formula or to make vials from
 
 Place the holder directly above an active beacon in its vertical beam. For Gamma Potentia research, insert a Potentia V vial and select **Start**. A blocked or inactive beam resets exposure. Closing the interface during first research cancels exposure and returns the sample. Keep the beam active when starting and collecting repeat treatments.
 
+### Detection and suppression blocks
+
+See [Detection and Suppression Blocks](./detection-and-suppression) for the Potentia Detector, Depowerment Emitters, Genetic Destabilizer block and EMP field generators.
+
 ## Assigned instruments
 
 Put the preceding serum vial in **Sample**, check the measurements in **References** and use **Experiment** to submit a solution. The following cues help you decide what to test.

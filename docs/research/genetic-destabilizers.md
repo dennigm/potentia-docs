@@ -12,7 +12,9 @@ The [Imminuere serums](../serums/imminuere) apply the same effect for ten minute
 
 ## Genetic Destabilizer block
 
-Supply a redstone signal to apply Genetic Destabilizer III to living entities in a box extending 16 blocks from the device in each direction. The effect is refreshed once per second while the block is powered. Turn off the signal or move outside the area to let the effect expire. The block drops itself when mined with the correct tool.
+The [Genetic Destabilizer block](./genetic-destabilizer-block) applies Genetic Destabilizer III in a box extending 16 blocks in each direction when supplied with redstone.
+
+[Depowerment Emitters](./depowerment-emitters) apply level I or II in short, directional pulses.
 
 ## Destabilizer Cuffs and Collar
 
