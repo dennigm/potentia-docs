@@ -93,6 +93,7 @@ export default defineConfig({
         { text: 'Explosion', link: '/powers/explosion' },
         { text: 'Thermokinesis', link: '/powers/thermokinesis' },
         { text: 'Magnetokinesis', link: '/powers/magnetokinesis' },
+        { text: 'Avian Physiology', link: '/powers/avian-physiology' },
         { text: 'Creation', link: '/powers/creation' },
         { text: 'Mechanical Intuitiveness', link: '/exosuits/engineering' },
         { text: 'Telekinesis', link: '/powers/telekinesis' },

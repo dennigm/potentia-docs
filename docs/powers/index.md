@@ -42,6 +42,7 @@
 - [Explosion](./explosion)
 - [Thermokinesis](./thermokinesis)
 - [Magnetokinesis](./magnetokinesis)
+- [Avian Physiology](./avian-physiology)
 - [Creation](./creation)
 - [Mechanical Intuitiveness](../exosuits/engineering)
 - [Telekinesis](./telekinesis)

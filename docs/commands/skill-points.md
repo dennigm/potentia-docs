@@ -17,6 +17,7 @@ The first example adds 10 Combat Skillpoints. The second sets the Laser Vision b
 | Anura Physiology | `potentia:anura_physiology/skillpoints` |
 | Aquatic Physiology | `potentia:aquatic_physiology/skillpoints` |
 | Archery Aptitude | `potentia:archery_aptitude/skillpoints` |
+| [Avian Physiology](../powers/avian-physiology) | `potentia:avian_physiology/skillpoints` |
 | Ballistic Precision | `potentia:ballistic_precision/skillpoints` |
 | Biokinesis | `potentia:biokinesis/skillpoints` |
 | Cellular Regeneration | `potentia:cellular_regeneration/skillpoints` |

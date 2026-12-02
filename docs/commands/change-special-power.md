@@ -91,6 +91,7 @@ For example, this sets the **stored** third slot to Sonic Scream:
 | 51 | Mechanical Intuitiveness |
 | 52 | Electrokinesis |
 | 53 | Matter Absorption |
+| 54 | [Avian Physiology](../powers/avian-physiology) |
 | 1001 | Negative Speedforce |
 | 1002 | Enhanced Speedforce |
 | 1003 | Hybrid Speedforce |
