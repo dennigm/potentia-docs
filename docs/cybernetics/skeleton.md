@@ -4,7 +4,7 @@ One skeleton slot for reinforcement, fall control or electromagnetic protection.
 
 | Implant | Stability cost | Effect |
 | --- | ---: | --- |
-| [Adamantium Coated Skeleton](#adamantium-coated-skeleton) | 15% | Reinforces the skeleton and reduces flight speed. |
+| [Adamantium Coated Skeleton](#adamantium-coated-skeleton) | 15% | Adds 60 armor and 15 armor toughness. Slows movement and flight. |
 | Inertial Reduction System | 7% | Slows falling while not crouching. |
 | Electromagnetic Attenuation | 23% | Removes and prevents electromagnetic pulse. |
 

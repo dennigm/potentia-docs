@@ -4,7 +4,7 @@ The reactor generates RF. The Energy System transfers it to the suit. The Energy
 
 ## Arc Reactor
 
-Reactors I–III use **Palladium Nuggets**. Reactor IV uses a permanent **Vibranium core**. A reactor has its own reserve and generates RF at its own rate. The suit uses its embedded reactor when present and can use one from the Curios chest slot otherwise.
+Reactors I–III use **Palladium Nuggets**, crafted from ingots made from [Palladium Ore](../world/palladium-ore). Reactor IV uses a permanent **Vibranium core**. A reactor has its own reserve and generates RF at its own rate. The suit uses its embedded reactor when present and can use one from the Curios chest slot otherwise.
 
 | Reactor | Reactor reserve | Generation | Fuel |
 | --- | ---: | ---: | --- |

@@ -5,9 +5,9 @@ Four arm slots, one upper and one lower segment on each side. Lower arms support
 | Implant | Stability cost | Effect |
 | --- | ---: | --- |
 | Biological Upper Arm | 0% | A biological upper arm. |
-| SERA Upper Arm | 2% | Reinforced upper arm that strengthens physical attacks. |
+| SERA Upper Arm | 2% | Adds 1 attack damage per arm. |
 | Biological Lower Arm | 0% | A biological lower arm. |
-| SERA Lower Arm | 2% | Reinforced lower arm that strengthens physical attacks. |
+| SERA Lower Arm | 2% | Adds 1 punch damage per arm. |
 | [Mantis Lower Arm](./arms/mantis-lower-arm) | 5% | Retractable forearm blade. Deploy both for faster attacks. |
 | [Integrated Equipment Bay](./arms/integrated-equipment-bay) | 4% | Store and use an item from a retractable mount in either lower arm. |
 

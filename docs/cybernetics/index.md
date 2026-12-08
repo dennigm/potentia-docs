@@ -19,4 +19,5 @@ Use a [Cybernetic Station](./station) to select the appropriate body slot and in
 
 - [AI assistants](../ai/) provide specialized information and functions through a dedicated implant slot.
 - [Operating Systems](./operating-systems) use the spine slot and include Yaka Centauri, Sandevistan and other active systems.
+- [Hacking](./hacking) lets you connect to redstone devices and compatible electronic equipment.
 - [Exosuits](../exosuits/) are physical powered suits with their own module and maintenance systems.

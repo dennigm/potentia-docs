@@ -31,6 +31,12 @@ Choose Fire Mode for heat attacks or Frost Mode for cold attacks. Temperature Co
 | Flashfreeze Fist | Freeze your flashfire fist, making the impact consist of both ice and fire. | 250 per use | 50 skill points | Phosphor |
 | Coldflames | Both burn and freeze targets with coldflames. | 16 every 10 ticks while active | 50 skill points | Phosphor |
 
+## Smelting and furnace heat
+
+With **Fire Mode** active, hold a furnace-smeltable item, crouch and hold **Use** (right-click by default). This processes one item per second and puts the result in your inventory. You need room for the output. Hand smelting uses the regular furnace recipe and costs no extra stamina.
+
+Aim **Flamethrower** directly at a furnace, blast furnace or smoker to supply fuel heat. One second of contact adds the burn time of one block of coal, up to that same limit. The oven keeps burning after you stop firing and cooks at its normal speed. This works in any [destruction mode](../gameplay/destruction).
+
 ## Controls
 
 | Ability | Input | When available |

@@ -5,7 +5,7 @@ The single spine slot takes one Operating System. The separate AI slot can still
 | Implant | Stability cost | Effect |
 | --- | ---: | --- |
 | B.E.R.S.E.R.K | 18% | Temporarily enhances combat strength and mobility. |
-| N.E.X.U.S | 15% | Remote redstone control and targeted EMP. |
+| [N.E.X.U.S](./hacking) | 20% | Remote electronic control, manual defense and targeted EMP. |
 | Sandevistan - Stryker M-4 | 40% | Time dilation with heightened perception. |
 | Sandevistan - Zolomon X-9 | 40% | Powerful time dilation with heightened perception. |
 | Neural Memory Extension | +20% stability | Provides additional neural capacity for cybernetic implants. |
@@ -16,7 +16,7 @@ The single spine slot takes one Operating System. The separate AI slot can still
 
 ## B.E.R.S.E.R.K
 
-Press its ability key for a 60-second boost to combat and movement. It increases stats such as strength, resistance, toughness, speed and jump height. The ability has a 10-minute cooldown.
+Press its ability key for **60 seconds** of +10 attack damage, +15 armor, +10 armor toughness, +20% knockback resistance, +0.25 movement speed and +0.5 jump strength. When it ends, Slowness and Weakness last 90 seconds and Nausea lasts 30 seconds. The cooldown is 10 minutes.
 
 ## Sandevistan
 

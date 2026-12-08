@@ -20,7 +20,7 @@ Start with Frost and its first attacks. Frost Beam and Blizzard apply cold over 
 | Blizzard | Apply freezing effects across the area around you. | 200 per use | 80 skill points | — |
 | Ice Surf | Generate ice under or ahead of yourself to travel across the surface. | 6 every 10 ticks while active | 90 skill points | — |
 | Absolute Zero | Open further cryokinetic upgrades. |  | 3 Genetic Points | Ice Surf; Blizzard; Frost Beam; Frost Blast; Ice Spikes; Icicle; Glacial Wall |
-| Iceman | Enter an ice form. |  | 80 skill points | Absolute Zero |
+| Iceman | Enter an ice form that automatically regrows missing limbs. | Uses Frost for regrowth | 80 skill points | Absolute Zero |
 | Ice Age | Open the branch for shaping your ice into tools and a shield. |  | 50 skill points | Iceman |
 | Sword | Shape ice into a sword for melee combat. |  | 5 skill points | Ice Age |
 | Shovel | Shape ice into a shovel for digging. |  | 5 skill points | Ice Age |
@@ -28,6 +28,16 @@ Start with Frost and its first attacks. Frost Beam and Blizzard apply cold over 
 | Axe | Shape ice into an axe for chopping wood. |  | 5 skill points | Ice Age |
 | Hoe | Shape ice into a hoe for tilling soil. |  | 5 skill points | Ice Age |
 | Shield | Shape an ice shield to defend yourself. |  | 5 skill points | Ice Age |
+
+## Iceman limb regrowth
+
+While in **Iceman** form, missing arm and leg segments begin regrowing automatically if you have enough Frost. Each segment costs **10% of your maximum Frost**, paid when regrowth begins. A complete arm or leg uses two segments. Several segments can grow at once, with missing leg segments prioritized over arms.
+
+Each segment takes **2 seconds** to become usable. Completed segments remain biological after you leave Iceman form. Leaving the form before a segment finishes stops its regrowth without refunding the Frost. Installed cybernetics stay in place. See [Limbs & limb loss](../cybernetics/limbs).
+
+## Iceman and Flame Coat
+
+If you have both powers, you can use Iceman and [Pyrokinesis Flame Coat](./pyrokinesis#abilities-and-unlocks) together. Ice covers mostly the right side of your body and fire covers mostly the left. The combination changes your appearance only.
 
 ## Controls
 

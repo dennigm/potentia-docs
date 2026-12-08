@@ -160,6 +160,7 @@ export default defineConfig({
           { text: 'Motor Chips', link: '/cybernetics/chips' },
           { text: 'AI Chip', link: '/cybernetics/ai' }
         ] },
+        { text: 'Hacking', link: '/cybernetics/hacking' },
         { text: 'Stability & cyberpsychosis', link: '/cybernetics/stability' },
         { text: 'Limbs & limb loss', link: '/cybernetics/limbs' },
         { text: 'Cybernetic Station', link: '/cybernetics/station' }
@@ -209,7 +210,8 @@ export default defineConfig({
         { text: 'Overview', link: '/world/' },
         { text: 'Humans', link: '/world/humans' },
         { text: 'Breeding', link: '/world/breeding' },
-        { text: 'Mobs with Powers', link: '/world/mobs-with-powers' }
+        { text: 'Mobs with Powers', link: '/world/mobs-with-powers' },
+        { text: 'Palladium Ore', link: '/world/palladium-ore' }
       ] },
       { text: 'Commands and Configuration', collapsed: true, items: [
         { text: 'Overview', link: '/commands/' },

@@ -14,6 +14,12 @@ Tracks nearby enemies and provides colored target markers. It also supports comp
 ## Explorer
 Locates structures and biomes within 500 blocks and displays one active waypoint.
 
+## Hacker
+Opens the [hacking panel](../cybernetics/hacking) through AI conversation and provides level 2 access to compatible devices.
+
+## Security
+Protects the equipment that hosts the AI. An implanted AI protects cybernetics, a suit AI protects its exosuit, and a terminal AI protects supported devices in its workspace.
+
 ## Generalist
 Combines the specializations at a higher crafting cost.
 

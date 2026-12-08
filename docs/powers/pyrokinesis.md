@@ -18,7 +18,13 @@ Use Thermogenic Conversion to access the fire branch. Fireball and Flamethrower 
 | Thermogenic Absorbtion | Absorb external fire to replenish your stored heat. | 3 every 10 ticks while active | 14 skill points | — |
 | Supernova | Release your stored thermal energy in one burst. |  | 129 skill points | — |
 | Enhanced Flame | Use a hotter form of flame for upgraded attacks. |  | 3 Genetic Points | Supernova; Fireball; Flamethrower; Thermogenic Absorbtion; Fire Immunity; Flaming Fists |
-| Flame Coat | Surround yourself with flames. |  | 178 skill points | Enhanced Flame |
+| Flame Coat | Surround yourself with flames. Can be used with [Iceman](./cryokinesis#iceman-and-flame-coat) for a combined ice and fire appearance. |  | 178 skill points | Enhanced Flame |
+
+## Smelting and furnace heat
+
+With **Flaming Fists** or **Flame Coat** active, hold a furnace-smeltable item, crouch and hold **Use** (right-click by default). This processes one item per second and puts the result in your inventory. You need room for the output. Hand smelting uses the regular furnace recipe and costs no extra stamina.
+
+Aim **Flamethrower** directly at a furnace, blast furnace or smoker to supply fuel heat. One second of contact adds the burn time of one block of coal, up to that same limit. The oven keeps burning after you stop firing and cooks at its normal speed. This works in any [destruction mode](../gameplay/destruction).
 
 ## Controls
 

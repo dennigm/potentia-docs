@@ -12,7 +12,7 @@ These are the base chances for a target with **20 maximum HP (10 hearts)**. Curr
 | Potentia | 20% | 10% | 70% | Restores 1 HP every 5 seconds. |
 | Alpha Potentia | 5% | 35% | 60% | Adds 20 armor points. |
 | Beta Potentia | 5% | 45% | 50% | Clears Poison. |
-| Potentia V | 25% | 25% | 50% | Adds periodic stamina recovery while stamina is below full. |
+| Potentia V | 25% | 25% | 50% | Increases normal [stamina recovery](../gameplay/stamina#spending-and-recovery) by 10%. |
 | Gamma Potentia | 35% | 25% | 40% | While affected by Radiation, grants Strength and Regeneration and restores stamina. Radiation itself can still hurt you. |
 | Delta Potentia | 35% | 40% | 25% | Adds 20 percentage points to each development group at 80% or less, if the player has no prior serum trait. |
 | Potentia Omicron | 70% | 5% | 25% | Restores 1 HP every half second while at 9 HP or less. |

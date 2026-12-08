@@ -4,14 +4,14 @@ Three slots for skin and muscle implants. These cover protection, breathing, mov
 
 | Implant | Stability cost | Effect |
 | --- | ---: | --- |
-| Thermal Resistance Layer | 3% | Protects against fire. |
-| Kevlar Weave Layer | 3% | Protects against basic projectiles. |
+| Thermal Resistance Layer | 3% | Grants immunity to fire damage. |
+| Kevlar Weave Layer | 3% | Grants immunity to damage from bullets. |
 | Amphibious Respiration System | 3% | Allows breathing underwater. |
-| Synthetic Muscle Fibers | 3% | Replaces natural muscle fibers to strengthen physical attacks. |
-| Dermal Chromatophore | 4% | Blends the body into its surroundings with active camouflage. |
-| Low-Mass Myofiber | 2% | Lighter muscles improve sprinting, agility and jump height. |
-| Reactive Dermal Plating | 2% | Hardens the skin against impacts and injury. |
-| Photosynthetic Dermis | 2% | Restores food and saturation in direct daylight. |
+| Synthetic Muscle Fibers | 3% | Adds 2 attack damage per implant. |
+| Dermal Chromatophore | 4% | Camouflage reduces body opacity to 6% when active. |
+| Low-Mass Myofiber | 2% | Per implant, adds 0.1 movement speed while sprinting, boosts jump height and adds a 0.2 forward boost on sprint-jumps. |
+| Reactive Dermal Plating | 2% | Adds 10 armor and 3 armor toughness per implant. |
+| Photosynthetic Dermis | 2% | In direct sunlight, each implant restores 1 food point and some saturation every 8 seconds. Stops at 16 food points. |
 
 
 
