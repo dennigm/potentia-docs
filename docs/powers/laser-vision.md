@@ -1,6 +1,6 @@
 # Ocular Laser Emission
 
-Fire a beam from your eyes and switch between unlocked emission stages.
+Energy is released through the eyes in a concentrated beam.
 
 ## Use the power
 

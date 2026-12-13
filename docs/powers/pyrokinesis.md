@@ -1,6 +1,6 @@
 # Pyrokinesis
 
-Generate fire for ranged attacks and cover your body or fists in flame.
+Pyrokinesis generates and shapes heat and flame.
 
 ## Use the power
 

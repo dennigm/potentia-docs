@@ -1,6 +1,6 @@
 # Teleportation
 
-Move yourself between locations without crossing the space between them.
+Teleportation scans the body at subatomic precision and recreates its structure elsewhere through quantum tunneling.
 
 ## Use the power
 

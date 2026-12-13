@@ -1,6 +1,6 @@
 # Cryokinesis
 
-Freeze targets and build ice attacks, walls and tools.
+Cryokinesis slows molecular motion to draw thermal energy out of matter, rapidly cooling or freezing it.
 
 ## Use the power
 

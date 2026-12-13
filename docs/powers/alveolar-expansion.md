@@ -1,6 +1,6 @@
 # Alveolar Expansion
 
-Release stored air or fluid as a directed stream.
+Specialized lungs store air and fluids under pressure and expel them in concentrated currents.
 
 ## Use the power
 

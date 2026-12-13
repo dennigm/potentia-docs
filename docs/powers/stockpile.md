@@ -1,6 +1,6 @@
 # Stockpile
 
-Build up a reserve of power and pass it to a successor.
+Stockpile accumulates a reserve of biological energy that passes from one bearer to the next and grows with each succession.
 
 ## Use the power
 

@@ -1,6 +1,6 @@
 # Size Manipulation
 
-Shrink or enlarge your character using the sizes you have unlocked.
+Size Manipulation changes the body's scale by adjusting molecular spacing and redistributing mass.
 
 ## Use the power
 

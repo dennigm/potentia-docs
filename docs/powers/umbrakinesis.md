@@ -1,6 +1,6 @@
 # Umbrakinesis
 
-Use darkness to create shadows, attacks and a separate shadow form.
+Umbrakinesis shapes darkness by altering the behavior of light within low-photon energy fields.
 
 ## Use the power
 

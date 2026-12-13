@@ -1,6 +1,6 @@
 # Explosion
 
-Use the nitroglycerin meter for explosive strikes and blasts.
+The body produces volatile sweat that can be ignited to generate explosive force.
 
 ## Use the power
 

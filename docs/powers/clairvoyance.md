@@ -1,6 +1,6 @@
 # Clairvoyance
 
-Search for entities, structures or players from the command line.
+Clairvoyance extends perception beyond the ordinary senses to distant places, hidden objects and unseen events.
 
 ## Search commands
 

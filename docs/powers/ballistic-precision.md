@@ -1,6 +1,6 @@
 # Ballistic Precision
 
-Throw a held item along a controlled path and use it as a projectile.
+An instinctive sense of momentum and trajectory makes it possible to predict the flight of thrown objects.
 
 ## Use the power
 

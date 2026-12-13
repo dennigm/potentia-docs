@@ -1,6 +1,6 @@
 # Adaptation
 
-Build resistances through repeated exposure to damage.
+The body responds to repeated threats by adapting its biology to resist them.
 
 ## Use the power
 

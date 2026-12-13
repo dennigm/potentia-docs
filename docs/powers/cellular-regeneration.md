@@ -1,6 +1,6 @@
 # Cellular Regeneration
 
-Cellular Regeneration heals injuries using [stamina](../gameplay/stamina). **Complete Regeneration** lets you survive an otherwise lethal hit when the ability is active, then recover missing body parts.
+Accelerated cell replacement repairs damaged tissue and rebuilds missing parts of the body.
 
 ## Heal and recover
 

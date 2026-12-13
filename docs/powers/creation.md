@@ -1,6 +1,6 @@
 # Creation
 
-Create a selected item in an unlocked creation slot.
+Creation rearranges the molecules in the body's fat cells into nonliving matter.
 
 ## Set up a slot
 

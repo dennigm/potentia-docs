@@ -1,6 +1,6 @@
 # Tachyokinesis
 
-Build speed and use it for fast melee attacks, evasions and movement.
+Potentia enhances the nervous system and develops fast-twitch muscle fibers, allowing the body to move and react at extraordinary speeds.
 
 ## Use the power
 

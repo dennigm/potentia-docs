@@ -1,6 +1,6 @@
 # Power Disruption
 
-Suppress Potentia through a field, touch or Void ability.
+The body emits a biofrequency that interferes with Potentia in the bloodstream, including in the person emitting it.
 
 ## Use the power
 

@@ -1,6 +1,6 @@
 # Transfer
 
-Move one of your active special powers to another character.
+Transfer passes the Potentia mutation responsible for a special power from one individual to another.
 
 ## Select power slots
 

@@ -1,6 +1,6 @@
 # Copy
 
-Temporarily use an eligible power from another character.
+Copy temporarily replicates another individual's Potentia mutations, reproducing the power those mutations express.
 
 ## Use the power
 

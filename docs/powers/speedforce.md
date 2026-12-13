@@ -1,6 +1,6 @@
 # Speedforce
 
-Speedforce builds on [Tachyokinesis](./tachyokinesis). Use the Speed control to change how you move and buy individual techniques in the current variant's tree.
+Speedforce manipulates photons to harness tachyon energy, making hypersonic movement possible.
 
 ## Connect through Tachyokinesis
 

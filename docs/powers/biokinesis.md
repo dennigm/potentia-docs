@@ -1,6 +1,6 @@
 # Biokinesis
 
-Reshape your own body and use infused blood to affect other targets.
+Biokinesis reshapes living tissue by controlling the biological processes that govern its form.
 
 ## Use the power
 

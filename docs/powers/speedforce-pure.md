@@ -1,6 +1,6 @@
 # Pure Speedforce
 
-Pure Speedforce is the next form after Divine Speedforce.
+In Pure Speedforce, the bearer embodies the concept of speed itself.
 
 ## Obtain it
 

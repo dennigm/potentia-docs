@@ -1,6 +1,6 @@
 # Sonic Scream
 
-Use sound attacks against targets or spread a shockwave around you.
+Mutated vocal cords produce sound waves powerful enough to carry physical force.
 
 ## Use the power
 

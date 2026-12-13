@@ -1,6 +1,6 @@
 # Divine Speedforce
 
-Divine Speedforce is an upgrade of standard Speedforce with further speed upgrades.
+Divine Speedforce grants direct control over photon energy, bringing speed itself under the bearer’s command.
 
 ## Obtain it
 

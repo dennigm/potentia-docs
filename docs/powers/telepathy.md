@@ -1,6 +1,6 @@
 # Telepathy
 
-Detect nearby minds, send thoughts, command mobs and take direct control of a target with Mind Domination.
+Telepathy perceives thoughts and alters neural signals, making it possible to communicate or influence another mind.
 
 ## Use the power
 

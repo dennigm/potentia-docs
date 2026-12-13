@@ -1,6 +1,6 @@
 # Electrokinesis
 
-Store electrical energy and spend it on lightning, movement or discharge.
+Electrokinesis controls electrical currents and stores absorbed electrical energy in the body.
 
 ## Use the power
 

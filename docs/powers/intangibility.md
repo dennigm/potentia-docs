@@ -1,6 +1,6 @@
 # Intangibility
 
-Phase through solid blocks and later bring another entity with you.
+The body can lower its density enough for its atoms to pass through solid matter.
 
 ## Use the power
 

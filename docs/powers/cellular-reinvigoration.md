@@ -1,10 +1,10 @@
 # Cellular Reinvigoration
 
-Cellular Reinvigoration adds to your [stamina recovery](../gameplay/stamina#spending-and-recovery) every four seconds. It starts at **10% of the base-rate calculation**. Higher tiers replace the previous bonus. Recovery restores stamina and has no activation cost.
+Accelerated metabolism helps cells replenish their energy reserves.
 
 ## Recover stamina and earn skill points
 
-Spend stamina so the power has room to restore it. Recovering stamina through this power builds its own skill-point progress. The bonus does not run while stamina is full or negative. [Genetic Destabilizer](../research/genetic-destabilizers) suppresses it.
+The bonus applies to ordinary [stamina recovery](../gameplay/stamina#spending-and-recovery) every four seconds and requires no activation. Recovering stamina through this power builds its own skill-point progress. The bonus does not run while stamina is full or negative. [Genetic Destabilizer](../research/genetic-destabilizers) suppresses it.
 
 ## Upgrade recovery
 

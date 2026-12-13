@@ -1,6 +1,6 @@
 # Enhanced Senses
 
-Find targets through sight, hearing or scent.
+Potentia heightens the senses, making faint sights, sounds and scents easier to perceive.
 
 ## Use the power
 

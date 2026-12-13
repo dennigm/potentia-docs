@@ -1,6 +1,6 @@
 # Nullspeed
 
-Nullspeed slows nearby targets at high speed and can apply Wither during Speed Boost.
+Nullspeed creates a difference in speed by draining motion from the world around its bearer, leaving their own motion intact.
 
 ## Obtain it
 

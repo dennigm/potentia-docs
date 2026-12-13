@@ -1,6 +1,6 @@
 # Power Manipulation
 
-Take, keep and give away eligible special powers.
+Power Manipulation acts directly on the mutations that encode special powers, allowing those mutations to be taken or passed between individuals.
 
 ## Select power slots
 

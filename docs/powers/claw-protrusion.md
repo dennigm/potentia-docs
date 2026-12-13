@@ -1,6 +1,6 @@
 # Claw Protrusion
 
-Extend retractable claws for unarmed combat and unlock related attacks.
+The skeleton develops retractable claws that extend through the hands.
 
 ## Use the power
 

@@ -1,6 +1,6 @@
 # Archery Aptitude
 
-Improve bow and crossbow handling as you fire more shots.
+An instinctive grasp of bow mechanics and arrow trajectories guides each shot.
 
 ## Use the power
 

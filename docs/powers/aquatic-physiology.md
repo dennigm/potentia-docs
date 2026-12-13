@@ -1,6 +1,6 @@
 # Aquatic Physiology
 
-Swim faster, breathe underwater and command aquatic animals.
+Potentia reshapes the body for life underwater, altering how it breathes, moves and senses its surroundings.
 
 ## Underwater abilities
 

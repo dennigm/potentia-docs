@@ -1,6 +1,6 @@
 # Negative Speedforce
 
-Negative Speedforce adds Timeline Duplication and can evolve into Nullspeed.
+Negative Speedforce manipulates dark energy to harness tachyon energy.
 
 ## Obtain it
 

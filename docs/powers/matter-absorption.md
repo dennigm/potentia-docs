@@ -1,6 +1,6 @@
 # Matter Absorption
 
-Coat your limbs with an absorbed material and shape covered hands into tools.
+The body takes on the physical properties of absorbed materials, forming a layer of the material over its limbs.
 
 ## Use the power
 

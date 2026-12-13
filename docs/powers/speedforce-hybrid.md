@@ -1,6 +1,6 @@
 # Hybrid Speedforce
 
-Hybrid Speedforce combines the two connections and opens the Galaxy branch.
+Hybrid Speedforce manipulates both photons and dark energy to harness tachyon energy.
 
 ## Obtain it
 

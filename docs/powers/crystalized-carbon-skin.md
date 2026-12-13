@@ -1,6 +1,10 @@
 # Crystalized Carbon Skin
 
-Crystalized Carbon Skin adds **100 armor points** and blocks damage from attacks classified as bullets by Potentia. It is passive and requires no activation key.
+An inconspicuous outer layer of crystalline carbon makes the skin as hard as diamond.
+
+## Effects
+
+Crystalized Carbon Skin adds **100 armor points** and blocks damage from attacks classified as bullets by Potentia.
 
 [Genetic Destabilizer](../research/genetic-destabilizers) disables the armor bonus and bullet immunity. Other sources of armor still follow their own rules.
 

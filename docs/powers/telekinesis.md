@@ -1,6 +1,6 @@
 # Telekinesis
 
-Move targets and blocks, stop projectiles or create protective fields.
+Telekinesis exerts force at a distance by shaping focused psychokinetic fields.
 
 ## Use the power
 

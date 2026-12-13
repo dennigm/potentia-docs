@@ -1,6 +1,6 @@
 # Avian Physiology
 
-Grow wings for flight, melee strikes and defense. Unlock Feather Manipulation to detach feathers and use them as weapons, grab targets or scout an area.
+The body grows feathered wings and can guide detached feathers independently. Lost feathers grow back.
 
 ## Feather reserve and flight
 

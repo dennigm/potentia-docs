@@ -1,6 +1,6 @@
 # Shapeshift
 
-Save the appearance of a player or mob and switch into that form.
+Rapid cellular reorganization allows the body to reproduce the appearance of another person or organism.
 
 ## Set up a slot
 

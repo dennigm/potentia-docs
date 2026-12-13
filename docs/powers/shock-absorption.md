@@ -1,6 +1,10 @@
 # Shock Absorption
 
-Shock Absorption is passive. While active, it blocks fall and explosion damage and adds 60 percentage points of knockback resistance.
+Potentia reorganizes cells into elastic lattices that disperse the force of impacts and shockwaves.
+
+## Effects
+
+While active, Shock Absorption blocks fall and explosion damage and adds 60 percentage points of knockback resistance.
 
 Qualifying shockwave and impact attacks deal one fifth of their usual damage. [Genetic Destabilizer](../research/genetic-destabilizers) suppresses these protections.
 

@@ -1,6 +1,6 @@
 # Mechanical Intuitiveness
 
-Increased understanding of how objects are constructed and how their components fit together
+Mechanical Intuitiveness gives its bearer an instinctive understanding of how machines are built, how their parts fit together and how to take them apart.
 
 **Dismantle**
 

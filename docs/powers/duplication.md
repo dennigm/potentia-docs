@@ -1,6 +1,6 @@
 # Duplication
 
-Create physical clones you can direct individually or as a group.
+Duplication produces autonomous physical copies of the body.
 
 ## Use the power
 

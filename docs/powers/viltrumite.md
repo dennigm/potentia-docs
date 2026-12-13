@@ -1,6 +1,6 @@
 # Viltrumite
 
-Gain enhanced physical traits and flight, then unlock specialized combat techniques.
+Viltrumite DNA gives rise to an alien physiology capable of flight and exceptional physical strength. The body grows stronger with age, and the same genetic material can express itself differently in different individuals.
 
 ## Use the power
 

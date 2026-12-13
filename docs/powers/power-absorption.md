@@ -1,6 +1,6 @@
 # Power Absorption
 
-Take an eligible active power from another target into one of your slots.
+The body can absorb another individual's Potentia-mutated genetic material and adapt to express the power it carries.
 
 ## Select power slots
 

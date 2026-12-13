@@ -1,6 +1,6 @@
 # Tetrabrachial Physiology
 
-Gain a second pair of arms with independent equipment and controls.
+The body develops a second pair of upper limbs with independent motor control.
 
 ## Hand controls
 

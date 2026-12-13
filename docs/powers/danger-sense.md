@@ -1,6 +1,6 @@
 # Danger Sense
 
-Automatically evade some incoming attacks.
+The subconscious picks up environmental cues and signs of hostile intent before a threat becomes consciously apparent.
 
 ## Use the power
 

@@ -1,6 +1,6 @@
 # Magnetokinesis
 
-Collect metal and use its reserve for tools, projectiles and electromagnetic abilities.
+Magnetokinesis generates and shapes magnetic fields, exerting force on ferromagnetic matter and influencing electromagnetic phenomena.
 
 ## Use the power
 

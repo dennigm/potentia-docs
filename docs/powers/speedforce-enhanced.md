@@ -1,6 +1,6 @@
 # Enhanced Speedforce
 
-Enhanced Speedforce is a lightning connection that depends on an active Speed effect.
+Enhanced Speedforce manipulates photons to harness tachyon energy and amplifies it with a second energy source generated through chemical reactions.
 
 ## Obtain it
 

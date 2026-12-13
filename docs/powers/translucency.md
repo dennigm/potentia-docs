@@ -1,6 +1,6 @@
 # Translucency
 
-Bend light around your body to become invisible.
+Mutated skin cells bend light around the body, rendering it invisible.
 
 ## Use the power
 

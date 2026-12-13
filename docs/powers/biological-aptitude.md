@@ -1,6 +1,6 @@
 # Biological Aptitude
 
-Biological Aptitude improves genetic analysis, power isolation and timed serum production. Its benefits remain available under Genetic Destabilizer.
+Biological Aptitude gives its bearer an instinctive understanding of living organisms and the genetics that shape them.
 
 ## Read an advanced genetic scan
 
@@ -23,4 +23,4 @@ Roll it as a special power or integrate its [stored-power DNA](../research/dna-s
 
 ## Availability
 
-**Unlocks:** Available when Biological Aptitude is active. Advanced scanning uses the Genetic Analyzer’s normal controls. Breeding uses the command above.
+**Unlocks:** Available when Biological Aptitude is active. Its benefits remain available under Genetic Destabilizer. Advanced scanning uses the Genetic Analyzer’s normal controls. Breeding uses the command above.

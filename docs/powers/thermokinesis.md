@@ -1,6 +1,6 @@
 # Thermokinesis
 
-Switch between fire and frost abilities using the power's mode controls.
+Thermokinesis regulates heat transfer, moving thermal energy into or out of matter to generate extreme heat or cold.
 
 ## Use the power
 

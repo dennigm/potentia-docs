@@ -1,6 +1,6 @@
 # Spatial Warping
 
-Teleport, open portals and use space as a defense or attack.
+Spatial Warping uses quantum entanglement to manipulate localized gravitational singularities, bending and folding space.
 
 ## Use the power
 

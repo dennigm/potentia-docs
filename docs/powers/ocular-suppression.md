@@ -1,6 +1,6 @@
 # Ocular Suppression
 
-Temporarily suppress a visible target's Potentia abilities.
+A focused gaze can temporarily suppress the expression of another individual's Potentia mutations.
 
 ## Use the power
 

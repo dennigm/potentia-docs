@@ -1,6 +1,6 @@
 # Space-Time Manipulation
 
-Select spatial and temporal techniques from separate controls.
+Space-Time Manipulation alters the fabric of space and time, changing motion, distance and how events unfold.
 
 ## Use the power
 

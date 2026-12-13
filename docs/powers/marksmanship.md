@@ -1,6 +1,6 @@
 # Marksmanship
 
-Improve firearm recoil control and projectile damage through practice.
+An instinctive grasp of firearm mechanics governs aim, recoil and the delivery of force through a shot.
 
 ## Use the power
 

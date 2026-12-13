@@ -1,6 +1,6 @@
 # Anura Physiology
 
-Swim, climb and use a frog-like tongue to strike or grapple.
+Potentia reshapes the body around frog-like biomechanics, including an extensible tongue and limbs adapted for climbing and swimming.
 
 ## Use the power
 

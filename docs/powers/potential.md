@@ -1,6 +1,6 @@
 # Potential
 
-Potential gives you **14 [Genetic Points](../gameplay/genetic-points)**. The reward is a one-time unlock in the power tree.
+Potential expands the body's capacity to undergo further genetic alteration.
 
 ## Claim the reward
 

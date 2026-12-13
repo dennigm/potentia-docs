@@ -1,6 +1,6 @@
 # Galaxy Speedforce
 
-Galaxy Speedforce extends Hybrid Speedforce with a stamina recovery upgrade.
+Galaxy Speedforce harnesses tachyon energy through photons and dark energy. Its bearer can also absorb cosmic radiation and convert it into energy.
 
 ## Obtain it
 

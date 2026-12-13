@@ -1,6 +1,6 @@
 # Solar Absorption
 
-Collect sunlight in a separate solar reserve and use it to power abilities.
+The body absorbs solar radiation and converts it into a reserve of biological energy.
 
 ## Use the power
 

@@ -1,6 +1,6 @@
 # Dimensional Storage
 
-Store gear in slots that you can retrieve later.
+Localized pocket dimensions hold nonliving matter outside ordinary space and allow it to be retrieved instantly.
 
 ## Use the power
 
