@@ -6,6 +6,8 @@ Build speed and use it for fast melee attacks, evasions and movement.
 
 Use Speed and raise your cap with Speed Increase. Enhanced Reflexes and Barrage share the Speed control. Hold it and use right-click to evade or left-click to attack. This tree also opens four starting [Speedforce connections](./speedforce#connect-through-tachyokinesis).
 
+With superspeed active, ordinary food and drinks take at most **4 ticks (0.2 seconds)** to consume.
+
 ## Abilities and unlocks
 
 | Ability | What it does | Stamina | Cost | Prerequisite |
