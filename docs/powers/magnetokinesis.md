@@ -4,7 +4,7 @@ Magnetokinesis generates and shapes magnetic fields, exerting force on ferromagn
 
 ## Use the power
 
-Use Absorb to collect suitable metal. Choose Metal Ability to select your current metal action. Metal Telekinesis moves metal, Item Generation produces items, and the beam and field are separate abilities. Use Release Metal to give up stored material.
+Use Absorb to collect suitable metal. While standing upright and holding **Metal Techniques**, scroll to switch between Iron, Gold, Copper and Netherite. Left-click to open the technique wheel, then left-click again to select a technique. Right-click to use the selected technique with that metal. Metal Telekinesis moves metal, Item Generation produces items, and the beam and field are separate abilities. Use Release Metal to give up stored material.
 
 ## Abilities and unlocks
 
@@ -58,7 +58,7 @@ Use Absorb to collect suitable metal. Choose Metal Ability to select your curren
 | Generate | Right-click with Item Generation active | — |
 | Metal Ability Type Increase | Scroll up with Metal Techniques active | — |
 | Metal Ability Type Decrease | Scroll down with Metal Techniques active | — |
-| Technique Mode | Left-click with Metal Techniques active | — |
+| Technique Mode | While standing and holding Metal Techniques, left-click to open the wheel, then left-click the technique | Corresponding technique unlocked |
 | Bullets Ability | Hold right-click with Metal Techniques active | Metal Bullets; Technique Mode selected |
 | Metal Debris Ability | Right-click with Metal Techniques active | Metal Debris; Technique Mode selected |
 | Metal Meteor Ability | Right-click with Metal Techniques active | Metal Meteor; Technique Mode selected |

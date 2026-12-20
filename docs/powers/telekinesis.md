@@ -75,7 +75,7 @@ Push and Pull move targets. Throw, Choke and Crush are later attack options. For
 | Release bullet | Left-click with Telekinesis active | No Genetic Destabilizer and Power enabled; Bullet Catch; Not (Choke active) |
 | Release four bullets | Right-click with Telekinesis active | No Genetic Destabilizer and Power enabled; Bullet Catch |
 | Release all bullets | Right-click with Telekinesis active | No Genetic Destabilizer and Power enabled; Bullet Catch |
-| Select Force technique | Left-click with The Force active | No Genetic Destabilizer and Power enabled |
+| Select Force technique | Crouch and hold The Force, scroll to open the wheel, then left-click Stasis, Necksnap, Eye Burst or Finisher | Corresponding technique unlocked |
 | Stasis Force | Right-click with The Force active | No Genetic Destabilizer and Power enabled; Select Force technique selected; 10 current stamina or more |
 | Necksnap | Right-click with The Force active | No Genetic Destabilizer and Power enabled; Select Force technique selected; 50 current stamina or more |
 | Eye Burst | Right-click with The Force active | No Genetic Destabilizer and Power enabled; Select Force technique selected; 80 current stamina or more |

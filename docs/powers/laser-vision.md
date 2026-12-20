@@ -4,7 +4,7 @@ Energy is released through the eyes in a concentrated beam.
 
 ## Use the power
 
-Activate Laser Vision and use Stage to choose an unlocked mode. Heat Beam and Laser Stream are early steps, followed by Laser Vision and its advanced upgrades. Intimidate is a separate control.
+Hold **Stage**, scroll to open the wheel and left-click an unlocked emission stage. Use the Laser Vision ability to fire the chosen beam. Heat Beam and Laser Stream are early steps, followed by Laser Vision and its advanced upgrades. Intimidate is a separate control.
 
 ## Abilities and unlocks
 
@@ -23,6 +23,6 @@ Activate Laser Vision and use Stage to choose an unlocked mode. Heat Beam and La
 | --- | --- | --- |
 | Laser Vision | Hold ability key | Laser Vision Activate |
 | Intimidate | Toggle with ability key | Laser Vision Activate |
-| Stage | Press ability key | Laser Vision |
+| Stage | Hold ability key, scroll up, left-click an unlocked stage | Laser Vision |
 | Laser Vision | Hold right-click with Laser Vision active | — |
 | Laser Vision Destruction | Hold left-click with Laser Vision active | — |

@@ -20,6 +20,10 @@ Feather Wings starts at **Flight 40**. Each upgrade requires the previous one.
 
 Flying and hovering earn progress toward Skillpoints until you unlock Feather Manipulation. Using paid techniques also earns progress. The [Adamantium Coated Skeleton](../cybernetics/skeleton#adamantium-coated-skeleton) reduces wing flight speed.
 
+### Set the feather reserve
+
+Operators (permission level 2) can use `/avianPhysiology reserve set <player> <amount>` to set the number of **attached feathers across both wings**. For example, `/avianPhysiology reserve set @s 200` fills your reserve when no feathers are detached. The amount must be between **0 and 200**, and attached plus detached feathers must stay within the **200-feather** limit. Setting the reserve below **80** ends active wing flight.
+
 ## Wing Combat
 
 Hold **Wing Combat** to use the techniques below. Both require Feather Wings.

@@ -36,7 +36,7 @@ Hold **Telepathy** and scroll to choose an unlocked mode. Neuro Disruption, Memo
 | Memory Manipulation | Left-click to use Submission on an eligible pet. Right-click to mark a pet for transfer, then use `/telepathy manipulatePet <player>`. |
 | Overwriting | Hold left-click to use Overwrite. |
 | Absorption | Hold left-click for Exhaustion or hold right-click for Knowledge Absorption. |
-| Auditory Telepathy | Left-click to cycle sounds. Right-click to play the selected sound. |
+| Auditory Telepathy | Hold the ability, scroll to open the sound wheel and left-click a sound. Right-click with the ability held to play it. |
 | Mindstorm | Hold Mindstorm and hold right-click to charge it. Releasing early cancels the attack. |
 
 ## Pacify

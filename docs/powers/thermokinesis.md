@@ -4,7 +4,7 @@ Thermokinesis regulates heat transfer, moving thermal energy into or out of matt
 
 ## Use the power
 
-Choose Fire Mode for heat attacks or Frost Mode for cold attacks. Temperature Control offers Defrost and Extinguish. The branches add separate attacks and movement, while Phosphor combines parts of the fire and frost kit.
+Hold **Modes**, scroll to open the wheel and left-click Fire Mode, Frost Mode or Phosphor. Right-click to activate the selected mode. Crouch and hold **Fire & Ice** or **Fire-Ice**, then scroll and left-click an unlocked technique in the corresponding wheel. Stand upright to use the selected technique with its usual controls. Temperature Control offers Defrost and Extinguish. The branches add separate attacks and movement, while Phosphor combines parts of the fire and frost kit.
 
 ## Abilities and unlocks
 
@@ -72,7 +72,6 @@ Aim **Flamethrower** directly at a furnace, blast furnace or smoker to supply fu
 | Permafrost | Hold right-click with Fire & Ice active | Not (Genetic Destabilizer or Flashfire Fist active); On the ground; 1 current stamina or more; 12 current stamina or more |
 | Flashfreeze Fist Attack | Right-click with Flashfreeze Fist active | 250 current stamina or more |
 | Coldflames Destruction | Hold right-click with Coldflames active | — |
-| Fire Selector | Left-click with Fire & Ice active | — |
-| Frost Selector | Right-click with Fire & Ice active | — |
-| Combined Selector | Left-click with Fire-Ice active | — |
-| Mode Selector | Left-click with Modes active | — |
+| Fire & Ice technique wheel | Crouch and hold Fire & Ice, scroll and left-click an unlocked fire or frost technique | Corresponding technique unlocked |
+| Combined technique wheel | Crouch and hold Fire-Ice, scroll and left-click Flashfreeze Heatwave, Flashfreeze Fist or Coldflames | Corresponding technique unlocked |
+| Mode Selector | Hold Modes, scroll up and left-click Fire Mode, Frost Mode or Phosphor | Corresponding mode unlocked |

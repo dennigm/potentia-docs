@@ -4,7 +4,7 @@ Biokinesis reshapes living tissue by controlling the biological processes that g
 
 ## Use the power
 
-Hold **Absorption/Infusement**, then hold left-click for Bio-Absorbtion or right-click for Blood Infusement. Both actions need their own unlock. Claws and Tendrils can also infuse your blood through attacks. Hold **Modification** and left-click to cycle body modifications. Right-click to apply or retract the selected modification. Blood Vision helps you track infused targets.
+Hold **Absorption/Infusement**, then hold left-click for Bio-Absorbtion or right-click for Blood Infusement. Both actions need their own unlock. Claws and Tendrils can also infuse your blood through attacks. Hold **Modification**, scroll to open its wheel and left-click to select a modification. Right-click to apply or retract it. Blood Vision helps you track infused targets.
 
 ## Abilities and unlocks
 
@@ -38,7 +38,7 @@ Hold **Absorption/Infusement**, then hold left-click for Bio-Absorbtion or right
 | Tendrils | Hold ability key | Tendrils modification; Tendrils active |
 | Blood Vision | Hold ability key | Eyes modification; Eyes active |
 | Modification | Hold ability key | — |
-| Cell Manipulation Mode | Press ability key | Crouch; Cell Manipulation unlocked |
+| Cell Manipulation Mode | Crouch, hold its ability key, scroll and left-click a mode in the wheel | Cell Manipulation unlocked |
 | Cell Manipulation | Hold ability key | Stand upright; 3 current stamina or more |
 | Blood Infusement | Hold ability key | Tendrils modification; Crouch |
 | Claw Slash | Press ability key | Claws active |
@@ -56,6 +56,6 @@ Hold **Absorption/Infusement**, then hold left-click for Bio-Absorbtion or right
 | Retract fangs | Right-click with Modification active | Fangs modification; Fangs active; Fangs |
 | Activate eyes | Right-click with Modification active | Eyes modification; Eyes |
 | Deactivate eyes | Right-click with Modification active | Eyes modification; Eyes active; Eyes |
-| Cycle modifications | Left-click with Modification active | — |
+| Choose modification | Hold Modification, scroll and left-click Claws, Tendrils, Fangs or Eyes in the wheel | Corresponding modification unlocked |
 | Sever | Left-click with Sever/Brambles active | Tendrils modification **or** Not (Tendrils modification); Biological right lower arm |
 | Tendril Slashes | Hold left-click with Tendrils active | Tendrils modification; Tendrils active |

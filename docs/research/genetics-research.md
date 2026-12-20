@@ -15,7 +15,7 @@ Researching a trait lets you read it on other subjects with the Genetic Analyzer
 | Vitality | At least 50% | Survive at least 20 HP of cumulative damage. |
 | Recovery | At least 4 out of 7 | Recover health naturally through food or inherent regeneration. |
 | Strength | At least 50% | Deal health damage to a living subject with a melee attack. Scan the attacker. |
-| Speed | At least 50% | Players move horizontally at 0.28 blocks per tick or faster for 40 consecutive ticks. Mobs accumulate 40 movement ticks at 0.05 blocks per tick or faster and can pause between them. |
+| Speed | Above 50% (at least 51%) | Observe any horizontal movement by the player or mob while they are not riding another entity. No minimum speed, distance or duration. Scan the same subject within 10 seconds. |
 | Resistance | At least 50% | Survive damage reduced by resistance. |
 | Toughness | At least 50% | Survive an incoming hit of at least 8 HP before damage reduction. |
 | Knockback Resistance | At least 50% | Move at most half a block horizontally over the 10 ticks after knockback. |

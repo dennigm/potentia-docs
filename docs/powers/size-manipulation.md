@@ -4,7 +4,7 @@ Size Manipulation changes the body's scale by adjusting molecular spacing and re
 
 ## Use the power
 
-Use Select Size to choose an unlocked scale and Size Change to apply it. Use Base Size to return to normal. The tree has separate shrinking and growth nodes, from 0.6× to 0.05× and from 2× to 8×.
+Hold **Select Size**, scroll to open the wheel and left-click an unlocked scale. Press **Size Change** to apply it. Use Base Size to return to normal. The tree has separate shrinking and growth nodes, from 0.6× to 0.05× and from 2× to 8×.
 
 ## Abilities and unlocks
 
@@ -26,6 +26,6 @@ Use Select Size to choose an unlocked scale and Size Change to apply it. Use Bas
 
 | Ability | Input | When available |
 | --- | --- | --- |
-| Select Size | Press ability key | (0.6x Size or 2x Size) |
+| Select Size | Hold ability key, scroll up, left-click an unlocked size | (0.6x Size or 2x Size) |
 | Size Change | Press ability key | (0.6x Size or 2x Size); (0.05x Size or 0.1x Size or 0.2x Size or 0.4x Size or 0.6x Size or 2x Size or 3x Size or 4x Size or 6x Size or 8x Size); 30 current stamina or more |
 | Base Size | Press ability key | (0.6x Size or 2x Size) |

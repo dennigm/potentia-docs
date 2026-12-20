@@ -4,7 +4,7 @@ Stockpile accumulates a reserve of biological energy that passes from one bearer
 
 ## Use the power
 
-Configure the output before using the hand, speed or Shoot Style abilities. One For All is the transfer branch. The next holder receives the active Stockpile, and the former holder can retain limited Stockpile Embers. Spent Embers are cosmetic. Stockpile has a single world owner and is not extractable as DNA.
+Hold **Configuration** and scroll to open the output wheel. Left-click a body region, then adjust its output with left-click while the wheel is closed. Right-click with Configuration held to activate. Configure the output before using the hand, speed or Shoot Style abilities. One For All is the transfer branch. The next holder receives the active Stockpile, and the former holder can retain limited Stockpile Embers. Spent Embers are cosmetic. Stockpile has a single world owner and is not extractable as DNA.
 
 ## Abilities and unlocks
 
@@ -34,9 +34,8 @@ Configure the output before using the hand, speed or Shoot Style abilities. One 
 | Smash Right | Left-click with Hands active | Not (Genetic Destabilizer or Finger Snap Right active); 60 current stamina or more |
 | Smash Left | Right-click with Hands active | Not (Genetic Destabilizer or Finger Snap Left active); 60 current stamina or more |
 | Stockpile Transfer | Right-click with Transfer Stockpile active | — |
-| Output Mode | Scroll up with Configuration active | — |
-| Previous Output Mode | Scroll down with Configuration active | — |
-| Output Adjustment | Hold left-click with Configuration active | — |
+| Output Mode | Scroll with Configuration active, then left-click a body region in the wheel | — |
+| Output Adjustment | Hold left-click with Configuration active and the wheel closed | — |
 | Select Right Hand | Scroll up with Hands active | Not (Configuration active) |
 | Select Left Hand | Scroll down with Hands active | Not (Configuration active) |
 | Activate | Right-click with Configuration active | — |

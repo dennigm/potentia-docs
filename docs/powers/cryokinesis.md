@@ -63,11 +63,5 @@ If you have both powers, you can use Iceman and [Pyrokinesis Flame Coat](./pyrok
 | Piercing Ice Wall | Hold left-click with Ice Generation active | On the ground; 1 current stamina or more |
 | Hoe | Hold right-click | — |
 | Shield | Hold right-click | Not (Ice Age active) |
-| Ice Age | Scroll up with Ice Age active | Not (Genetic Destabilizer or Crouch) |
-| Select None | Left-click with Ice Age active | Ice Age selected |
-| Select Sword | Left-click with Ice Age active | Ice Age selected; Sword |
-| Select Shovel | Left-click with Ice Age active | Ice Age selected; Shovel |
-| Select Pickaxe | Left-click with Ice Age active | Ice Age selected; Pickaxe |
-| Select Axe | Left-click with Ice Age active | Ice Age selected; Axe |
-| Select Hoe | Left-click with Ice Age active | Ice Age selected; Hoe |
-| Select Shield | Left-click with Ice Age active | Ice Age selected; Shield |
+| Choose ice tool | Scroll while holding Ice Age, then left-click a tool or None in the wheel | Iceman form; Ice Age unlocked; standing upright |
+| Apply selected tool | With the wheel closed, keep holding Ice Age and left-click to form the selected tool or clear it with None | Selected tool unlocked, or None |
