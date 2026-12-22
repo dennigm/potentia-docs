@@ -167,7 +167,8 @@ export default defineConfig({
           { text: 'Circulatory', link: '/cybernetics/circulatory' },
           { text: 'Skeleton', link: '/cybernetics/skeleton' },
           { text: 'Operating Systems', link: '/cybernetics/operating-systems', collapsed: true, items: [
-            { text: 'Octobrachial Control System', link: '/cybernetics/operating-systems/octobrachial-control-system' }
+            { text: 'Octobrachial Control System', link: '/cybernetics/operating-systems/octobrachial-control-system' },
+            { text: 'Falcon EXO-7 Neural Implant', link: '/cybernetics/operating-systems/falcon-exo7-neural-implant' }
           ] },
           { text: 'Motor Chips', link: '/cybernetics/chips' },
           { text: 'AI Chip', link: '/cybernetics/ai' }

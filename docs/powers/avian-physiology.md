@@ -2,7 +2,7 @@
 
 The body grows feathered wings and can guide detached feathers independently. Lost feathers grow back.
 
-An Avian Physiology DNA segment is also used to craft the [Falcon EXO-7 Neural Implant](../equipment/falcon-exo7#falcon-exo-7-neural-implant).
+An Avian Physiology DNA segment is also used to craft the [Falcon EXO-7 Neural Implant](../cybernetics/operating-systems/falcon-exo7-neural-implant).
 
 ## Feather reserve and flight
 

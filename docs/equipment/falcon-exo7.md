@@ -5,7 +5,7 @@ The Falcon EXO-7 is a mechanical wingsuit with folding wings and integrated rock
 ## Installation
 
 - Equip the Falcon EXO-7 Prototype in the **Back** Curios slot. Right-click while holding it to equip it.
-- Install the [Falcon EXO-7 Neural Implant](#falcon-exo-7-neural-implant) in your spine slot at a Cybernetic Station.
+- Install the [Falcon EXO-7 Neural Implant](../cybernetics/operating-systems/falcon-exo7-neural-implant) in your spine slot at a Cybernetic Station.
 - Charge the wingsuit before using its powered flight.
 
 The wingsuit starts folded when equipped. Its active controls require a functioning implant.
@@ -67,15 +67,7 @@ The Falcon EXO-7 Prototype uses four Carbon Fiber Panels, two Jet Boosts, one Re
 
 ## Falcon EXO-7 Neural Implant
 
-This [Operating System](../cybernetics/operating-systems) costs **40% stability** and occupies the spine slot. It provides the neural control required by the mechanical wingsuit.
-
-Craft it at a crafting table using two High-Tech Electronics, one Advanced Neural Processor, two Memory Modules, two Titanium Ingots, one Circuit Board and one DNA segment containing [Avian Physiology](../powers/avian-physiology).
-
-| | | |
-| --- | --- | --- |
-| High-Tech Electronics | Advanced Neural Processor | High-Tech Electronics |
-| Memory Module | Avian Physiology DNA Segment | Memory Module |
-| Titanium Ingot | Circuit Board | Titanium Ingot |
+The implant costs **40% stability** and occupies the spine slot. See [Falcon EXO-7 Neural Implant](../cybernetics/operating-systems/falcon-exo7-neural-implant) for installation and its crafting recipe.
 
 ## Dye the wingsuit
 
