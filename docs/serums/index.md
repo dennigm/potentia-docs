@@ -12,6 +12,8 @@
 
 Use the [Research Computer](../research/research-computer) to check formulas and prerequisites. Make vials in the **Serum Synthesizer**. The [research guide](../research/serum-research) explains experiments and repeat production.
 
+For custom infectious or curative doses, see [Viruses](../research/viruses), [Antidotes](../research/antidotes) and the [Blood Analyzer](../research/blood-analyzer).
+
 ## Fill and use a syringe
 
 1. At a crafting table, place the filled vial directly above an empty Syringe. Take the filled Syringe. The recipe returns an empty vial.

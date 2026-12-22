@@ -12,6 +12,7 @@ The single spine slot takes one Operating System. The separate AI slot can still
 | B.C.A | 20% | Switches between offensive and defensive combat modes. |
 | [Octobrachial Control System](./operating-systems/octobrachial-control-system) | 40% | Four mechanical claws for combat, handling blocks and items, and supported movement. |
 | [Yaka Centauri](#yaka-centauri) | 40% | A neural fin controlling a single returning arrow. |
+| [Falcon EXO-7 Neural Implant](../equipment/falcon-exo7#falcon-exo-7-neural-implant) | 40% | Controls the Falcon EXO-7 mechanical wingsuit. |
 
 
 ## B.E.R.S.E.R.K

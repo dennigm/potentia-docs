@@ -14,7 +14,7 @@ These segments require an eligible superhuman character. Use P.O.Y.H.U.G to chec
 
 | Segment | Cost | Result |
 | --- | --- | --- |
-| Modify Special Power | 2 points | Rerolls an occupied slot. The tooltip identifies slot 1, 2 or 3. |
+| Modify Special Power | 2 points | Rerolls an occupied slot or a Missing Power slot left by a transfer or theft. The tooltip identifies slot 1, 2 or 3. |
 | Special Power | 6 points | Adds a random power to the first available slot among slots 2 and 3. |
 
 Craft a Potentia Omega Vial above a Debilis-C Vial for the slot 1 reroll segment. Craft the reroll segment by itself to cycle its recipe output from slot 1 to 2, then 3, then back to 1. Craft a blood vial above a Potentia X Vial for the segment that adds a power.

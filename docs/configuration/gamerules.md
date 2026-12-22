@@ -40,6 +40,7 @@ Use `/gamerule potentia:<name>` to read a game's setting. Add a value to change 
 | `potentia:machine_processing_seconds` | 3600 | Game seconds for a new repeat serum treatment batch. 0 completes it immediately. Biological Aptitude uses 10% of the configured duration. |
 | `potentia:machine_recalibration_chance` | 10 | Percent chance that collecting a minigame treatment batch makes the next one require a new puzzle. Fixed-reagent and beacon treatments are exempt. |
 | `potentia:can_inject_players` | false | Allows injecting other players through supported items when true. Self-injection and other validation rules still apply. |
+| `potentia:keep_infections_on_death` | false | Preserves active [virus infections](../research/viruses#recovery) through death when true. |
 
 ## Combat and world effects
 

@@ -22,6 +22,11 @@ Place the holder directly above an active beacon in its vertical beam. For Gamma
 
 See [Detection and Suppression Blocks](./detection-and-suppression) for the Potentia Detector, Depowerment Emitters, Genetic Destabilizer block and EMP field generators.
 
+### Disease research equipment
+
+- [Blood Analyzer](./blood-analyzer) investigates blood and viruses and develops antidotes.
+- [Pathogen Synthesizer](./pathogen-synthesizer) designs viruses and replicates virus and antidote vials.
+
 ## Assigned instruments
 
 Put the preceding serum vial in **Sample**, check the measurements in **References** and use **Experiment** to submit a solution. The following cues help you decide what to test.

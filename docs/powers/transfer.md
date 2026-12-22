@@ -14,7 +14,9 @@ Pick the power and its destination slot first. Stand within **two blocks** of a 
 | Source Slot | Choose which of your own slots 1–3 contains the power to give away. | 0 | Automatic | — |
 | Recipient Slot | Choose which of the recipient’s slots 1–3 receives the power. It must be empty. | 0 | Automatic | — |
 
-Transfer moves the power rather than duplicating it. To keep your original and use an eligible power temporarily, see [Copy](./copy).
+Transferring a power leaves **Missing Power** in its original genetic slot. You can receive another power into that slot or reroll it for 2 Genetic Points using the matching [Modify Special Power DNA](../research/dna-segments). The same rule applies when a power is stolen through Power Absorption or Power Manipulation.
+
+To temporarily reproduce another power while keeping the original, see [Copy](./copy).
 
 ## Controls
 

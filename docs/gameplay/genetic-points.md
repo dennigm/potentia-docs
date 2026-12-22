@@ -8,7 +8,7 @@ Genetic Points pay for permanent changes to your traits and powers. New players 
 | --- | ---: |
 | Improve a trait with an attribute DNA segment | 1 |
 | Raise Flight from zero for the first time | 3 |
-| Reroll an occupied power slot with Modify Special Power DNA | 2 |
+| Reroll an occupied or Missing Power slot with Modify Special Power DNA | 2 |
 | Add a random power to an available slot 2 or 3 | 6 |
 | Integrate an eligible stored power in your primary slot | 10 |
 | Unlock the exosuit branch of Mechanical Intuitiveness | Entire balance, with at least 4 points required |

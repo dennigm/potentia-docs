@@ -17,7 +17,7 @@ Passive techniques take no slot. **Skillpoints** are the one-time unlock price. 
 | --- | ---: | --- | --- |
 | Block | 20 | 0 | Hold to raise resistance and block frontal melee hits up to 120% of your attack damage. |
 | Counter | 30 | 20 per activation | Activate shortly before a melee hit. A successful counter stops the hit and strikes back. |
-| Dodge | 30 | 10 per dodge | Hold to evade eligible melee hits without striking back. |
+| Dodge | 30 | 10 per dodge | Hold to evade incoming damage without striking back. |
 | Disarm | 20 | 60 per activation | Use close to a target to knock items out of its hands. |
 | Stealth | 10 | 0 | Passive. Prevents footsteps from activating sculk sensors. |
 | Heightened Perception | 45 | 10/sec | Hold to slow the movement of nearby targets while its requirements are met. |

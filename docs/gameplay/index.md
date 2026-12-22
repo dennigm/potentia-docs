@@ -10,5 +10,6 @@ After [becoming a superhuman](../getting-started/becoming-a-superhuman), train y
 - [Genetic Defects](./genetic-defects) lists possible side effects of a Potentia transformation.
 - [Attribute Limiters](./attribute-limiters) explains how to reduce a trait's active bonus.
 - [Status Effects](./status-effects) lists Potentia's buffs, debuffs and suppression levels.
+- [Viruses](../research/viruses) explains infections, transmission, recovery and antidotes.
 - [Destruction](./destruction) explains block damage and the world's destruction modes.
 - [Special Powers](../powers/) explains how to train or change a power.

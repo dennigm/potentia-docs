@@ -7,6 +7,7 @@
 | `/potentia family human` | Start a family with the adult [Human](../world/humans) you are looking at. See [Breeding](../world/breeding) for the player-to-player command. |
 | `/potentia attributeLimiter speed 50` | Suppress up to 50 points of your active speed stat. See [Attribute Limiters](../gameplay/attribute-limiters) for the available traits. |
 | `/potentia hud stamina` | Show your local [stamina HUD](../gameplay/stamina) settings. |
+| `/potentia gliding on\|off` | Enable or disable power-granted gliding for yourself. Ordinary Elytra flight is unaffected. |
 | `/poyhug combatProgram` | Install the [Combat Specialist](../gameplay/base-abilities) program when eligible. |
 | `/potentia combat slot <1–5> <technique>` | Assign a combat technique to a slot. Use `none` to clear it. |
 

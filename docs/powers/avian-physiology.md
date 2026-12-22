@@ -2,6 +2,8 @@
 
 The body grows feathered wings and can guide detached feathers independently. Lost feathers grow back.
 
+An Avian Physiology DNA segment is also used to craft the [Falcon EXO-7 Neural Implant](../equipment/falcon-exo7#falcon-exo-7-neural-implant).
+
 ## Feather reserve and flight
 
 Buy **Feather Wings** for **15 XP levels**. Players start with zero attached feathers and regenerate one missing feather every **24 seconds** while online and free of Genetic Destabilizer, up to **200**. A live detached feather still counts toward the total. Being on fire burns **10 attached feathers per second**.

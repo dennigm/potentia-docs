@@ -29,6 +29,12 @@ Hold **Absorption/Infusement**, then hold left-click for Bio-Absorbtion or right
 | Modification | Choose and activate body forms such as claws, tendrils, fangs and eyes. | — | 5 XP levels | — |
 | Shapeshift | Change into an available appearance through the Biokinesis form controls. |  | 50 skill points | Black Blood-Brambles |
 
+## Regrow limbs through absorption
+
+Bio-Absorbtion can regrow a missing biological arm or leg segment. Each segment requires **20 HP of actual health damage** caused by absorption. Once enough health has been absorbed, the segment forms over one second.
+
+By default, legs regrow before arms. Use `/biokinesis regrowthPriority auto` or specify a segment, for example `/biokinesis regrowthPriority arm_upper_right`. Press Tab for the available segment names. A lower segment requires its upper segment, and segments blocked by disease cannot regrow through absorption.
+
 ## Controls
 
 | Ability | Input | When available |

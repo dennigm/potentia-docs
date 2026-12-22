@@ -2,6 +2,8 @@
 
 Use special arrows with bows, crossbows or dispensers. The Modular Arrow is the base for the other recipes and can be dyed. Look up each upgrade in the crafting recipe book. Special ammunition requires an arrow even when you have Infinity.
 
+Use a [Quiver](../equipment/ammunition-carriers#quiver) to carry and select arrows while equipped.
+
 | Arrow | Effect or control |
 | --- | --- |
 | Modular Arrow | Normal arrow damage and behavior, with dyeable parts. |

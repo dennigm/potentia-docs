@@ -19,9 +19,10 @@ export default defineConfig({
         { text: 'Special Powers', link: '/powers/' },
         { text: 'World and Mobs', link: '/world/' }
       ] },
-      { text: 'Research and Equipment', activeMatch: '^/(research|serums|cybernetics|ai|exosuits|weapons)/', items: [
+      { text: 'Research and Equipment', activeMatch: '^/(research|serums|equipment|cybernetics|ai|exosuits|weapons)/', items: [
         { text: 'Research and Development', link: '/research/' },
         { text: 'Serums', link: '/serums/' },
+        { text: 'Equipment', link: '/equipment/' },
         { text: 'Cybernetics', link: '/cybernetics/' },
         { text: 'AI Assistants', link: '/ai/' },
         { text: 'Modular Exosuits', link: '/exosuits/' },
@@ -121,6 +122,11 @@ export default defineConfig({
         { text: 'Serum Research and Processing', link: '/research/serum-research' },
         { text: 'Genetics Research', link: '/research/genetics-research' },
         { text: 'Research Equipment', link: '/research/equipment' },
+        { text: 'Viruses', link: '/research/viruses', collapsed: true, items: [
+          { text: 'Blood Analyzer', link: '/research/blood-analyzer' },
+          { text: 'Pathogen Synthesizer', link: '/research/pathogen-synthesizer' },
+          { text: 'Antidotes', link: '/research/antidotes' }
+        ] },
         { text: 'Detection and Suppression Blocks', link: '/research/detection-and-suppression', collapsed: true, items: [
           { text: 'Potentia Detector', link: '/research/potentia-detector' },
           { text: 'Depowerment Emitters', link: '/research/depowerment-emitters' },
@@ -140,6 +146,12 @@ export default defineConfig({
         { text: 'Titan', link: '/serums/titan' },
         { text: 'Recuperatio', link: '/serums/recuperatio' },
         { text: 'Incrementum', link: '/serums/incrementum' }
+      ] },
+      { text: 'Equipment', collapsed: false, items: [
+        { text: 'Overview', link: '/equipment/' },
+        { text: 'Aerial Combat Goggles', link: '/equipment/aerial-combat-goggles' },
+        { text: 'Falcon EXO-7', link: '/equipment/falcon-exo7' },
+        { text: 'Ammunition Carriers', link: '/equipment/ammunition-carriers' }
       ] },
       { text: 'Cybernetics', collapsed: false, items: [
         { text: 'Overview', link: '/cybernetics/' },

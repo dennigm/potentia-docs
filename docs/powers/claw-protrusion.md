@@ -19,6 +19,8 @@ Buy Claws and activate the Claws ability to extend them. Lunge closes distance a
 | Berserker Rage | Temporarily enter an aggressive combat state. |  | 90 skill points | — |
 | Rear Claws | Extend claws from your feet for the power’s defensive options. |  | 50 skill points | Biological left lower leg; Biological right lower leg |
 
+Power-granted gliding can be enabled or disabled with `/potentia gliding on` or `/potentia gliding off`.
+
 ## Controls
 
 | Ability | Input | When available |

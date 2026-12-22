@@ -22,6 +22,10 @@ Use Energy Transfer to interact with compatible energy sources and manage the re
 | Pure Energy | Become living electricity, absorb electrical attacks and detect nearby electrical infrastructure. | No continuous stamina cost; actions can spend RF | 3 Genetic Points | Energy Transfer; Lightning Bolt; Lightning Stream; Electrical Discharge; Electrical Flight; Energy Capacity I; Energy Capacity II; Energy Capacity III; Advanced Lightning |
 | Electrical Traversal | Enter connected electrical infrastructure and travel between available electrical targets. Crouch to leave. |  | 75 skill points | Pure Energy |
 
+## Temporary energy limbs
+
+While Pure Energy is active, missing arm and leg segments are replaced by functional electrical limbs. These restore ordinary movement and hand use where the current form permits it. They disappear when Pure Energy ends. Biological tissue, implants and permanent disease-related regrowth restrictions retain their actual state.
+
 ## Controls
 
 | Ability | Input | When available |

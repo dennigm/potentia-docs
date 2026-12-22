@@ -27,6 +27,7 @@ hero:
 <ul class="home-directory-grid">
 <li><a href="./research/"><strong>Research and Development</strong><span>Research machines, genetics and DNA segments.</span></a></li>
 <li><a href="./serums/"><strong>Serums</strong><span>Effects, variants and recipes.</span></a></li>
+<li><a href="./equipment/"><strong>Equipment</strong><span>Wearable accessories, ammunition carriers and tools.</span></a></li>
 <li><a href="./cybernetics/"><strong>Cybernetics</strong><span>Implants, body slots and installation.</span></a></li>
 <li><a href="./ai/"><strong>AI Assistants</strong><span>AI chips, roles and terminals.</span></a></li>
 <li><a href="./exosuits/"><strong>Modular Exosuits</strong><span>Suit models, modules, deployment and power.</span></a></li>

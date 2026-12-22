@@ -2,6 +2,8 @@
 
 Potentia adds effects that can suppress powers, disable equipment or change how a character moves. Duration depends on the source. [Serums](../serums/), [weaknesses](./weaknesses) and [special ammunition](../weapons/ammunition) can apply the same effect for different lengths of time.
 
+See [Viruses](../research/viruses) for configurable infections that can apply symptoms, and [Antidotes](../research/antidotes) for their treatment.
+
 ## Genetic Destabilizer
 
 This effect temporarily suppresses genetic powers. [Imminuere](../serums/imminuere) applies it for 10 minutes. Genetic Destabilizer ammunition applies level III for 10 seconds.

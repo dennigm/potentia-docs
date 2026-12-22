@@ -23,7 +23,7 @@ Space Techniques includes movement, substitution, attraction, repulsion and othe
 | Black Hole | Pull nearby targets and loose items inward. A larger setting can pull in destructible terrain. | 50, 150, 300, 500, 750 or 1,000 per activation depending on radius; enlarging it charges the difference | 45 skill points | — |
 | Spatial Evasion | Use Spatial Awareness to move yourself clear of an incoming attack. | 6 per avoided hit | 18 skill points | — |
 | Attack Displacement | Use Spatial Awareness to move the incoming attacker or projectile away instead. | 6 per avoided hit | 18 skill points | — |
-| Spatial Reflection | Reverse incoming projectiles without reducing their speed. | 2/sec plus 1 per projectile | 22 skill points | — |
+| Spatial Reflection | Reverse incoming projectiles, including high-speed bullets, without reducing their speed. | 2/sec plus 1 per projectile | 22 skill points | — |
 | Levitation | Hover and move slowly in the air. | 0 | 7 skill points | — |
 | Time Manipulation | Open the time-technique branch of the skill tree. |  | 6 Genetic Points | Teleport; Group Teleportation; Remote Teleport; Wall Teleport; Spatial Substitution; Spatial Excision; Spatial Attraction; Spatial Repulsion; Distance Manipulation; Spatial Folding; Black Hole; Spatial Evasion; Attack Displacement; Spatial Reflection; Levitation |
 | Time Forward | Speed up growth, ageing and other supported processes inside the field. | 10/sec | 20 skill points | Time Manipulation |

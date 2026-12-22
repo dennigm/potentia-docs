@@ -15,3 +15,5 @@ The base power tracks defensive adaptation. Hyperadaptation speeds up that progr
 ## Availability
 
 The power builds resistance automatically from damage exposure. Unlock Hyperadaptation from the tree to accelerate it.
+
+When the gliding adaptation is available, use `/potentia gliding off` or `/potentia gliding on` to change your personal gliding preference.

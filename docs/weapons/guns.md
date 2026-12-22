@@ -42,7 +42,7 @@ Damage is in Minecraft health points (2 HP = 1 heart), before ammunition modifie
 3. Hold right-click to aim, then left-click to fire. Hold left-click for automatic fire in an automatic mode.
 4. Crouch and scroll up to change the firing mode or the SSG 08's night-vision setting, where available.
 
-Reloading checks the selected compatible ammunition in a worn Bullet Belt first, then the main inventory and then the offhand. To pick a specific type, select it in the belt or put it ahead of your other compatible ammunition in inventory order. Changing type replaces the magazine's contents and returns the previous rounds.
+Reloading checks the selected compatible ammunition in a worn [Bullet Belt](../equipment/ammunition-carriers#bullet-belt) first, then the main inventory and then the offhand. To pick a specific type, select it in the belt or put it ahead of your other compatible ammunition in inventory order. Changing type replaces the magazine's contents and returns the previous rounds.
 
 ## Obtaining guns
 
