@@ -10,13 +10,15 @@ Use the **Advanced Exosuit Constructor** with the [Exosuit unlock](./engineering
 
 | Base model | Deployment | What to know |
 | --- | --- | --- |
-| Mark I | Exosuit Stand | Primitive starting suit with its own equipment compatibility. |
-| Mark II | Exosuit Dressing Platform | First ordinary advanced suit and base for the Heavy Assault Mark I conversion. |
-| Mark III | Exosuit Dressing Platform | Shares the Mark II dressing platform. |
-| Mark IV | Exosuit Dressing Platform II | Uses its own dressing platform and supports hip flares. |
-| Mark V | Mark V Suitcase | The complete suit folds into its portable suitcase. |
-| Mark VI | Exosuit Dresser III | Supports compatible arm lasers and propulsion grenade launchers. |
-| Heavy Assault Mark I | Exosuit Dressing Platform | Supports Heavy Assault weapon mounts. |
+| [Mark I](./mark-i) | Exosuit Stand | Primitive starting suit with its own equipment compatibility. |
+| [Mark II](./mark-ii) | Exosuit Dressing Platform | First ordinary advanced suit and base for the Heavy Assault Mark I conversion. |
+| [Mark III](./mark-iii) | Exosuit Dressing Platform | Shares the Mark II dressing platform. |
+| [Mark IV](./mark-iv) | Exosuit Dressing Platform II | Uses its own dressing platform and supports hip flares. |
+| [Mark V](./mark-v) | Mark V Suitcase | The complete suit folds into its portable suitcase. |
+| [Mark VI](./mark-vi) | Exosuit Dresser III | Supports compatible arm lasers and propulsion grenade launchers. |
+| [Mark VII](./mark-vii) | Mark VII Pod and Bracelets | Build Mark VI first. The bracelets let you recall the pod. |
+| [Mark VIII](./mark-viii) | Front or rear entry | Walk into the suit or use [AI commands](./mark-viii#ai-commands) to recall it or guard a position. |
+| [Heavy Assault Mark I](./heavy-assault-mark-i) | Exosuit Dressing Platform | Supports Heavy Assault weapon mounts. |
 
 Check the [Workshop and module guide](./modules) for compatible upgrades and [Maintenance](./maintenance) for deployment and servicing.
 
@@ -24,4 +26,4 @@ Check the [Workshop and module guide](./modules) for compatible upgrades and [Ma
 
 Convert a physical **Mark II** into **Heavy Assault Mark I** through the Heavy Assault construction category. The conversion requires the source suit and its own materials. Any player can perform the conversion or maintain the result. This path still depends on an engineer building the original Mark II.
 
-Heavy Assault supports dedicated [mounted guns and launchers](../weapons/mounted-weapons), including shoulder weapons, gauntlets and leg mounts.
+Heavy Assault supports dedicated [mounted guns and launchers](./mounted-weapons), including shoulder weapons, gauntlets and leg mounts.

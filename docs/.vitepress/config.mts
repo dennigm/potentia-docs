@@ -187,9 +187,24 @@ export default defineConfig({
       ] },
       { text: 'Modular Exosuits', collapsed: false, items: [
         { text: 'Overview', link: '/exosuits/' },
-        { text: 'Construction & base models', link: '/exosuits/construction' },
-        { text: 'Modules & equipment', link: '/exosuits/modules' },
-        { text: 'Reactors & energy', link: '/exosuits/energy' },
+        { text: 'Construction & models', link: '/exosuits/construction', collapsed: true, items: [
+          { text: 'Mark I', link: '/exosuits/mark-i' },
+          { text: 'Mark II', link: '/exosuits/mark-ii' },
+          { text: 'Mark III', link: '/exosuits/mark-iii' },
+          { text: 'Mark IV', link: '/exosuits/mark-iv' },
+          { text: 'Mark V', link: '/exosuits/mark-v' },
+          { text: 'Mark VI', link: '/exosuits/mark-vi' },
+          { text: 'Mark VII', link: '/exosuits/mark-vii' },
+          { text: 'Mark VIII', link: '/exosuits/mark-viii' },
+          { text: 'Heavy Assault Mark I', link: '/exosuits/heavy-assault-mark-i' },
+        ] },
+        { text: 'Modules & equipment', link: '/exosuits/modules', collapsed: true, items: [
+          { text: 'Reactors & energy', link: '/exosuits/energy' },
+          { text: 'Flight modules', link: '/exosuits/flight' },
+          { text: 'EMP defense & AI chips', link: '/exosuits/defense' },
+          { text: 'Standard weapon controls', link: '/exosuits/standard-loadout' },
+          { text: 'Mounted weapons', link: '/exosuits/mounted-weapons' },
+        ] },
         { text: 'Use & maintenance', link: '/exosuits/maintenance' },
         { text: 'Mechanical Intuitiveness', link: '/exosuits/engineering' }
       ] },
@@ -215,9 +230,11 @@ export default defineConfig({
             { text: 'Milkor MGL', link: '/weapons/milkor-mgl' }
           ] }
         ] },
+        { text: 'Shields', link: '/weapons/shields', collapsed: false, items: [
+          { text: 'Vibranium Shield', link: '/weapons/vibranium-shield' }
+        ] },
         { text: 'Ammunition', link: '/weapons/ammunition' },
         { text: 'Special Arrows', link: '/weapons/special-arrows' },
-        { text: 'Mounted Weapons', link: '/weapons/mounted-weapons' }
       ] },
       { text: 'World and Mobs', collapsed: false, items: [
         { text: 'Overview', link: '/world/' },

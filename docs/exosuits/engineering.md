@@ -8,7 +8,7 @@ Breaks a crafted item down into ingredients from a valid crafting recipe.
 
 ## Modular Exosuit
 
-The Modular Exosuit branch lets its holder manufacture ordinary Mark II–VI suits and Arc Reactors in survival. Compatible modules, weapons, machines and service are available to other players with the required materials.
+The Modular Exosuit branch lets its holder manufacture ordinary Mark II–VII suits and Arc Reactors in survival. Compatible modules, weapons, machines and service are available to other players with the required materials.
 
 In the current development build, unlocking the branch requires at least 4 [Genetic Points](../gameplay/genetic-points) and consumes your entire remaining balance. The unlock also resets your genetic attributes. Development is retained.
 

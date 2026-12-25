@@ -153,6 +153,10 @@ Existing entries marked **Needs verification** still require source checks or li
 | [Stamina](https://trello.com/c/P6v9XQaK) | `docs/commands/stamina.md` | Verified | Checked the current and maximum stamina attachments and admin refill. |
 | [Skillpoints](https://trello.com/c/WwWTVaU2) | `docs/commands/skill-points.md` | Verified | Added the Combat Specialist and special-power balance references. |
 
+## Vibranium Shield addition
+
+Added `docs/weapons/shields.md` and `docs/weapons/vibranium-shield.md` under Weapons > Shields. Verified against the current Java implementation (`VibraniumShield`, `VibraniumShieldFinishRecipe`, `ShieldFlight`, `ThrowPhysics`, `ThrownItem`, and `VibraniumShieldBlockMixin`), the crafting recipe and the implementation record `docs/vibranium-shield.md` in the private mod project. The guide reflects implemented Back Curios support, four finalized pattern mappings, seven dye channels, current strength scaling and physical return/embedding rules rather than the earlier planning values. No private source was copied to the public guide. Documentation checks do not substitute for in-game testing.
+
 ## Source Checks for Getting Started
 
 The export mentions crafting researched serum with nucleotides. The current development build produces serum vials through the Serum Synthesizer. Players can then fill a syringe from the vial. The starter guide follows that workflow.

@@ -21,4 +21,4 @@ Direct glass impacts and explosive terrain damage follow the world's [destructio
 
 ## 40 mm grenades
 
-The [Milkor MGL](./milkor-mgl) takes Impact or Timed Grenades. Both use a 20 HP explosion with a 6-block entity radius and a 3-block terrain radius. Impact detonates on contact. Timed bounces and detonates 5 seconds after launch. Some [mounted weapons](./mounted-weapons) use the same ammunition.
+The [Milkor MGL](./milkor-mgl) takes Impact or Timed Grenades. Both use a 20 HP explosion with a 6-block entity radius and a 3-block terrain radius. Impact detonates on contact. Timed bounces and detonates 5 seconds after launch. Some [mounted weapons](../exosuits/mounted-weapons) use the same ammunition.

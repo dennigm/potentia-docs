@@ -2,6 +2,8 @@
 
 ## Player commands
 
+[Mark VIII chat commands](../exosuits/mark-viii#ai-commands) let you recall a suit, control entry or put it on guard duty.
+
 | Command | Use |
 | --- | --- |
 | `/potentia family human` | Start a family with the adult [Human](../world/humans) you are looking at. See [Breeding](../world/breeding) for the player-to-player command. |
