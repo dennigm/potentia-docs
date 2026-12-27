@@ -92,6 +92,7 @@ For example, this sets the **stored** third slot to Sonic Scream:
 | 52 | [Electrokinesis](../powers/electrokinesis) |
 | 53 | [Matter Absorption](../powers/matter-absorption) |
 | 54 | [Avian Physiology](../powers/avian-physiology) |
+| 55 | [Luck](../powers/luck) |
 | 1001 | [Negative Speedforce](../powers/speedforce-negative) |
 | 1002 | [Enhanced Speedforce](../powers/speedforce-enhanced) |
 | 1003 | [Hybrid Speedforce](../powers/speedforce-hybrid) |

@@ -43,6 +43,7 @@
 - [Thermokinesis](./thermokinesis)
 - [Magnetokinesis](./magnetokinesis)
 - [Avian Physiology](./avian-physiology)
+- [Luck](./luck)
 - [Creation](./creation)
 - [Mechanical Intuitiveness](../exosuits/engineering)
 - [Telekinesis](./telekinesis)

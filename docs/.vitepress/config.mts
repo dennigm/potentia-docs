@@ -95,6 +95,7 @@ export default defineConfig({
         { text: 'Thermokinesis', link: '/powers/thermokinesis' },
         { text: 'Magnetokinesis', link: '/powers/magnetokinesis' },
         { text: 'Avian Physiology', link: '/powers/avian-physiology' },
+        { text: 'Luck', link: '/powers/luck' },
         { text: 'Creation', link: '/powers/creation' },
         { text: 'Mechanical Intuitiveness', link: '/exosuits/engineering' },
         { text: 'Telekinesis', link: '/powers/telekinesis' },
@@ -196,6 +197,7 @@ export default defineConfig({
           { text: 'Mark VI', link: '/exosuits/mark-vi' },
           { text: 'Mark VII', link: '/exosuits/mark-vii' },
           { text: 'Mark VIII', link: '/exosuits/mark-viii' },
+          { text: 'Mark XXII', link: '/exosuits/mark-xxii' },
           { text: 'Heavy Assault Mark I', link: '/exosuits/heavy-assault-mark-i' },
         ] },
         { text: 'Modules & equipment', link: '/exosuits/modules', collapsed: true, items: [

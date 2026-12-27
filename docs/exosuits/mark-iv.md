@@ -8,7 +8,7 @@ Store the matching armor pieces in the **Exosuit Dressing Platform II** and use 
 
 ## Weapon mounts
 
-[Select wrist missiles, bunker-busters, shoulder guns or flares](./standard-loadout).
+[Select wrist missiles, bunker-busters, mounted guns or flares](./standard-loadout).
 
 ## Energy weapons
 

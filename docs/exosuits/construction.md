@@ -18,6 +18,7 @@ Use the **Advanced Exosuit Constructor** with the [Exosuit unlock](./engineering
 | [Mark VI](./mark-vi) | Exosuit Dresser III | Supports compatible arm lasers and propulsion grenade launchers. |
 | [Mark VII](./mark-vii) | Mark VII Pod and Bracelets | Build Mark VI first. The bracelets let you recall the pod. |
 | [Mark VIII](./mark-viii) | Front or rear entry | Walk into the suit or use [AI commands](./mark-viii#ai-commands) to recall it or guard a position. |
+| [Mark XXII](./mark-xxii) | Front or rear entry | Build Mark VIII first. Supports thigh guns, Gauntlet Micro-Cannons and AI orders. |
 | [Heavy Assault Mark I](./heavy-assault-mark-i) | Exosuit Dressing Platform | Supports Heavy Assault weapon mounts. |
 
 Check the [Workshop and module guide](./modules) for compatible upgrades and [Maintenance](./maintenance) for deployment and servicing.

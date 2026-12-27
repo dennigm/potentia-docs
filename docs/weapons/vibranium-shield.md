@@ -70,6 +70,10 @@ Combine the shield with one of these items in a crafting table to select a patte
 | Firework Star | Star |
 | White Banner | Carter-style flag |
 | Stick | Nordic cross |
+| Blue Banner | Vertical tricolor |
+| Red Banner | Horizontal tricolor |
+
+## Dyeing the shield
 
 To dye it, place the shield in the center of a crafting table and put dyes around it. The dye's position selects the color region:
 
@@ -78,9 +82,21 @@ To dye it, place the shield in the center of a crafting table and put dyes aroun
 | Above or upper-left | Outer ring and physical rim |
 | Left | Second ring |
 | Right | Third ring |
-| Lower-right | Center background |
-| Upper-right | Star or flag border |
+| Lower-right | Center background or first stripe |
+| Upper-right | Star, flag border or middle stripe |
 | Below | Both leather straps |
-| Lower-left | Flag cross |
+| Lower-left | Flag cross or third stripe |
 
 Some regions only appear on particular liveries. Carter and Nordic patterns place the flag within the center disc, with separate outer rings. Metal strap mounts remain metallic. Colors appear on the held, thrown and back-worn shield, and changing the pattern preserves its stored colors and custom name.
+
+## Tricolor patterns
+
+Craft the shield with a **Blue Banner** for vertical stripes or a **Red Banner** for horizontal stripes. Then place the shield in the center of the crafting table and dye each stripe separately. The three rings keep their own colors.
+
+| Dye slot | Vertical stripes | Horizontal stripes |
+| --- | --- | --- |
+| Lower-right | Blue by default | White by default |
+| Upper-right | White by default | Blue by default |
+| Lower-left | Red by default | Red by default |
+
+For example, to change only the middle stripe, place one dye in the upper-right corner. Switching banners keeps any dyes you have already applied. Only undyed stripes use the new pattern's default colors.

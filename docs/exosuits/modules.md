@@ -8,9 +8,10 @@ Use the **Workshop** to install, replace or remove equipment from the physical s
 | [Hand Repulsors I–III](./mounted-weapons) | Palm blasts and beams. Higher tiers increase both damage and energy use. |
 | [Unibeam I–III](./mounted-weapons) | A more powerful chest blast and beam with higher RF costs. |
 | [Foot Repulsors I–VIII](./flight) | Powered flight on compatible models. Higher tiers draw more RF. Hovering uses half the propulsion rate. |
-| [Exosuit Back Thrusters](./flight#back-thrusters) | Increase Mark VII flight speed by 5%. Requires Foot Repulsors. |
+| [Exosuit Back Thrusters](./flight#back-thrusters) | Increase flight speed on Mark VII, VIII and XXII by 5%. Requires Foot Repulsors. |
+| [Gauntlet Micro-Cannon](./mounted-weapons#micro-cannons) | Mark XXII forearm gun. Fit one per arm for independent firing. |
 | [EMP Defense I–V](./defense) | Reduces the effect of an electromagnetic pulse. An EMP can drain energy even with protection. |
-| [Mounted weapons](./mounted-weapons) | Model-specific modules such as missiles, shoulder guns, arm lasers, grenade launchers and the flamethrower. |
+| [Mounted weapons](./mounted-weapons) | Model-specific modules such as missiles, mounted guns, arm lasers, grenade launchers and the flamethrower. |
 | [AI Chip](./defense#ai-chip) | HUD and weapon support based on the assistant's role. |
 
 ## Choosing equipment

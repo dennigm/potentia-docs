@@ -15,6 +15,8 @@ Line up with the center of the suit and keep moving until it closes around you. 
 
 ## AI commands
 
+[Mark XXII](./mark-xxii) accepts the same orders. Its Micro-Cannons require manual control.
+
 Install your own [AI Chip](./defense#ai-chip) in the helmet and leave the suit powered. Type **Jarvis, suit help** in chat while wearing the suit to see its name and available commands.
 
 Replace **Jarvis** with your AI's name and **Atlas** with your suit's name. Use chat without a slash. Stay within **16 blocks** for local orders. If several suits match, reply with the number or type `cancel`.

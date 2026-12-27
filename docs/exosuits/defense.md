@@ -6,4 +6,4 @@ EMP Defense I�V reduces the impact of an electromagnetic pulse. Check your RF 
 
 ## AI chip
 
-Install a compatible chip to connect an [AI assistant](../ai/). Utility AI can display armor integrity and energy. Tactical AI supports target marking for compatible weapons such as shoulder guns. Generalist includes both capabilities.
+Install a compatible chip to connect an [AI assistant](../ai/). Utility AI can display armor integrity and energy. Tactical AI supports target marking for compatible weapons such as mounted guns. Generalist includes both capabilities.
