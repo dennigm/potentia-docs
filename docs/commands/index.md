@@ -2,7 +2,7 @@
 
 ## Player commands
 
-[Mark VIII chat commands](../exosuits/mark-viii#ai-commands) let you recall a suit, control entry or put it on guard duty.
+[Exosuit chat commands](../exosuits/mark-viii#ai-commands) let you recall a suit, control entry or put it on guard duty.
 
 | Command | Use |
 | --- | --- |
@@ -14,6 +14,8 @@
 | `/potentia combat slot <1–5> <technique>` | Assign a combat technique to a slot. Use `none` to clear it. |
 
 Special-power commands are listed on the relevant [power pages](../powers/).
+
+[Creative exosuit fitting](../exosuits/construction#creative-fitting) equips a complete suit in empty armor slots.
 
 ## Operator commands
 

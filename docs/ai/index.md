@@ -15,9 +15,10 @@ A customizable, offline assistant for resource information, production and speci
 | --- | --- |
 | [Implant](./implant) | Carry the assistant in a dedicated cybernetic slot. |
 | [Aerial Combat Goggles](../equipment/aerial-combat-goggles) | Carry a personal AI without spending stability. Utility and Generalist also provide night vision. |
+| [RD-01 Redwing](../weapons/redwing#deployment) | Utility enables remote piloting, Tactical enables sentry defense and Generalist supports both. |
 | [Terminal](./terminal) | Give the assistant access to a configured workspace. |
 | [Exosuit AI chip](../exosuits/defense#ai-chip) | Add suit information and supported targeting features. |
-| [Mark VIII](../exosuits/mark-viii#ai-commands) and [Mark XXII](../exosuits/mark-xxii) | Utility enables deployment and recall. Tactical enables sentry orders. Generalist supports both. |
+| [Autonomous suit commands](../exosuits/mark-viii#ai-commands) | Utility enables deployment and recall. Tactical enables sentry orders. Generalist supports both. |
 
 An AI identity can produce multiple chips. Sharing an identity does not automatically grant access to another player's storage.
 

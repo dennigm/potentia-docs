@@ -15,7 +15,7 @@ Line up with the center of the suit and keep moving until it closes around you. 
 
 ## AI commands
 
-[Mark XXII](./mark-xxii) accepts the same orders. Its Micro-Cannons require manual control.
+[Mark IX](./mark-ix), [Mark XXII](./mark-xxii) and [Heavy Assault Mark II](./heavy-assault-mark-ii) accept the same orders. Heavy Assault Mark II can fire its Minigun on sentry duty. Micro-Cannons require manual control.
 
 Install your own [AI Chip](./defense#ai-chip) in the helmet and leave the suit powered. Type **Jarvis, suit help** in chat while wearing the suit to see its name and available commands.
 

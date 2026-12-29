@@ -8,11 +8,11 @@ A spinal neural interface that translates the wearer's motor signals into contro
 | --- | --- |
 | Slot | Spine (Operating System) |
 | Stability cost | 40% |
-| Required equipment | [Falcon EXO-7 Prototype](../../equipment/falcon-exo7) in the Back Curios slot |
+| Required equipment | [Falcon EXO-7](../../equipment/falcon-exo7) or its Prototype in the Back Curios slot |
 
 Install the implant using a [Cybernetic Station](../station). With the wingsuit equipped, the implant enables **Wing Deployment**, **Wing Combat** and powered flight. EMP disables active control. Fully deployed wings retain passive gliding during EMP.
 
-See [Falcon EXO-7 Prototype](../../equipment/falcon-exo7) for flight controls, wing attacks, RF consumption, repairs and wingsuit crafting.
+See [Falcon EXO-7](../../equipment/falcon-exo7) for flight controls, wing attacks, RF consumption, repairs and wingsuit crafting.
 
 ## Craft the implant
 

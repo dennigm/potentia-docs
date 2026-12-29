@@ -197,8 +197,10 @@ export default defineConfig({
           { text: 'Mark VI', link: '/exosuits/mark-vi' },
           { text: 'Mark VII', link: '/exosuits/mark-vii' },
           { text: 'Mark VIII', link: '/exosuits/mark-viii' },
+          { text: 'Mark IX', link: '/exosuits/mark-ix' },
           { text: 'Mark XXII', link: '/exosuits/mark-xxii' },
           { text: 'Heavy Assault Mark I', link: '/exosuits/heavy-assault-mark-i' },
+          { text: 'Heavy Assault Mark II', link: '/exosuits/heavy-assault-mark-ii' },
         ] },
         { text: 'Modules & equipment', link: '/exosuits/modules', collapsed: true, items: [
           { text: 'Reactors & energy', link: '/exosuits/energy' },
@@ -231,6 +233,9 @@ export default defineConfig({
           { text: 'Grenade Launchers', link: '/weapons/guns#grenade-launchers', collapsed: true, items: [
             { text: 'Milkor MGL', link: '/weapons/milkor-mgl' }
           ] }
+        ] },
+        { text: 'Drones', link: '/weapons/drones', collapsed: false, items: [
+          { text: 'RD-01 Redwing', link: '/weapons/redwing' }
         ] },
         { text: 'Shields', link: '/weapons/shields', collapsed: false, items: [
           { text: 'Vibranium Shield', link: '/weapons/vibranium-shield' }

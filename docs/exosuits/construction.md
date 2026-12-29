@@ -18,13 +18,24 @@ Use the **Advanced Exosuit Constructor** with the [Exosuit unlock](./engineering
 | [Mark VI](./mark-vi) | Exosuit Dresser III | Supports compatible arm lasers and propulsion grenade launchers. |
 | [Mark VII](./mark-vii) | Mark VII Pod and Bracelets | Build Mark VI first. The bracelets let you recall the pod. |
 | [Mark VIII](./mark-viii) | Front or rear entry | Walk into the suit or use [AI commands](./mark-viii#ai-commands) to recall it or guard a position. |
+| [Mark IX](./mark-ix) | Front or rear entry | Build Mark VIII first. Flight uses half the usual RF. |
 | [Mark XXII](./mark-xxii) | Front or rear entry | Build Mark VIII first. Supports thigh guns, Gauntlet Micro-Cannons and AI orders. |
 | [Heavy Assault Mark I](./heavy-assault-mark-i) | Exosuit Dressing Platform | Supports Heavy Assault weapon mounts. |
+| [Heavy Assault Mark II](./heavy-assault-mark-ii) | Front or rear entry | Convert a complete Mark XXII to fit a Multi-Purpose Cannon. |
 
 Check the [Workshop and module guide](./modules) for compatible upgrades and [Maintenance](./maintenance) for deployment and servicing.
 
+## Creative fitting
+
+Clear all four armor slots in Creative and use `/exosuit mark9` for [Mark IX](./mark-ix) or `/exosuit heavy2` for [Heavy Assault Mark II](./heavy-assault-mark-ii). The Creative Heavy Assault Mark II comes with the Multi-Purpose Cannon installed.
+
 ## Heavy Assault conversions
 
-Convert a physical **Mark II** into **Heavy Assault Mark I** through the Heavy Assault construction category. The conversion requires the source suit and its own materials. Any player can perform the conversion or maintain the result. This path still depends on an engineer building the original Mark II.
+Anyone can convert a complete suit in the **Heavy Assault Exosuits** category. Bring all four pieces of the source model.
 
-Heavy Assault supports dedicated [mounted guns and launchers](./mounted-weapons), including shoulder weapons, gauntlets and leg mounts.
+| Source suit | Result | Extra materials |
+| --- | --- | --- |
+| [Mark II](./mark-ii) | [Heavy Assault Mark I](./heavy-assault-mark-i) | Required |
+| [Mark XXII](./mark-xxii) | [Heavy Assault Mark II](./heavy-assault-mark-ii#conversion) | None |
+
+Both conversions permanently change the original suit. See [mounted weapons](./mounted-weapons) for compatible guns and launchers.

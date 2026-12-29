@@ -18,8 +18,8 @@ Damage is in Minecraft HP before defenses. Beam damage is per hit, and missile b
 
 | Mounted weapon | Ammunition and stats |
 | --- | --- |
-| Mounted Guns | Fit the chestplate on Mark II, III, IV or VI, or the leggings on [Mark XXII](./mark-xxii#weapons). 12 HP base damage per bullet. Holds 8 ready rounds and up to 64 in reserve. A reload takes 40 ticks (2 seconds). |
-| [Gauntlet Micro-Cannon](#micro-cannons) | Mark XXII only. Each forearm holds 150 bullets. Standard rounds deal 28 HP each. |
+| Mounted Guns | Fit the chestplate on Mark II, III, IV or VI, or the leggings on Mark XXII and Heavy Assault Mark II. 12 HP base damage per bullet. Holds 8 ready rounds and up to 64 in reserve. A reload takes 40 ticks (2 seconds). |
+| [Gauntlet Micro-Cannon](#micro-cannons) | Mark XXII and Heavy Assault Mark II. Each forearm holds 150 bullets. Each arm also holds 40 shells. |
 | Shoulder Minigun | Heavy Assault mount with space for 800 bullets. Uses the handheld Minigun's 20 HP base damage profile. |
 | Machine Gun Gauntlet | 9 HP per standard bullet and room for 150 bullets per arm. Built from an FN F2000. |
 | Shotgun Gauntlet | 4 HP per standard pellet or 25 HP per standard slug, with room for 15 shells per arm. Built from an M26-MASS. |
@@ -30,17 +30,34 @@ Damage is in Minecraft HP before defenses. Beam damage is per hit, and missile b
 
 ### Micro-Cannons
 
-On [Mark XXII](./mark-xxii), fit a **Gauntlet Micro-Cannon** to either arm in the [Workshop](./modules). Each holds **150 bullets** and deals **28 HP** per standard round before defenses.
+Fit one **Gauntlet Micro-Cannon** per arm on [Mark XXII](./mark-xxii) or [Heavy Assault Mark II](./heavy-assault-mark-ii). In **Workshop > Weapons**, load the MG and SG rows separately. Each row takes one ammunition type per arm.
 
-- **Left-click** controls the left arm. **Right-click** controls the right arm.
-- With the covers closed, click once to deploy the cannon, then press and hold to fire. In **Weapon Mode**, hold the button from the start.
-- Hold both buttons to fire both cannons. Release the buttons to stop firing and release **Micro-Cannons** to retract them.
+| Weapons selection | Capacity per arm | Base damage | Time between shots |
+| --- | ---: | --- | ---: |
+| Gauntlet Machine Guns | 150 bullets | 12 HP per standard bullet | 0.1 s |
+| Gauntlet Shotguns | 40 shells | 25 HP per slug or 8 pellets at 4 HP each | 0.25 s |
 
-After building Mark XXII, craft each cannon with 2 Titanium-Gold Plates, 3 Precision Mechanisms, 2 Servo Motors, 2 Advanced Electronics and 1 Circuit Board.
+Hold **Weapons** and scroll to either mode. Click once to deploy each cannon, then hold left click for the left arm or right click for the right arm. Hold both to fire together. Switching between the two modes keeps the cannons out. **Weapon Mode** deploys them in advance.
+
+Each cannon costs 2 Titanium-Gold Plates, 3 Precision Mechanisms, 2 Servo Motors, 2 Advanced Electronics and 1 Circuit Board.
 
 ### Mark XXII thigh mounts
 
-The lower mounts take 7 ticks to rotate into position. Click once per volley. Stow the guns for 2 seconds to reload. The upper mounts hold flares.
+Mark XXII and Heavy Assault Mark II share the same thigh mounts. The lower guns rotate into position in 7 ticks. Click once per volley. Stow the guns for 2 seconds to reload. The upper mounts hold flares.
+
+### Multi-Purpose Cannon
+
+Install the cannon on the [Heavy Assault Mark II](./heavy-assault-mark-ii) chestplate under **Workshop > Weapons**. Load each magazine separately. Hold **Weapons** and scroll between modes. Switching modes keeps the cannon deployed.
+
+| Mode | Capacity | Use |
+| --- | ---: | --- |
+| Minigun | 800 bullets of one type | Right-click to deploy, then hold right-click to fire one round per tick. With Tactical or Generalist AI, left-click toggles automatic targeting within 32 blocks. |
+| Micro Missiles | 40 | Hold **Weapons** and left-click for a single shot. With Tactical or Generalist AI, close the mask and use unobstructed sensors to mark targets within 64 blocks by right-clicking up to five times per target. Left-click to launch the salvo. Release **Weapons** to cancel and clear marks. |
+| Cluster Bunker Buster | 3 | Hold right-click to aim and left-click to fire. Each missile releases five bomblets. Allow 0.5 seconds between shots. |
+
+**Armor > Weapon Mode** deploys the cannon and gauntlets together. Automatic Minigun targeting stays active when you switch to the gauntlets and pauses while you use either missile mode.
+
+Craft the cannon in the Advanced Exosuit Constructor with 12 Titanium-Gold Plates, 8 Precision Mechanisms, 4 Servo Motors, 6 Advanced Electronics, 4 Circuit Boards and 2 High-Tech Electronics.
 
 ## Missiles
 

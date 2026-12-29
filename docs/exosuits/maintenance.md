@@ -2,7 +2,7 @@
 
 ## Deployment
 
-[Mark VIII](./mark-viii#donning) and [Mark XXII](./mark-xxii#deployment) open from either side. Use **Armor > Donning** on the ground to step out.
+Suits with [Donning](./mark-viii#donning) open from the front or rear. Use **Armor > Donning** on the ground to step out.
 
 For [Mark VII](./mark-vii), wear the matching bracelets to call the pod. Place the packed pod in the first advanced Workshop service slot to work on the suit.
 

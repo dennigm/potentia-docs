@@ -8,7 +8,7 @@ Walk into the suit from the front or rear. Mark XXII uses the same [Donning syst
 
 ## Weapons
 
-- [Gauntlet Micro-Cannons](./mounted-weapons#micro-cannons) fire independently or together under manual control.
+- [Gauntlet Micro-Cannons](./mounted-weapons#micro-cannons) switch between machine gun and shotgun fire. Each arm stores both ammunition types.
 - [Mounted Guns](./mounted-weapons#mark-xxii-thigh-mounts) fire in volleys from the lower thighs. Flares deploy from the upper thighs to divert incoming missiles.
 
 ## Flight and paint
@@ -20,6 +20,8 @@ In the Workshop, **Standard** has two armor colors. **Hot Rod** adds three accen
 ## Construction
 
 Build [Mark VIII](./mark-viii) once, then select Mark XXII in the [Advanced Exosuit Constructor](./construction). Construction takes **20 minutes**. You keep Mark VIII.
+
+You can permanently convert the complete set into [Heavy Assault Mark II](./heavy-assault-mark-ii#conversion) to add a shoulder cannon.
 
 | Material | Quantity |
 | --- | ---: |

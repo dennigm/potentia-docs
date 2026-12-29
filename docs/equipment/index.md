@@ -7,7 +7,7 @@ Potentia adds wearable accessories and tools that can be used alongside special 
 | Item | Equipment slot | Function |
 | --- | --- | --- |
 | [Aerial Combat Goggles](./aerial-combat-goggles) | Face | Carries a personal AI Chip and provides AI-assisted night vision with a compatible specialization. |
-| [Falcon EXO-7 Prototype](./falcon-exo7) | Back | Mechanical wingsuit with powered flight, gliding and wing combat. Requires the Falcon EXO-7 Neural Implant. |
+| [Falcon EXO-7](./falcon-exo7) | Back | Upgrade the Prototype for faster flight, Micro Missiles and a [RD-01 Redwing](../weapons/redwing) dock. Requires the Falcon EXO-7 Neural Implant. |
 | [Quiver](./ammunition-carriers#quiver) | Back | Holds six stacks of arrows for bows and crossbows. |
 | [Bullet Belt](./ammunition-carriers#bullet-belt) | Body | Holds six stacks of ammunition for compatible guns. |
 | [Arc Reactor](../exosuits/energy#arc-reactor) | Chest | Generates RF and powers compatible exosuits. |
