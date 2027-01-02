@@ -1,101 +1,65 @@
-# Symbiotes
+# Symbiotes: Host Guide
 
-A symbiote is a living organism that bonds with a host. It can cover your body in armor, repair injuries and shape its own tissue into weapons or tools. Each symbiote has its own genes, temperament and history with past hosts.
-
-**To bond immediately**, right-click a free symbiote with an empty hand. **To study it first**, use a [Containment Tube](#capture-and-study) instead. A loose symbiote can choose a nearby host on its own.
-
-| I want to… | Go to |
-| --- | --- |
-| Get my first symbiote | [Find a meteorite](#finding-a-symbiote) and [bond](#bonding) |
-| Compare two specimens before bonding | [Capture and study](#capture-and-study) |
-| Change my attacks | [Choose abilities](#choosing-abilities) |
-| Recover after fire or sonic damage | [Keep the symbiote alive](#keeping-the-symbiote-alive) |
+A bonded symbiote can cover your body in armor, heal injuries and shape its tissue into weapons and tools. Each symbiote has its own strengths, weaknesses and ability branches.
 
 ## Finding a symbiote
 
-Look for meteorite craters in the Overworld. Watch for dark particles around the core. A symbiote can emerge **30 seconds to 2 minutes** after impact. Breaking the core can release it sooner. Some meteorites are empty.
-
-To call down a meteorite, right-click a **Genetic Resonance** block with an empty hand. Choose a cost in [Genetic Points](../gameplay/genetic-points) and confirm.
-
-| Cost | What can emerge |
-| --- | --- |
-| 3 GP | Zero, one or two symbiotes |
-| 6 GP | At least one symbiote |
-
-The meteorite starts falling after **1 to 4½ minutes**. Stay in the Overworld until it arrives. Look for the impact within **300 blocks** of your position. You can have only one pending request. If the block refuses a request, check your GP balance and whether the world allows Genetic Resonance.
+Free symbiotes can emerge from [meteorites](../world/meteorite). Use a [Containment Tube](../world/symbiotes#capture-and-study) to capture one for research or transport.
 
 ## Bonding
 
-**Keep your Containment Tube in reach.** A newly released symbiote can move toward a mob before you make contact. Release it in a clear room away from other creatures if you want to bond with it yourself.
+Right-click a free symbiote with an **empty hand** to bond. You can host one symbiote at a time. You need an empty slot or a **Missing Power** slot among your first three [Special Powers](./). No serum is required.
 
-Keep one of your first three [Special Power](./) slots free. A **Missing Power** slot also works. You can bond without a serum, and you can host one symbiote at a time.
+### Where to check Bond and Biomass
 
-Open your inventory and select **Symbiote** to check the bond, biomass and available abilities. Use `/symbiote name <name>` to give an unnamed symbiote a permanent name.
+Open **Inventory → Symbiote → Settings**. **Bond** and **Biomass** appear as percentages above your character preview. You can also type `/potentia symbiote` and select **Settings**.
 
-| Control | Effect |
+**Bond** measures how closely the symbiote has adapted to you. A stronger bond increases its contribution to your physical attributes and shortens transformation time. Transforming takes **4 seconds at 0% Bond** and **0.75 seconds at 100%** under normal conditions.
+
+Bond grows over time, even while the symbiote is retracted. Staying transformed speeds up bonding and doubles the symbiote's food consumption. Bond progress is specific to each host and symbiote pair. It resumes if the same pair bonds again.
+
+## Transformation
+
+Hold **Symbiosis** in slot **5** and use a mouse button.
+
+| Input | Effect |
 | --- | --- |
-| Hold **Symbiosis** in slot 5 and right-click | Transform or retract the suit. Wait for the transformation to finish before switching again. |
-| Hold **Symbiosis** and left-click | Cover or uncover your face. Choose which parts to cover under **Settings**. |
+| Right-click | Cover your body or retract the symbiote. Wait for the transition to finish before switching again. |
+| Left-click | Cover or uncover your face. Change mask coverage in **Settings**. |
 
-Retracting the suit keeps the bond. Spending time together builds **Bond** even while retracted. Staying transformed speeds it up, but uses food twice as fast. As the bond grows, the symbiote contributes more of its strength and takes less time to cover you. If you reunite with the same symbiote after separation, it remembers your progress.
+Retracting the symbiote keeps it attached. Separation releases it into the world.
 
-### Genetic imprinting
+## Genetic imprinting
 
-The first player to bond can leave an imprint of their first special power if they are a superhuman and the power is eligible for copying. A later host can use that imprint while bonded. Check **Genetic Imprinting** in the [chamber](#capture-and-study) to see what the symbiote carries.
+The first player to bond can leave an imprint of their first special power if they are a superhuman and the power is eligible for copying. A later host can use that imprint while bonded. Check **Genetic Imprinting** in the [chamber](../world/symbiotes#capture-and-study) to see what the symbiote carries.
 
 ## Choosing abilities
 
-Start with **Bite**. It costs **0 SP** and restores both hunger and biomass when you bite prey. Equip it in a Normal slot so you can use it without crouching. For a first mobility upgrade, **Tendril Launch** costs **15 SP**.
+**Inventory → Symbiote → Abilities** shows your Skill Points (SP), unlock costs and prerequisites. Spending stamina on symbiote abilities earns SP. All symbiotes share the Base and Universal branches. The remaining branches depend on the symbiote's [archetypes](../world/symbiotes#comparing-specimens).
 
-Open **Inventory → Symbiote → Abilities**. Spending stamina on symbiote abilities earns Skill Points for that bond. Select an ability to see its cost and prerequisites. All symbiotes share the Base and Universal branches. The other branches depend on the symbiote's archetypes.
-
-| If you want to… | Look for |
-| --- | --- |
-| Cross a gap or reach a ledge | **Tendril Launch** propels you where you aim, even in midair. |
-| Pull an enemy into reach | **Symbiote Yank** pulls enemies toward you. |
-| Blend into the surroundings | **Mimicry** copies the block you aim at, or your main-hand item if you aim into the air. |
-| Mine without switching tools | **Biological Tools** forms a pickaxe, shovel or axe to match the block. |
-
-Under **Loadout**, choose a slot and click an unlocked ability to equip it. Slots **1–4** have a **Normal** and a **Crouch** assignment each. Hold sneak to use the second set. You can save three loadouts. **Settings** lets you adjust automatic combat, night vision, wall crawling and mask coverage.
+In **Loadout**, select a slot, then click an unlocked ability to equip it. Slots **1–4** each have two assignments. Use **Normal** while standing and **Crouch** while sneaking. Slot **5** is reserved for **Symbiosis**.
 
 ### Ability requirements
 
-**Biological Tools** costs 15 SP to learn, but forming the tools also requires **40 Morphability** and **300 free biomass**. A full biomass bar can still be too small if the symbiote has low capacity. Check **Research → Biological Attributes** in the [chamber](#capture-and-study) before investing in Constructs.
+You spend SP once to unlock an ability. Each use can require stamina, a minimum **Morphability** score and enough **free biomass**.
 
-For **Constructs**, hold the assigned ability and choose the left or right hand. You can make a tool in one hand and keep the other free.
+**Settings** shows total living biomass, including tissue reserved by active constructs. Dismiss a construct to free that tissue. Check **Biological Attributes** in the [Containment Chamber](../world/symbiotes#capture-and-study) for Morphability and biomass capacity.
 
 ## Keeping the symbiote alive
 
-**Hunger** feeds natural biomass recovery. **Stamina** pays for healing and active abilities. **Biomass** is the living tissue available to form weapons and protect you. If it reaches zero, the symbiote dies.
+The symbiote uses food to regrow biomass and stamina to heal your injuries. **Bite** restores hunger and biomass. Losing all living biomass kills the symbiote.
 
-| Problem | What to do |
+| Symptom | Cause and response |
 | --- | --- |
-| Biomass stops recovering | Eat until you have at least three full hunger icons. Keep away from fire while the symbiote recovers. |
-| An ability fails despite enough stamina | Release active constructs. They reserve biomass until dismissed. Some skills also require a minimum Morphability score. |
-| The symbiote retracts on its own | Get away from sonic attacks. At 75% disruption the symbiote retracts, and at 100% it separates. |
-| The symbiote breaks away while burning | Extinguish yourself quickly. Below 15% living biomass, continued fire can force separation. |
+| Biomass stops recovering | Keep at least three full hunger icons. Regrowth pauses after fire damage and while sonic disruption is at or above 50%. |
+| The symbiote retracts on its own | Sonic disruption forces retraction at 75% and separation at 100%. Move away from the source and let disruption fall. |
+| The symbiote breaks away while burning | Continued fire can force separation below 15% living biomass. Extinguish yourself before trying to bond again. |
 
-After a forced separation, use a Containment Tube before the symbiote reaches another host. You can treat it in a chamber and bond again.
+After separation, [capture the symbiote](../world/symbiotes#capture-and-study) with an empty tube to treat it before it finds another host.
 
 ## Capture and study
 
-1. Right-click a loose symbiote with an empty **Containment Tube**. Use the filled tube on a **Symbiote Containment Chamber** with two blocks of vertical space.
-2. Right-click the chamber with an empty hand. Under **Research**, select a topic and press **Start Analysis**. Check **Results** when it finishes.
-3. Start with **Archetypes** for skill branches and **Biological Weaknesses** for fire and sonic sensitivity. **Host History** shows previous bonds.
-4. Under **Maintenance**, feed the symbiote raw meat, raw fish or rotten flesh to restore missing biomass.
-5. Use an empty tube on the chamber to retrieve the symbiote. Sneak and right-click a block with the filled tube to release it, then right-click the symbiote with an empty hand to bond.
-
-For a badly injured specimen, start with **raw beef or pork**. Each provides six times the nutrition of rotten flesh. The chamber uses its nutrient reserve as biomass regrows.
-
-### Crafting
-
-Use a crafting table. Each row below runs from left to right.
-
-| Item | Top row | Middle row | Bottom row |
-| --- | --- | --- | --- |
-| Containment Tube | Empty, Iron Nugget, Empty | Glass, Empty, Glass | Empty, Iron Nugget, Empty |
-| Symbiote Containment Chamber | Titanium Ingot, Advanced Electronics, Titanium Ingot | Glass, Genetic Analyzer, Glass | Titanium Ingot, Advanced Electronics, Titanium Ingot |
-| Genetic Resonance | Palladium Ingot, Advanced Electronics, Palladium Ingot | Advanced Electronics, Genetic Analyzer, Advanced Electronics | Palladium Ingot, Block of Redstone, Palladium Ingot |
+[Chamber research and feeding](../world/symbiotes#capture-and-study) · [Containment recipes](../world/symbiotes#crafting) · [Genetic Resonance](../world/meteorite#crafting-genetic-resonance)
 
 ## Symbiogenesis
 
@@ -104,3 +68,42 @@ Confirming `/symbiote symbiogenesis` starts a process that kills the original sy
 :::
 
 Reach **100% Bond** and **full biomass** first. Wait for fire and sonic disruption to clear. Run the command and confirm in chat within 30 seconds. Stay clear of fire, lava and sonic attacks for the next 15 seconds and keep biomass full.
+
+## Admin commands
+
+These examples use in-game chat with **operator level 2** or higher. Replace `@s` with a player's name to target someone else.
+
+### Set Bond to 100%
+
+If you have a [free power slot](#bonding) and no active bond, run the commands in order. If you already have a symbiote, run only the second line.
+
+```text
+/potentia admin symbiote bond @s
+/potentia admin symbiote setbond @s 100
+```
+
+Use `bond` to create a new symbiote directly on the host. To choose its archetypes, use `spawn` instead and right-click the creature with an empty hand. Once bonded, `setbond` accepts a whole percentage from **0 to 100**.
+
+### Spawn and manage symbiotes
+
+| Command | Effect |
+| --- | --- |
+| `/potentia admin symbiote spawn` | Spawn a loose symbiote at your position. |
+| `/potentia admin symbiote spawn morpher constructor` | Spawn one symbiote with both archetypes. Separate archetypes with spaces. |
+| `/potentia admin symbiote give @s` | Receive a filled [Containment Tube](../world/symbiotes#capture-and-study) for safe transport or research. |
+| `/potentia admin symbiote setsp @s 100` | Set your bonded symbiote's available Skill Points to 100. |
+| `/potentia admin symbiote refill @s` | Restore the symbiote's health and biomass. |
+| `/potentia admin symbiote separate @s` | Detach the symbiote alive at your feet. Have an empty tube ready to catch it. |
+| `/potentia admin symbiote list` | List living symbiotes and their UUIDs. |
+
+For a specific specimen, paste its UUID after `/potentia admin symbiote info` to inspect it or `/potentia admin symbiote locate` to find it.
+
+### Call a meteorite
+
+In the **Overworld**, check that the area 32 blocks east of you is clear. This example starts a [meteorite fall](../world/meteorite) immediately, without spending Genetic Points. It targets a column **32 blocks east** of you and guarantees at least one symbiote.
+
+```text
+/potentia admin symbiote meteorite ~32 ~ ~
+```
+
+Use loaded coordinates and keep players and buildings clear of the impact site. The blast reaches **16 blocks**. The [core release delay](../world/meteorite#at-the-impact-site) still applies.

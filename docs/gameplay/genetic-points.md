@@ -6,7 +6,7 @@ Genetic Points pay for permanent changes to your traits and powers. New players 
 
 | Change | Cost |
 | --- | ---: |
-| Call a meteorite with [Genetic Resonance](../powers/symbiotes#finding-a-symbiote) | 3 or 6 |
+| Call a meteorite with [Genetic Resonance](../world/meteorite#calling-a-meteorite) | 3 or 6 |
 | Improve a trait with an attribute DNA segment | 1 |
 | Raise Flight from zero for the first time | 3 |
 | Reroll an occupied or Missing Power slot with Modify Special Power DNA | 2 |

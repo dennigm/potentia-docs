@@ -23,6 +23,8 @@ Special-power commands are listed on the relevant [power pages](../powers/).
 
 ## Operator commands
 
+[Symbiote admin commands](../powers/symbiotes#admin-commands) let you spawn a specimen, set Bond and Skill Points, or call down a meteorite.
+
 `/potentia admin` requires gamemaster permission (normally operator level 2). Its target arguments accept an online player name or a selector such as `@s`, `@p` or `@a`. The examples use `@s` from in-game chat. From the server console, use a player name.
 
 | Command | Use |

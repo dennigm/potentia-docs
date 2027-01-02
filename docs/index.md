@@ -19,7 +19,7 @@ hero:
 <li><a href="./getting-started/"><strong>Getting Started</strong><span>First steps and your first transformation.</span></a></li>
 <li><a href="./gameplay/"><strong>Gameplay</strong><span>Attributes, stamina, combat and status effects.</span></a></li>
 <li><a href="./powers/"><strong>Special Powers</strong><span>Abilities, controls, unlocks and stamina costs.</span></a></li>
-<li><a href="./world/"><strong>World and Mobs</strong><span>Human allies, breeding and powered mobs.</span></a></li>
+<li><a href="./world/"><strong>World and Mobs</strong><span>Human allies, powered mobs, symbiotes and meteorites.</span></a></li>
 </ul>
 </section>
 <section class="home-directory-group">

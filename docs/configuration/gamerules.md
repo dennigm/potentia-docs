@@ -42,6 +42,15 @@ Use `/gamerule potentia:<name>` to read a game's setting. Add a value to change 
 | `potentia:can_inject_players` | false | Allows injecting other players through supported items when true. Self-injection and other validation rules still apply. |
 | `potentia:keep_infections_on_death` | false | Preserves active [virus infections](../research/viruses#recovery) through death when true. |
 
+## Symbiotes and meteorites
+
+| Gamerule | Default | Effect |
+| --- | ---: | --- |
+| `potentia:symbiote_meteorite_interval` | 200 | Average interval in Minecraft days for [natural impacts](../world/meteorite) before population adjustments. Set to 0 to disable natural falls. |
+| `potentia:symbiote_population_decay` | true | Natural impacts become less frequent as the world accumulates impacts. |
+| `potentia:genetic_resonance` | true | Allows players to [request meteorites](../world/meteorite#calling-a-meteorite) with Genetic Points. |
+| `potentia:symbiote_bonding_rate` | 100 | Percentage of the normal [bonding rate](../powers/symbiotes#bonding). Set to 200 for twice the speed. |
+
 ## Combat and world effects
 
 | Gamerule | Default | Effect |

@@ -96,7 +96,7 @@ export default defineConfig({
         { text: 'Magnetokinesis', link: '/powers/magnetokinesis' },
         { text: 'Avian Physiology', link: '/powers/avian-physiology' },
         { text: 'Luck', link: '/powers/luck' },
-        { text: 'Symbiotes', link: '/powers/symbiotes' },
+        { text: 'Symbiotes: Host Guide', link: '/powers/symbiotes' },
         { text: 'Creation', link: '/powers/creation' },
         { text: 'Mechanical Intuitiveness', link: '/exosuits/engineering' },
         { text: 'Telekinesis', link: '/powers/telekinesis' },
@@ -252,7 +252,11 @@ export default defineConfig({
         { text: 'Humans', link: '/world/humans' },
         { text: 'Breeding', link: '/world/breeding' },
         { text: 'Mobs with Powers', link: '/world/mobs-with-powers' },
-        { text: 'Palladium Ore', link: '/world/palladium-ore' }
+        { text: 'Symbiotes in the Wild', link: '/world/symbiotes' },
+        { text: 'Palladium Ore', link: '/world/palladium-ore' },
+        { text: 'Events', collapsed: false, items: [
+          { text: 'Meteorite Event', link: '/world/meteorite' }
+        ] }
       ] },
       { text: 'Commands and Configuration', collapsed: true, items: [
         { text: 'Overview', link: '/commands/' },
