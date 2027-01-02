@@ -19,13 +19,23 @@ Use the **Advanced Exosuit Constructor** with the [Exosuit unlock](./engineering
 | [Mark VII](./mark-vii) | Mark VII Pod and Bracelets | Build Mark VI first. The bracelets let you recall the pod. |
 | [Mark VIII](./mark-viii) | Front or rear entry | Walk into the suit or use [AI commands](./mark-viii#ai-commands) to recall it or guard a position. |
 | [Mark IX](./mark-ix) | Front or rear entry | Build Mark VIII first. Flight uses half the usual RF. |
+| [Mark X](./mark-x) | Inventory or front and rear entry | Build Mark VIII first. Flies 5% faster, or 10% faster with Back Thrusters. |
 | [Mark XXII](./mark-xxii) | Front or rear entry | Build Mark VIII first. Supports thigh guns, Gauntlet Micro-Cannons and AI orders. |
+| [Mark XLII](./mark-xlii) | Inventory, front or rear entry, or [Micro Repeaters](./micro-repeaters) | Recall individual parts or lend armor to another player. |
 | [Heavy Assault Mark I](./heavy-assault-mark-i) | Exosuit Dressing Platform | Supports Heavy Assault weapon mounts. |
 | [Heavy Assault Mark II](./heavy-assault-mark-ii) | Front or rear entry | Convert a complete Mark XXII to fit a Multi-Purpose Cannon. |
 
 Check the [Workshop and module guide](./modules) for compatible upgrades and [Maintenance](./maintenance) for deployment and servicing.
 
+### Which model should I build after Mark VIII?
+
+- [Mark IX](./mark-ix) cuts flight RF use in half. [Mark X](./mark-x) favors speed and carries eight wrist missiles.
+- [Mark XXII](./mark-xxii) adds forearm and thigh weapons. It also provides the base for Heavy Assault Mark II.
+- [Mark XLII](./mark-xlii) requires the available standard models in the VIII–XLI range. Select it in the constructor to see which builds you are missing.
+
 ## Creative fitting
+
+With empty armor slots in Creative, use `/exosuit mark10` for [Mark X](./mark-x) or `/exosuit mark42` for [Mark XLII](./mark-xlii). Fitting a suit does not count toward construction history.
 
 Clear all four armor slots in Creative and use `/exosuit mark9` for [Mark IX](./mark-ix) or `/exosuit heavy2` for [Heavy Assault Mark II](./heavy-assault-mark-ii). The Creative Heavy Assault Mark II comes with the Multi-Purpose Cannon installed.
 

@@ -96,6 +96,7 @@ export default defineConfig({
         { text: 'Magnetokinesis', link: '/powers/magnetokinesis' },
         { text: 'Avian Physiology', link: '/powers/avian-physiology' },
         { text: 'Luck', link: '/powers/luck' },
+        { text: 'Symbiotes', link: '/powers/symbiotes' },
         { text: 'Creation', link: '/powers/creation' },
         { text: 'Mechanical Intuitiveness', link: '/exosuits/engineering' },
         { text: 'Telekinesis', link: '/powers/telekinesis' },
@@ -172,6 +173,7 @@ export default defineConfig({
             { text: 'Falcon EXO-7 Neural Implant', link: '/cybernetics/operating-systems/falcon-exo7-neural-implant' }
           ] },
           { text: 'Motor Chips', link: '/cybernetics/chips' },
+          { text: 'Micro Repeaters', link: '/exosuits/micro-repeaters' },
           { text: 'AI Chip', link: '/cybernetics/ai' }
         ] },
         { text: 'Hacking', link: '/cybernetics/hacking' },
@@ -198,7 +200,9 @@ export default defineConfig({
           { text: 'Mark VII', link: '/exosuits/mark-vii' },
           { text: 'Mark VIII', link: '/exosuits/mark-viii' },
           { text: 'Mark IX', link: '/exosuits/mark-ix' },
+          { text: 'Mark X', link: '/exosuits/mark-x' },
           { text: 'Mark XXII', link: '/exosuits/mark-xxii' },
+          { text: 'Mark XLII', link: '/exosuits/mark-xlii' },
           { text: 'Heavy Assault Mark I', link: '/exosuits/heavy-assault-mark-i' },
           { text: 'Heavy Assault Mark II', link: '/exosuits/heavy-assault-mark-ii' },
         ] },

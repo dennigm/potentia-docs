@@ -2,6 +2,10 @@
 
 ## Player commands
 
+[Micro Repeaters](../exosuits/micro-repeaters#link-a-suit) use `/microRepeaters list` and `/microRepeaters select <name or chip number>` to switch between linked Mark XLII suits.
+
+[Symbiote management](../powers/symbiotes#bonding) opens with `/potentia symbiote`. Use `/symbiote name <name>` to name an unnamed symbiote. [Symbiogenesis](../powers/symbiotes#symbiogenesis) permanently replaces the parent on completion.
+
 [Exosuit chat commands](../exosuits/mark-viii#ai-commands) let you recall a suit, control entry or put it on guard duty.
 
 | Command | Use |

@@ -26,7 +26,7 @@ Damage is in Minecraft HP before defenses. Beam damage is per hit, and missile b
 | Knee TEC-9 | 7 HP per standard bullet. Holds 32 bullets per knee with a 3-tick firing cooldown. |
 | Thigh Milkor MGL | Same 20 HP blast profile as the handheld launcher. Holds 3 grenades per thigh with a 10-tick firing cooldown. |
 | Propulsion Grenade Launcher | Mark VI arm module. Holds 8 Propulsion Grenades per arm. A grenade sticks on a hit or drops after travelling 32 blocks, then detonates after 2 seconds. The blast deals 12 HP in a 3-block radius. |
-| GP Bomb Bay | [Mark VII](./mark-vii) leggings hold one bay per thigh. Each bay carries 4 GP Bombs. Hold **GP Bombs** and hold left or right click to open the corresponding bay and drop a bomb. |
+| GP Bomb Bay | Install one bay per thigh on compatible leggings, including [Mark X](./mark-x). Each bay carries 4 GP Bombs. Hold **GP Bombs** and hold left or right click to open the corresponding bay and drop a bomb. |
 
 ### Micro-Cannons
 
@@ -70,3 +70,11 @@ Craft the cannon in the Advanced Exosuit Constructor with 12 Titanium-Gold Plate
 | Cluster Bunker Buster | 1 cluster missile. The main blast releases five bomblets, each with a 20 HP profile and 6 / 3-block radii. | 30 HP main blast | 8 / 6 blocks main blast |
 
 Explosive terrain damage follows the world's [destruction mode](../gameplay/destruction).
+
+## Arm Laser II
+
+Build the original Arm Laser once to unlock **Arm Laser II** in the advanced Workshop. You keep the first laser. On [Mark XLII](./mark-xlii), install one per forearm under **Lasers**. The wrist launchers use separate sockets.
+
+Select **Arm Laser II** under **Weapons**. Tap the corresponding mouse button to deploy the emitter, release, then hold it to fire. **Weapon Mode** deploys the emitters in advance.
+
+Each beam reaches **75 blocks** and costs **25,000 RF/t**. For a two-arm sweep, sneak and hold either mouse button with both emitters deployed. The sweep draws **50,000 RF/t**. Both arms need power for the sweep.

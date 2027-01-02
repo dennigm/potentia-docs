@@ -47,6 +47,7 @@ Put the preceding serum vial in **Sample**, check the measurements in **Referenc
 | Tool | What it does |
 | --- | --- |
 | **Genetic Analyzer** | Observe another subject and scan it for a [genetics experiment](./genetics-research) or serum result. Aim at the subject and hold right-click while pressing left-click to scan. Unresearched traits are hidden. |
+| [Symbiote Containment Chamber](../powers/symbiotes#capture-and-study) | Study a captured symbiote and feed it to restore biomass. |
 | **P.O.Y.H.U.G** | Observe your own experiments. Use it in your main hand to scan yourself, verify your own serum result or view developed stats, powers and injuries. |
 | **Gene Extractor** | Crouch and right-click to cycle traits. Hold right-click and press left-click while aiming to extract. Successful extraction kills the target and yields a nucleotide for the selected trait. Research that trait first. A trait with zero value yields no nucleotide. |
 | **Genetic Isolator** | Crouch and right-click to cycle power slots. Hold right-click and press left-click while aiming to isolate. Successful isolation kills the target and produces a DNA segment. It requires all 15 traits researched and costs 15 maximum stamina unless you have Biological Aptitude. |

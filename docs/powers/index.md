@@ -44,6 +44,7 @@
 - [Magnetokinesis](./magnetokinesis)
 - [Avian Physiology](./avian-physiology)
 - [Luck](./luck)
+- [Symbiotes](./symbiotes)
 - [Creation](./creation)
 - [Mechanical Intuitiveness](../exosuits/engineering)
 - [Telekinesis](./telekinesis)
